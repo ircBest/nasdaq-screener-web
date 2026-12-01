@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-01T07:11:23+00:00",
+ "generated_at": "2026-12-01T09:31:32+00:00",
  "latest_hours": 36,
  "good_hours": 72,
  "note": "좋은 소식 · 나쁜 소식은 제목에 정해진 말 (예: 실적이 예상보다 좋았다 · 전망을 내렸다) 이 있는 기사를 기계가 골라 묶은 것입니다. 기사 본문은 읽지 않습니다. 사라 · 팔라는 뜻이 아니고, 검증된 신호도 아닙니다. 우리 모의 매매 기록에서 '큰 좋은 소식이 난 다음 날 사기' 는 판정 전이지만 지금까지 기대와 반대로 가고 있습니다. 회사 기사는 제목에 그 회사가 나오는 것만, 업계 소식은 한 회사가 아니라 AI · 반도체 · 데이터센터 · 클라우드 전체를 말하는 것만 실었습니다.",
@@ -179,17 +179,121 @@
   "good": 32,
   "bad": 7,
   "mixed": 4,
-  "sector_good": 15,
+  "sector_good": 16,
   "sector_bad": 4,
   "sector_mixed": 4,
   "dropped": {
    "forbidden": 0,
-   "unrelated": 909,
-   "old": 15,
+   "unrelated": 918,
+   "old": 33,
    "no_time": 0
   }
  },
  "latest": [
+  {
+   "time": "2026-12-01T07:35:16+00:00",
+   "publisher": "Yahoo",
+   "title": "FSLR Stock Rises Overnight: First Solar Announces $150M Share Repurchase Under Accelerated Buyback Program",
+   "t": [
+    "FSLR"
+   ],
+   "names": [
+    "First Solar, Inc."
+   ],
+   "tone": "good",
+   "kind": "return",
+   "good": "return"
+  },
+  {
+   "time": "2026-12-01T07:32:15+00:00",
+   "publisher": "Yahoo",
+   "title": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K",
+   "t": [
+    "MSTR",
+    "STRD"
+   ],
+   "names": [
+    "Strategy Inc",
+    "Strategy Inc - 10.00% Series A "
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-01T07:16:53+00:00",
+   "publisher": "Yahoo",
+   "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus",
+   "t": [
+    "LITE",
+    "MRVL"
+   ],
+   "names": [
+    "Lumentum Holdings Inc.",
+    "Marvell Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-01T06:56:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
+   "t": [
+    "MSFT"
+   ],
+   "names": [
+    "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-01T06:50:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Should You Buy Micron Stock Before Dec. 9?",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-01T06:41:29+00:00",
+   "publisher": "Yahoo",
+   "title": "MU, SNDK, SKHY End November In The Red — But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028 Peak",
+   "t": [
+    "MU",
+    "SNDK"
+   ],
+   "names": [
+    "Micron Technology, Inc.",
+    "Sandisk Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-01T06:37:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Zacks Investment Ideas feature highlights: Nvidia",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
   {
    "time": "2026-12-01T06:12:11+00:00",
    "publisher": "Yahoo",
@@ -205,14 +309,44 @@
    "good": null
   },
   {
+   "time": "2026-12-01T06:07:50+00:00",
+   "publisher": "Yahoo",
+   "title": "How AI Design Gains Will Impact AMD Stock Investors",
+   "t": [
+    "AMD"
+   ],
+   "names": [
+    "Advanced Micro Devices, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2026-12-01T06:02:04+00:00",
    "publisher": "Yahoo",
    "title": "Michael Saylor Has 'No Need' To Sell Bitcoin Despite Strategy’s MSCI Exit, Says Analyst – But Bitcoin’s Next Move Is Key",
    "t": [
-    "MSTR"
+    "MSTR",
+    "STRD"
    ],
    "names": [
-    "Strategy Inc"
+    "Strategy Inc",
+    "Strategy Inc - 10.00% Series A "
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-01T05:50:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
    ],
    "tone": null,
    "kind": null,
@@ -523,6 +657,20 @@
    ],
    "names": [
     "Ericsson"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-01T01:10:36+00:00",
+   "publisher": "Yahoo",
+   "title": "Silicon Motion Technology (SIMO) Stock May Be A Bargain After AI Leadership News",
+   "t": [
+    "SIMO"
+   ],
+   "names": [
+    "Silicon Motion Technology Corpo"
    ],
    "tone": null,
    "kind": null,
@@ -1185,148 +1333,6 @@
    "tone": null,
    "kind": null,
    "good": null
-  },
-  {
-   "time": "2026-11-30T21:15:00+00:00",
-   "publisher": "Yahoo",
-   "title": "NextNav to Participate in UBS Global Media and Communications Conference",
-   "t": [
-    "NN"
-   ],
-   "names": [
-    "NextNav Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-11-30T21:11:28+00:00",
-   "publisher": "Yahoo",
-   "title": "AI Is Boosting Domain Sales. Is Renaissance Right to Hold VeriSign (VRSN)?",
-   "t": [
-    "VRSN"
-   ],
-   "names": [
-    "VeriSign, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-11-30T21:10:34+00:00",
-   "publisher": "Yahoo",
-   "title": "What Does Broadcom (AVGO) Becoming Morgan Stanley’s Top Chip Pick Signal?",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-11-30T21:05:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Progress Software Announces CEO Succession",
-   "t": [
-    "PRGS"
-   ],
-   "names": [
-    "Progress Software Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-11-30T21:05:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Quantinuum to Participate in the UBS 30th Annual Global Technology and AI Conference",
-   "t": [
-    "QNT"
-   ],
-   "names": [
-    "Quantinuum Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-11-30T21:05:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Rapid7, Inc. to Attend Raymond James 2026 TMT and Consumer Conference",
-   "t": [
-    "RPD"
-   ],
-   "names": [
-    "Rapid7, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-11-30T21:03:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Forget Point Spreads: CME Plans to Let You Trade NBA Team Performance as Futures",
-   "t": [
-    "CME"
-   ],
-   "names": [
-    "CME Group Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-11-30T21:01:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Alpha and Omega Semiconductor Announces Participation in 15th Annual NYC Summit",
-   "t": [
-    "AOSL"
-   ],
-   "names": [
-    "Alpha and Omega Semiconductor L"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-11-30T21:00:25+00:00",
-   "publisher": "Yahoo",
-   "title": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
-   "t": [
-    "CRWD",
-    "PANW"
-   ],
-   "names": [
-    "CrowdStrike Holdings, Inc.",
-    "Palo Alto Networks, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-11-30T21:00:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Vicor Announces New VPD License",
-   "t": [
-    "VICR"
-   ],
-   "names": [
-    "Vicor Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
   }
  ],
  "good": [
@@ -1515,6 +1521,20 @@
    "label": "자사주 매입 · 배당을 늘렸다",
    "items": [
     {
+     "time": "2026-12-01T07:35:16+00:00",
+     "publisher": "Yahoo",
+     "title": "FSLR Stock Rises Overnight: First Solar Announces $150M Share Repurchase Under Accelerated Buyback Program",
+     "t": [
+      "FSLR"
+     ],
+     "names": [
+      "First Solar, Inc."
+     ],
+     "tone": "good",
+     "kind": "return",
+     "good": "return"
+    },
+    {
      "time": "2026-11-30T21:50:26+00:00",
      "publisher": "Yahoo",
      "title": "NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth",
@@ -1599,20 +1619,6 @@
      ],
      "names": [
       "WERIDE INC."
-     ],
-     "tone": "good",
-     "kind": "growth",
-     "good": "growth"
-    },
-    {
-     "time": "2026-11-28T09:07:55+00:00",
-     "publisher": "Yahoo",
-     "title": "Super Micro Computer Fell While Profit Rose",
-     "t": [
-      "SMCI"
-     ],
-     "names": [
-      "Super Micro Computer, Inc."
      ],
      "tone": "good",
      "kind": "growth",
@@ -2022,6 +2028,13 @@
     "key": "rally",
     "label": "업종 주가가 올랐다",
     "items": [
+     {
+      "time": "2026-12-01T07:37:54+00:00",
+      "publisher": "Yahoo",
+      "title": "NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’",
+      "tone": "good",
+      "kind": "rally"
+     },
      {
       "time": "2026-12-01T03:50:44+00:00",
       "publisher": "Yahoo",
