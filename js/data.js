@@ -300,10 +300,18 @@ function normalizeSignal(item) {
        FUNDAMENTAL
        ========================= */
 
+    /* 흑자 — Yahoo 가 순이익을 안 준 날은 스캔이 SEC 공시로 채운 값 (profitable_filled · 2026-12-05 부터) */
     profitable:
+      fundamental.profitable_filled ??
       fundamental.profitable ??
       fundamental.recent_profitable ??
+      item.profitable_filled ??
       item.profitable ??
+      null,
+
+    profitable_source:
+      fundamental.profitable_source ??
+      item.profitable_source ??
       null,
 
     profitable_pass:
