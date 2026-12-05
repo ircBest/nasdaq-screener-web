@@ -884,7 +884,8 @@ function render(info){
             <div class="n">${signal.entry_price?fmtPctShort((signal.stop_price/signal.entry_price-1)*100):""}</div></div>
           <div><div class="k">RSI</div><div class="v mono">${signal.rsi!=null?signal.rsi.toFixed(1):"-"}</div></div>
           <div><div class="k">거래량 비율</div><div class="v mono">${signal.volume_ratio!=null?signal.volume_ratio.toFixed(2)+"배":"-"}</div></div>
-          <div><div class="k">최근 분기</div><div class="v">${signal.profitable===true?"흑자":signal.profitable===false?"적자":"-"}</div></div>
+          <div><div class="k">최근 분기</div><div class="v">${(()=>{const p=signal.profitable_filled??signal.profitable;return p===true?"흑자":p===false?"적자":"-";})()}</div>
+            ${signal.profitable_source==="sec"?'<div class="n">SEC 공시 기준</div>':""}</div>
           <div><div class="k">매출 성장</div>
             <div class="v mono ${signal.revenue_growth_pct!=null?changeClass(signal.revenue_growth_pct):""}">
               ${signal.revenue_growth_pct!=null?fmtPctShort(signal.revenue_growth_pct):"-"}</div></div>
