@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-08T05:19:56+00:00",
+ "generated_at": "2026-12-08T06:52:48+00:00",
  "latest_hours": 36,
  "good_hours": 72,
  "note": "좋은 소식 · 나쁜 소식은 제목에 정해진 말 (예: 실적이 예상보다 좋았다 · 전망을 내렸다) 이 있는 기사를 기계가 골라 묶은 것입니다. 기사 본문은 읽지 않습니다. 사라 · 팔라는 뜻이 아니고, 검증된 신호도 아닙니다. 우리 모의 매매 기록에서 '큰 좋은 소식이 난 다음 날 사기' 는 판정 전이지만 지금까지 기대와 반대로 가고 있습니다. 회사 기사는 제목에 그 회사가 나오는 것만, 업계 소식은 한 회사가 아니라 AI · 반도체 · 데이터센터 · 클라우드 전체를 말하는 것만 실었습니다.",
@@ -177,19 +177,163 @@
  "counts": {
   "latest": 80,
   "good": 27,
-  "bad": 30,
+  "bad": 31,
   "mixed": 1,
-  "sector_good": 2,
+  "sector_good": 3,
   "sector_bad": 14,
-  "sector_mixed": 0,
+  "sector_mixed": 1,
   "dropped": {
    "forbidden": 0,
-   "unrelated": 1198,
-   "old": 1551,
+   "unrelated": 1202,
+   "old": 1566,
    "no_time": 0
   }
  },
  "latest": [
+  {
+   "time": "2026-12-08T05:43:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
+   "t": [
+    "SNDK"
+   ],
+   "names": [
+    "Sandisk Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T05:26:03+00:00",
+   "publisher": "Yahoo",
+   "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T05:10:09+00:00",
+   "publisher": "Yahoo",
+   "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T05:04:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+   "t": [
+    "AMD",
+    "NVDA"
+   ],
+   "names": [
+    "Advanced Micro Devices, Inc.",
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T05:01:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+   "t": [
+    "AAPL",
+    "SLAB"
+   ],
+   "names": [
+    "Apple Inc.",
+    "Silicon Laboratories, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T04:51:09+00:00",
+   "publisher": "Yahoo",
+   "title": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": "bad",
+   "kind": "legal",
+   "good": null
+  },
+  {
+   "time": "2026-12-08T04:35:51+00:00",
+   "publisher": "Yahoo",
+   "title": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+   "t": [
+    "AMD"
+   ],
+   "names": [
+    "Advanced Micro Devices, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T04:35:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T04:22:10+00:00",
+   "publisher": "Yahoo",
+   "title": "Coinbase CFO Calls Quantum Threat A 'Y2K Moment' For Banks And Crypto: 'No One Should Lose Sleep'",
+   "t": [
+    "COIN"
+   ],
+   "names": [
+    "Coinbase Global, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T03:53:36+00:00",
+   "publisher": "Yahoo",
+   "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
   {
    "time": "2026-12-08T03:44:00+00:00",
    "publisher": "Yahoo",
@@ -241,6 +385,20 @@
    ],
    "names": [
     "Sandisk Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T03:29:23+00:00",
+   "publisher": "Yahoo",
+   "title": "Nvidia Lawyer Saw ‘No Red Flags’ On Megaspeed, Where Alleged Chinese Intelligence-Linked Alice Huang Worked",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
    ],
    "tone": null,
    "kind": null,
@@ -475,6 +633,20 @@
    "good": null
   },
   {
+   "time": "2026-12-08T00:38:13+00:00",
+   "publisher": "SeekingAlpha",
+   "title": "Qualcomm: Transformational 2027 Year - Handset Pains Persist Despite Ramping AI Opportunities",
+   "t": [
+    "QCOM"
+   ],
+   "names": [
+    "QUALCOMM Incorporated"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2026-12-08T00:38:02+00:00",
    "publisher": "Yahoo",
    "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
@@ -483,6 +655,20 @@
    ],
    "names": [
     "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-08T00:33:50+00:00",
+   "publisher": "SeekingAlpha",
+   "title": "Five9: Strong Growth, But The Valuation Isn't As Cheap As It Looks",
+   "t": [
+    "FIVN"
+   ],
+   "names": [
+    "Five9, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -1149,188 +1335,6 @@
    ],
    "names": [
     "SailPoint, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T21:13:22+00:00",
-   "publisher": "Yahoo",
-   "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": "bad",
-   "kind": "legal",
-   "good": null
-  },
-  {
-   "time": "2026-12-07T21:12:10+00:00",
-   "publisher": "Yahoo",
-   "title": "Docusign Raises Growth Outlook as Agreement Management Gains Traction",
-   "t": [
-    "DOCU"
-   ],
-   "names": [
-    "DocuSign, Inc."
-   ],
-   "tone": "good",
-   "kind": "guide",
-   "good": "guide"
-  },
-  {
-   "time": "2026-12-07T21:10:24+00:00",
-   "publisher": "Yahoo",
-   "title": "What Arm Holdings Short Seller Report Means For Shareholders",
-   "t": [
-    "ARM"
-   ],
-   "names": [
-    "Arm Holdings plc"
-   ],
-   "tone": "bad",
-   "kind": "incident",
-   "good": null
-  },
-  {
-   "time": "2026-12-07T21:10:06+00:00",
-   "publisher": "Yahoo",
-   "title": "CrowdStrike Holdings (CRWD), What Is Drawing Fresh Attention Now?",
-   "t": [
-    "CRWD"
-   ],
-   "names": [
-    "CrowdStrike Holdings, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T21:06:42+00:00",
-   "publisher": "Yahoo",
-   "title": "Nvidia discloses material weaknesses, delays 10-Q",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T21:05:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Viasat Selected to Deliver Long-Term Satellite Ground Station Services by Australian Department of Defence",
-   "t": [
-    "VSAT"
-   ],
-   "names": [
-    "ViaSat, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T21:03:19+00:00",
-   "publisher": "Yahoo",
-   "title": "Management Raised the Bar For Fortinet Stock; Does The Chart Agree?",
-   "t": [
-    "FTNT"
-   ],
-   "names": [
-    "Fortinet, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T21:02:27+00:00",
-   "publisher": "Yahoo",
-   "title": "Stocks Drop Again on Monday, Dragged by Tesla's Failure to Merge With SpaceX and Nvidia's Continued Woes",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T21:01:39+00:00",
-   "publisher": "Yahoo",
-   "title": "Nvidia Ignites Broad Market Selloff. The Big Tests Are Ahead.",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T21:01:01+00:00",
-   "publisher": "Yahoo",
-   "title": "Prediction: This Is How Nvidia Stock Will Do in 2027",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T20:56:25+00:00",
-   "publisher": "Yahoo",
-   "title": "Why Did CoreWeave Stock Fall So Hard?",
-   "t": [
-    "CRWV"
-   ],
-   "names": [
-    "CoreWeave, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T20:53:02+00:00",
-   "publisher": "Yahoo",
-   "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
-   "t": [
-    "INTC"
-   ],
-   "names": [
-    "Intel Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-07T20:46:54+00:00",
-   "publisher": "Yahoo",
-   "title": "What Will Decide Cisco Stock Over The Coming Six Months?",
-   "t": [
-    "CSCO"
-   ],
-   "names": [
-    "Cisco Systems, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -2039,6 +2043,20 @@
    "label": "조사 · 소송 · 제재",
    "items": [
     {
+     "time": "2026-12-08T04:51:09+00:00",
+     "publisher": "Yahoo",
+     "title": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
+     "t": [
+      "NVDA"
+     ],
+     "names": [
+      "NVIDIA Corporation"
+     ],
+     "tone": "bad",
+     "kind": "legal",
+     "good": null
+    },
+    {
      "time": "2026-12-07T21:13:22+00:00",
      "publisher": "Yahoo",
      "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
@@ -2287,6 +2305,13 @@
     "label": "업종 주가가 올랐다",
     "items": [
      {
+      "time": "2026-12-08T03:59:24+00:00",
+      "publisher": "Yahoo",
+      "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+      "tone": "good",
+      "kind": "rally"
+     },
+     {
       "time": "2026-12-07T19:31:20+00:00",
       "publisher": "Yahoo",
       "title": "Nvidia and Tesla Pain Is the Rest of Mag 7’s Gain",
@@ -2408,6 +2433,14 @@
     ]
    }
   ],
-  "mixed": []
+  "mixed": [
+   {
+    "time": "2026-12-08T03:38:32+00:00",
+    "publisher": "Yahoo",
+    "title": "Asia stocks rise cautiously as AI jitters persist; RBA holds rates",
+    "tone": "mixed",
+    "kind": "mixed"
+   }
+  ]
  }
 }
