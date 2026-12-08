@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:28:28.840127+00:00",
+  "generated_at": "2026-12-08T14:35:28.317473+00:00",
   "index_name": "BSI",
   "description": "Signal 발생 이후 각 거래일의 평균 수익률",
   "base": 0.0,
@@ -7,35 +7,35 @@
   "benchmark_ticker": "QQQ",
   "benchmark_description": "같은 구간의 시장 수익률. alpha = BSI - benchmark 이며 이 값이 성과의 실체다.",
   "benchmark_available": true,
-  "signal_count": 5768,
+  "signal_count": 5831,
   "periods": {
     "5d": {
       "trading_days": 5,
-      "value": -0.4,
-      "benchmark": 0.0564,
-      "alpha": -0.4564,
-      "samples": 5556
+      "value": -0.4149,
+      "benchmark": 0.0289,
+      "alpha": -0.4437,
+      "samples": 5602
     },
     "10d": {
       "trading_days": 10,
-      "value": -3.6942,
-      "benchmark": -2.1445,
-      "alpha": -1.5497,
-      "samples": 4812
+      "value": -2.9839,
+      "benchmark": -1.5737,
+      "alpha": -1.4102,
+      "samples": 5181
     },
     "30d": {
       "trading_days": 30,
-      "value": -8.2157,
-      "benchmark": -4.7806,
-      "alpha": -3.4351,
-      "samples": 2690
+      "value": -8.9174,
+      "benchmark": -5.0977,
+      "alpha": -3.8196,
+      "samples": 2937
     },
     "60d": {
       "trading_days": 60,
-      "value": -19.5569,
-      "benchmark": -8.3872,
-      "alpha": -11.1697,
-      "samples": 821
+      "value": -17.9496,
+      "benchmark": -8.5665,
+      "alpha": -9.3831,
+      "samples": 932
     },
     "90d": {
       "trading_days": 90,
@@ -60,10 +60,10 @@
     },
     "max": {
       "trading_days": null,
-      "value": 14.282,
+      "value": 14.1641,
       "benchmark": null,
       "alpha": null,
-      "samples": 5680
+      "samples": 5768
     }
   },
   "curve": [
@@ -72,441 +72,441 @@
       "bsi_pct": 0.0,
       "benchmark_pct": 0.0,
       "alpha_pct": 0.0,
-      "samples": 5680
+      "samples": 5768
     },
     {
       "day": 1,
-      "bsi_pct": 0.0842,
-      "benchmark_pct": 0.4402,
-      "alpha_pct": -0.3559,
-      "samples": 5680
+      "bsi_pct": 0.0531,
+      "benchmark_pct": 0.4096,
+      "alpha_pct": -0.3564,
+      "samples": 5768
     },
     {
       "day": 2,
-      "bsi_pct": -0.3099,
-      "benchmark_pct": 0.2007,
-      "alpha_pct": -0.5106,
-      "samples": 5643
+      "bsi_pct": -0.3571,
+      "benchmark_pct": 0.1552,
+      "alpha_pct": -0.5123,
+      "samples": 5764
     },
     {
       "day": 3,
-      "bsi_pct": 0.275,
-      "benchmark_pct": 0.3965,
-      "alpha_pct": -0.1215,
-      "samples": 5603
+      "bsi_pct": 0.2069,
+      "benchmark_pct": 0.3457,
+      "alpha_pct": -0.1388,
+      "samples": 5678
     },
     {
       "day": 4,
-      "bsi_pct": 0.0549,
-      "benchmark_pct": 0.4211,
-      "alpha_pct": -0.3662,
-      "samples": 5556
+      "bsi_pct": 0.0004,
+      "benchmark_pct": 0.3641,
+      "alpha_pct": -0.3637,
+      "samples": 5641
     },
     {
       "day": 5,
-      "bsi_pct": -0.4,
-      "benchmark_pct": 0.0564,
-      "alpha_pct": -0.4564,
-      "samples": 5556
+      "bsi_pct": -0.4149,
+      "benchmark_pct": 0.0289,
+      "alpha_pct": -0.4437,
+      "samples": 5602
     },
     {
       "day": 6,
-      "bsi_pct": -0.6669,
-      "benchmark_pct": 0.0962,
-      "alpha_pct": -0.7631,
-      "samples": 5493
+      "bsi_pct": -0.6538,
+      "benchmark_pct": 0.0833,
+      "alpha_pct": -0.7371,
+      "samples": 5556
     },
     {
       "day": 7,
-      "bsi_pct": -1.6326,
-      "benchmark_pct": -0.4399,
-      "alpha_pct": -1.1927,
-      "samples": 5230
+      "bsi_pct": -1.2437,
+      "benchmark_pct": -0.343,
+      "alpha_pct": -0.9006,
+      "samples": 5555
     },
     {
       "day": 8,
-      "bsi_pct": -1.3386,
-      "benchmark_pct": -0.309,
-      "alpha_pct": -1.0296,
-      "samples": 5181
+      "bsi_pct": -0.9551,
+      "benchmark_pct": -0.1805,
+      "alpha_pct": -0.7745,
+      "samples": 5486
     },
     {
       "day": 9,
-      "bsi_pct": -2.0677,
-      "benchmark_pct": -0.8423,
-      "alpha_pct": -1.2255,
-      "samples": 5181
+      "bsi_pct": -2.0303,
+      "benchmark_pct": -0.82,
+      "alpha_pct": -1.2103,
+      "samples": 5230
     },
     {
       "day": 10,
-      "bsi_pct": -3.6942,
-      "benchmark_pct": -2.1445,
-      "alpha_pct": -1.5497,
-      "samples": 4812
+      "bsi_pct": -2.9839,
+      "benchmark_pct": -1.5737,
+      "alpha_pct": -1.4102,
+      "samples": 5181
     },
     {
       "day": 11,
-      "bsi_pct": -3.5698,
-      "benchmark_pct": -2.0129,
-      "alpha_pct": -1.5569,
-      "samples": 4679
+      "bsi_pct": -2.7002,
+      "benchmark_pct": -1.3717,
+      "alpha_pct": -1.3284,
+      "samples": 5173
     },
     {
       "day": 12,
-      "bsi_pct": -4.3293,
-      "benchmark_pct": -2.4277,
-      "alpha_pct": -1.9015,
-      "samples": 4530
+      "bsi_pct": -3.9768,
+      "benchmark_pct": -2.347,
+      "alpha_pct": -1.6298,
+      "samples": 4809
     },
     {
       "day": 13,
-      "bsi_pct": -4.2612,
-      "benchmark_pct": -2.304,
-      "alpha_pct": -1.9572,
-      "samples": 4398
+      "bsi_pct": -3.9642,
+      "benchmark_pct": -2.2769,
+      "alpha_pct": -1.6873,
+      "samples": 4676
     },
     {
       "day": 14,
-      "bsi_pct": -4.3773,
-      "benchmark_pct": -2.4862,
-      "alpha_pct": -1.8911,
-      "samples": 4398
+      "bsi_pct": -4.2635,
+      "benchmark_pct": -2.4544,
+      "alpha_pct": -1.8091,
+      "samples": 4528
     },
     {
       "day": 15,
-      "bsi_pct": -4.8441,
-      "benchmark_pct": -2.8203,
-      "alpha_pct": -2.0237,
-      "samples": 4222
+      "bsi_pct": -4.7246,
+      "benchmark_pct": -2.9178,
+      "alpha_pct": -1.8068,
+      "samples": 4398
     },
     {
       "day": 16,
-      "bsi_pct": -4.3706,
-      "benchmark_pct": -2.4433,
-      "alpha_pct": -1.9273,
-      "samples": 4163
+      "bsi_pct": -4.2666,
+      "benchmark_pct": -2.5854,
+      "alpha_pct": -1.6812,
+      "samples": 4395
     },
     {
       "day": 17,
-      "bsi_pct": -4.9124,
-      "benchmark_pct": -2.6589,
-      "alpha_pct": -2.2535,
-      "samples": 4054
+      "bsi_pct": -4.8736,
+      "benchmark_pct": -2.807,
+      "alpha_pct": -2.0666,
+      "samples": 4221
     },
     {
       "day": 18,
-      "bsi_pct": -4.479,
-      "benchmark_pct": -2.4091,
-      "alpha_pct": -2.07,
-      "samples": 3962
+      "bsi_pct": -4.4765,
+      "benchmark_pct": -2.5532,
+      "alpha_pct": -1.9233,
+      "samples": 4162
     },
     {
       "day": 19,
-      "bsi_pct": -4.982,
-      "benchmark_pct": -2.6358,
-      "alpha_pct": -2.3463,
-      "samples": 3962
+      "bsi_pct": -4.9673,
+      "benchmark_pct": -2.666,
+      "alpha_pct": -2.3013,
+      "samples": 4053
     },
     {
       "day": 20,
-      "bsi_pct": -6.8126,
-      "benchmark_pct": -3.4568,
-      "alpha_pct": -3.3558,
-      "samples": 3646
+      "bsi_pct": -6.2394,
+      "benchmark_pct": -3.3263,
+      "alpha_pct": -2.9131,
+      "samples": 3962
     },
     {
       "day": 21,
-      "bsi_pct": -6.7178,
-      "benchmark_pct": -3.4134,
-      "alpha_pct": -3.3044,
-      "samples": 3537
+      "bsi_pct": -6.2421,
+      "benchmark_pct": -3.1636,
+      "alpha_pct": -3.0785,
+      "samples": 3953
     },
     {
       "day": 22,
-      "bsi_pct": -7.6875,
-      "benchmark_pct": -3.8513,
-      "alpha_pct": -3.8362,
-      "samples": 3440
+      "bsi_pct": -7.9402,
+      "benchmark_pct": -3.8135,
+      "alpha_pct": -4.1267,
+      "samples": 3646
     },
     {
       "day": 23,
-      "bsi_pct": -7.8268,
-      "benchmark_pct": -3.9584,
-      "alpha_pct": -3.8684,
-      "samples": 3306
+      "bsi_pct": -8.1624,
+      "benchmark_pct": -4.1011,
+      "alpha_pct": -4.0612,
+      "samples": 3536
     },
     {
       "day": 24,
-      "bsi_pct": -7.8702,
-      "benchmark_pct": -4.0499,
-      "alpha_pct": -3.8203,
-      "samples": 3306
+      "bsi_pct": -8.0233,
+      "benchmark_pct": -4.1047,
+      "alpha_pct": -3.9187,
+      "samples": 3440
     },
     {
       "day": 25,
-      "bsi_pct": -8.7261,
-      "benchmark_pct": -4.8904,
-      "alpha_pct": -3.8356,
-      "samples": 3141
+      "bsi_pct": -9.1677,
+      "benchmark_pct": -4.9812,
+      "alpha_pct": -4.1865,
+      "samples": 3306
     },
     {
       "day": 26,
-      "bsi_pct": -7.8327,
-      "benchmark_pct": -4.4872,
-      "alpha_pct": -3.3455,
-      "samples": 3100
+      "bsi_pct": -8.5033,
+      "benchmark_pct": -4.6389,
+      "alpha_pct": -3.8644,
+      "samples": 3306
     },
     {
       "day": 27,
-      "bsi_pct": -8.3861,
-      "benchmark_pct": -4.6087,
-      "alpha_pct": -3.7774,
-      "samples": 3043
+      "bsi_pct": -8.881,
+      "benchmark_pct": -4.7902,
+      "alpha_pct": -4.0908,
+      "samples": 3140
     },
     {
       "day": 28,
-      "bsi_pct": -7.7309,
-      "benchmark_pct": -4.2617,
-      "alpha_pct": -3.4692,
-      "samples": 2937
+      "bsi_pct": -8.4453,
+      "benchmark_pct": -4.6,
+      "alpha_pct": -3.8453,
+      "samples": 3100
     },
     {
       "day": 29,
-      "bsi_pct": -8.1479,
-      "benchmark_pct": -4.5739,
-      "alpha_pct": -3.574,
-      "samples": 2937
+      "bsi_pct": -8.5396,
+      "benchmark_pct": -4.7671,
+      "alpha_pct": -3.7725,
+      "samples": 3042
     },
     {
       "day": 30,
-      "bsi_pct": -8.2157,
-      "benchmark_pct": -4.7806,
-      "alpha_pct": -3.4351,
-      "samples": 2690
+      "bsi_pct": -8.9174,
+      "benchmark_pct": -5.0977,
+      "alpha_pct": -3.8196,
+      "samples": 2937
     },
     {
       "day": 31,
-      "bsi_pct": -7.5378,
-      "benchmark_pct": -4.4695,
-      "alpha_pct": -3.0683,
-      "samples": 2613
+      "bsi_pct": -8.7061,
+      "benchmark_pct": -4.8722,
+      "alpha_pct": -3.8339,
+      "samples": 2934
     },
     {
       "day": 32,
-      "bsi_pct": -7.7638,
-      "benchmark_pct": -4.5312,
-      "alpha_pct": -3.2325,
-      "samples": 2500
+      "bsi_pct": -8.7392,
+      "benchmark_pct": -4.9082,
+      "alpha_pct": -3.831,
+      "samples": 2688
     },
     {
       "day": 33,
-      "bsi_pct": -7.2291,
-      "benchmark_pct": -4.4511,
-      "alpha_pct": -2.778,
-      "samples": 2377
+      "bsi_pct": -8.3626,
+      "benchmark_pct": -4.9876,
+      "alpha_pct": -3.3749,
+      "samples": 2611
     },
     {
       "day": 34,
-      "bsi_pct": -8.3608,
-      "benchmark_pct": -5.1249,
-      "alpha_pct": -3.2358,
-      "samples": 2377
+      "bsi_pct": -8.8986,
+      "benchmark_pct": -5.3456,
+      "alpha_pct": -3.553,
+      "samples": 2497
     },
     {
       "day": 35,
-      "bsi_pct": -8.5393,
-      "benchmark_pct": -5.7133,
-      "alpha_pct": -2.826,
-      "samples": 2122
+      "bsi_pct": -9.76,
+      "benchmark_pct": -6.0924,
+      "alpha_pct": -3.6676,
+      "samples": 2377
     },
     {
       "day": 36,
-      "bsi_pct": -7.8517,
-      "benchmark_pct": -5.5002,
-      "alpha_pct": -2.3516,
-      "samples": 2005
+      "bsi_pct": -9.7177,
+      "benchmark_pct": -6.1364,
+      "alpha_pct": -3.5813,
+      "samples": 2372
     },
     {
       "day": 37,
-      "bsi_pct": -8.0982,
-      "benchmark_pct": -5.7227,
-      "alpha_pct": -2.3755,
-      "samples": 1936
+      "bsi_pct": -9.1881,
+      "benchmark_pct": -6.2015,
+      "alpha_pct": -2.9867,
+      "samples": 2120
     },
     {
       "day": 38,
-      "bsi_pct": -6.987,
-      "benchmark_pct": -5.3393,
-      "alpha_pct": -1.6477,
-      "samples": 1864
+      "bsi_pct": -8.128,
+      "benchmark_pct": -5.8213,
+      "alpha_pct": -2.3067,
+      "samples": 2003
     },
     {
       "day": 39,
-      "bsi_pct": -7.3993,
-      "benchmark_pct": -5.8657,
-      "alpha_pct": -1.5336,
-      "samples": 1864
+      "bsi_pct": -8.0284,
+      "benchmark_pct": -6.1191,
+      "alpha_pct": -1.9094,
+      "samples": 1934
     },
     {
       "day": 40,
-      "bsi_pct": -7.6552,
-      "benchmark_pct": -6.3158,
-      "alpha_pct": -1.3394,
-      "samples": 1768
+      "bsi_pct": -8.3804,
+      "benchmark_pct": -6.7248,
+      "alpha_pct": -1.6556,
+      "samples": 1864
     },
     {
       "day": 41,
-      "bsi_pct": -7.151,
-      "benchmark_pct": -5.92,
-      "alpha_pct": -1.231,
-      "samples": 1727
+      "bsi_pct": -8.103,
+      "benchmark_pct": -6.4978,
+      "alpha_pct": -1.6052,
+      "samples": 1864
     },
     {
       "day": 42,
-      "bsi_pct": -7.3858,
-      "benchmark_pct": -5.7625,
-      "alpha_pct": -1.6233,
-      "samples": 1698
+      "bsi_pct": -7.6787,
+      "benchmark_pct": -6.0894,
+      "alpha_pct": -1.5892,
+      "samples": 1768
     },
     {
       "day": 43,
-      "bsi_pct": -7.8012,
-      "benchmark_pct": -6.0863,
-      "alpha_pct": -1.7149,
-      "samples": 1663
+      "bsi_pct": -8.0575,
+      "benchmark_pct": -6.4123,
+      "alpha_pct": -1.6452,
+      "samples": 1727
     },
     {
       "day": 44,
-      "bsi_pct": -8.3323,
-      "benchmark_pct": -6.4484,
-      "alpha_pct": -1.8839,
-      "samples": 1663
+      "bsi_pct": -8.4836,
+      "benchmark_pct": -6.6187,
+      "alpha_pct": -1.8649,
+      "samples": 1698
     },
     {
       "day": 45,
-      "bsi_pct": -9.057,
-      "benchmark_pct": -6.8398,
-      "alpha_pct": -2.2172,
-      "samples": 1585
+      "bsi_pct": -9.2801,
+      "benchmark_pct": -7.1786,
+      "alpha_pct": -2.1015,
+      "samples": 1663
     },
     {
       "day": 46,
-      "bsi_pct": -9.396,
-      "benchmark_pct": -6.8551,
-      "alpha_pct": -2.5409,
-      "samples": 1523
+      "bsi_pct": -9.3906,
+      "benchmark_pct": -7.3911,
+      "alpha_pct": -1.9994,
+      "samples": 1659
     },
     {
       "day": 47,
-      "bsi_pct": -9.4669,
-      "benchmark_pct": -6.3014,
-      "alpha_pct": -3.1654,
-      "samples": 1444
+      "bsi_pct": -8.774,
+      "benchmark_pct": -6.8702,
+      "alpha_pct": -1.9038,
+      "samples": 1582
     },
     {
       "day": 48,
-      "bsi_pct": -11.0553,
-      "benchmark_pct": -6.7105,
-      "alpha_pct": -4.3448,
-      "samples": 1372
+      "bsi_pct": -9.843,
+      "benchmark_pct": -7.2799,
+      "alpha_pct": -2.5631,
+      "samples": 1520
     },
     {
       "day": 49,
-      "bsi_pct": -11.0235,
-      "benchmark_pct": -6.8696,
-      "alpha_pct": -4.1539,
-      "samples": 1372
+      "bsi_pct": -10.4032,
+      "benchmark_pct": -7.1319,
+      "alpha_pct": -3.2713,
+      "samples": 1443
     },
     {
       "day": 50,
-      "bsi_pct": -13.3467,
-      "benchmark_pct": -7.2578,
-      "alpha_pct": -6.0889,
-      "samples": 1259
+      "bsi_pct": -12.2243,
+      "benchmark_pct": -7.7701,
+      "alpha_pct": -4.4542,
+      "samples": 1372
     },
     {
       "day": 51,
-      "bsi_pct": -14.0862,
-      "benchmark_pct": -7.1009,
-      "alpha_pct": -6.9853,
-      "samples": 1211
+      "bsi_pct": -12.4993,
+      "benchmark_pct": -7.7825,
+      "alpha_pct": -4.7168,
+      "samples": 1369
     },
     {
       "day": 52,
-      "bsi_pct": -13.5038,
-      "benchmark_pct": -6.7497,
-      "alpha_pct": -6.7542,
-      "samples": 1211
+      "bsi_pct": -13.09,
+      "benchmark_pct": -6.9673,
+      "alpha_pct": -6.1227,
+      "samples": 1258
     },
     {
       "day": 53,
-      "bsi_pct": -14.6029,
-      "benchmark_pct": -7.2877,
-      "alpha_pct": -7.3152,
-      "samples": 1178
+      "bsi_pct": -14.3599,
+      "benchmark_pct": -7.4657,
+      "alpha_pct": -6.8942,
+      "samples": 1211
     },
     {
       "day": 54,
-      "bsi_pct": -15.0133,
-      "benchmark_pct": -7.8639,
-      "alpha_pct": -7.1494,
-      "samples": 1178
+      "bsi_pct": -14.7552,
+      "benchmark_pct": -8.0126,
+      "alpha_pct": -6.7426,
+      "samples": 1211
     },
     {
       "day": 55,
-      "bsi_pct": -15.8729,
-      "benchmark_pct": -7.5554,
-      "alpha_pct": -8.3175,
-      "samples": 1086
+      "bsi_pct": -15.1985,
+      "benchmark_pct": -7.8021,
+      "alpha_pct": -7.3964,
+      "samples": 1178
     },
     {
       "day": 56,
-      "bsi_pct": -16.8136,
-      "benchmark_pct": -7.7445,
-      "alpha_pct": -9.0691,
-      "samples": 1005
+      "bsi_pct": -16.2092,
+      "benchmark_pct": -8.0976,
+      "alpha_pct": -8.1116,
+      "samples": 1176
     },
     {
       "day": 57,
-      "bsi_pct": -17.2168,
-      "benchmark_pct": -7.9243,
-      "alpha_pct": -9.2925,
-      "samples": 1005
+      "bsi_pct": -17.3542,
+      "benchmark_pct": -8.0498,
+      "alpha_pct": -9.3044,
+      "samples": 1085
     },
     {
       "day": 58,
-      "bsi_pct": -17.5674,
-      "benchmark_pct": -7.822,
-      "alpha_pct": -9.7454,
-      "samples": 932
+      "bsi_pct": -17.5126,
+      "benchmark_pct": -7.8763,
+      "alpha_pct": -9.6363,
+      "samples": 1005
     },
     {
       "day": 59,
-      "bsi_pct": -18.5972,
-      "benchmark_pct": -8.77,
-      "alpha_pct": -9.8272,
-      "samples": 932
+      "bsi_pct": -18.4474,
+      "benchmark_pct": -8.7183,
+      "alpha_pct": -9.7291,
+      "samples": 1003
     },
     {
       "day": 60,
-      "bsi_pct": -19.5569,
-      "benchmark_pct": -8.3872,
-      "alpha_pct": -11.1697,
-      "samples": 821
+      "bsi_pct": -17.9496,
+      "benchmark_pct": -8.5665,
+      "alpha_pct": -9.3831,
+      "samples": 932
     },
     {
       "day": 61,
-      "bsi_pct": -20.4256,
-      "benchmark_pct": -8.6743,
-      "alpha_pct": -11.7512,
-      "samples": 788
+      "bsi_pct": -18.4324,
+      "benchmark_pct": -8.7705,
+      "alpha_pct": -9.6619,
+      "samples": 929
     },
     {
       "day": 62,
-      "bsi_pct": -19.6066,
-      "benchmark_pct": -8.483,
-      "alpha_pct": -11.1236,
-      "samples": 788
+      "bsi_pct": -19.3361,
+      "benchmark_pct": -8.4867,
+      "alpha_pct": -10.8494,
+      "samples": 820
     },
     {
       "day": 63,
@@ -517,80 +517,94 @@
     },
     {
       "day": 64,
-      "bsi_pct": -20.3138,
-      "benchmark_pct": -9.2111,
-      "alpha_pct": -11.1026,
-      "samples": 680
+      "bsi_pct": -20.5396,
+      "benchmark_pct": -9.3746,
+      "alpha_pct": -11.165,
+      "samples": 788
     },
     {
       "day": 65,
-      "bsi_pct": -18.934,
-      "benchmark_pct": -8.3482,
-      "alpha_pct": -10.5858,
-      "samples": 594
+      "bsi_pct": -19.7606,
+      "benchmark_pct": -8.7583,
+      "alpha_pct": -11.0023,
+      "samples": 783
     },
     {
       "day": 66,
-      "bsi_pct": -19.0424,
-      "benchmark_pct": -8.2304,
-      "alpha_pct": -10.812,
-      "samples": 492
+      "bsi_pct": -19.9762,
+      "benchmark_pct": -8.5557,
+      "alpha_pct": -11.4205,
+      "samples": 677
     },
     {
       "day": 67,
-      "bsi_pct": -17.8063,
-      "benchmark_pct": -8.1054,
-      "alpha_pct": -9.7009,
-      "samples": 422
+      "bsi_pct": -18.9695,
+      "benchmark_pct": -8.2983,
+      "alpha_pct": -10.6712,
+      "samples": 590
     },
     {
       "day": 68,
-      "bsi_pct": -17.2641,
-      "benchmark_pct": -7.8502,
-      "alpha_pct": -9.4139,
-      "samples": 422
+      "bsi_pct": -17.8689,
+      "benchmark_pct": -7.9313,
+      "alpha_pct": -9.9375,
+      "samples": 489
     },
     {
       "day": 69,
-      "bsi_pct": -15.2669,
-      "benchmark_pct": -7.2699,
-      "alpha_pct": -7.997,
-      "samples": 322
+      "bsi_pct": -17.2467,
+      "benchmark_pct": -7.9376,
+      "alpha_pct": -9.3091,
+      "samples": 422
     },
     {
       "day": 70,
-      "bsi_pct": -13.4628,
-      "benchmark_pct": -6.5208,
-      "alpha_pct": -6.942,
-      "samples": 279
+      "bsi_pct": -16.4215,
+      "benchmark_pct": -7.647,
+      "alpha_pct": -8.7745,
+      "samples": 418
     },
     {
       "day": 71,
-      "bsi_pct": -14.8032,
-      "benchmark_pct": -6.8983,
-      "alpha_pct": -7.9049,
-      "samples": 218
+      "bsi_pct": -15.594,
+      "benchmark_pct": -7.8086,
+      "alpha_pct": -7.7854,
+      "samples": 321
     },
     {
       "day": 72,
-      "bsi_pct": -12.9862,
-      "benchmark_pct": -5.9198,
-      "alpha_pct": -7.0664,
-      "samples": 145
+      "bsi_pct": -14.7352,
+      "benchmark_pct": -7.462,
+      "alpha_pct": -7.2732,
+      "samples": 276
     },
     {
       "day": 73,
-      "bsi_pct": -15.1026,
-      "benchmark_pct": -7.5154,
-      "alpha_pct": -7.5873,
-      "samples": 145
+      "bsi_pct": -15.8213,
+      "benchmark_pct": -7.9463,
+      "alpha_pct": -7.875,
+      "samples": 215
     },
     {
       "day": 74,
-      "bsi_pct": -16.9872,
-      "benchmark_pct": -7.9502,
-      "alpha_pct": -9.0371,
-      "samples": 39
+      "bsi_pct": -17.7645,
+      "benchmark_pct": -9.2372,
+      "alpha_pct": -8.5273,
+      "samples": 145
+    },
+    {
+      "day": 75,
+      "bsi_pct": -17.8379,
+      "benchmark_pct": -9.2433,
+      "alpha_pct": -8.5946,
+      "samples": 141
+    },
+    {
+      "day": 76,
+      "bsi_pct": -18.9097,
+      "benchmark_pct": -8.8658,
+      "alpha_pct": -10.0439,
+      "samples": 38
     }
   ]
 }
