@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-10T06:24:41+00:00",
+ "generated_at": "2026-12-10T09:00:01+00:00",
  "latest_hours": 36,
  "good_hours": 72,
  "note": "좋은 소식 · 나쁜 소식은 제목에 정해진 말 (예: 실적이 예상보다 좋았다 · 전망을 내렸다) 이 있는 기사를 기계가 골라 묶은 것입니다. 기사 본문은 읽지 않습니다. 사라 · 팔라는 뜻이 아니고, 검증된 신호도 아닙니다. 우리 모의 매매 기록에서 '큰 좋은 소식이 난 다음 날 사기' 는 판정 전이지만 지금까지 기대와 반대로 가고 있습니다. 회사 기사는 제목에 그 회사가 나오는 것만, 업계 소식은 한 회사가 아니라 AI · 반도체 · 데이터센터 · 클라우드 전체를 말하는 것만 실었습니다.",
@@ -176,20 +176,214 @@
  },
  "counts": {
   "latest": 80,
-  "good": 119,
+  "good": 118,
   "bad": 86,
   "mixed": 7,
-  "sector_good": 18,
+  "sector_good": 17,
   "sector_bad": 20,
   "sector_mixed": 2,
   "dropped": {
    "forbidden": 0,
-   "unrelated": 2315,
-   "old": 420,
+   "unrelated": 2305,
+   "old": 483,
    "no_time": 0
   }
  },
  "latest": [
+  {
+   "time": "2026-12-10T07:38:10+00:00",
+   "publisher": "Yahoo",
+   "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+   "t": [
+    "AMAT",
+    "AVGO",
+    "MORN",
+    "MRVL"
+   ],
+   "names": [
+    "Applied Materials, Inc.",
+    "Broadcom Inc.",
+    "Morningstar, Inc.",
+    "Marvell Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T07:35:47+00:00",
+   "publisher": "Yahoo",
+   "title": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+   "t": [
+    "CRWV"
+   ],
+   "names": [
+    "CoreWeave, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T07:16:24+00:00",
+   "publisher": "Yahoo",
+   "title": "Why Is Texas Instruments (TXN) Adding Post Quantum Security To Its Chips?",
+   "t": [
+    "TXN"
+   ],
+   "names": [
+    "Texas Instruments Incorporated"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T07:07:51+00:00",
+   "publisher": "Yahoo",
+   "title": "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T06:51:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
+   "t": [
+    "AVGO"
+   ],
+   "names": [
+    "Broadcom Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T06:50:35+00:00",
+   "publisher": "Yahoo",
+   "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+   "t": [
+    "AMD",
+    "NVDA",
+    "PLTR"
+   ],
+   "names": [
+    "Advanced Micro Devices, Inc.",
+    "NVIDIA Corporation",
+    "Palantir Technologies Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T06:48:40+00:00",
+   "publisher": "Yahoo",
+   "title": "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…'",
+   "t": [
+    "AVGO"
+   ],
+   "names": [
+    "Broadcom Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T06:23:00+00:00",
+   "publisher": "Yahoo",
+   "title": "The Zacks Analyst Blog Highlights ASML, AbbVie, Tencent, Canterbury Park and Autoscope",
+   "t": [
+    "ASML"
+   ],
+   "names": [
+    "ASML Holding N.V. - New York Re"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T06:15:20+00:00",
+   "publisher": "Yahoo",
+   "title": "Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security",
+   "t": [
+    "COIN"
+   ],
+   "names": [
+    "Coinbase Global, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T06:15:18+00:00",
+   "publisher": "Yahoo",
+   "title": "Texas Instruments (TXN) Could Be 10% Overvalued As Secure IoT Narrative Builds",
+   "t": [
+    "TXN"
+   ],
+   "names": [
+    "Texas Instruments Incorporated"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T05:56:45+00:00",
+   "publisher": "Yahoo",
+   "title": "AI Is Both Headwind And Catalyst: Adobe CEO Pushes Back On AI-Led Disruption After Dull Outlook — But This Analyst Feels Otherwise",
+   "t": [
+    "ADBE"
+   ],
+   "names": [
+    "Adobe Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T05:40:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Zacks.com featured highlights include Western Digital, Keysight and Pebblebrook",
+   "t": [
+    "WDC"
+   ],
+   "names": [
+    "Western Digital Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T05:25:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+   "t": [
+    "MU",
+    "NVDA"
+   ],
+   "names": [
+    "Micron Technology, Inc.",
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
   {
    "time": "2026-12-10T05:20:01+00:00",
    "publisher": "Yahoo",
@@ -210,11 +404,13 @@
    "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
    "t": [
     "AVGO",
-    "MU"
+    "MU",
+    "SKHY"
    ],
    "names": [
     "Broadcom Inc.",
-    "Micron Technology, Inc."
+    "Micron Technology, Inc.",
+    "SK hynix Inc."
    ],
    "tone": null,
    "kind": null,
@@ -287,6 +483,20 @@
    ],
    "names": [
     "Synopsys, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T04:29:27+00:00",
+   "publisher": "Yahoo",
+   "title": "Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
+   "t": [
+    "CORZ"
+   ],
+   "names": [
+    "Core Scientific, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -367,6 +577,34 @@
    "good": null
   },
   {
+   "time": "2026-12-10T03:26:41+00:00",
+   "publisher": "Yahoo",
+   "title": "Why Is LAES Stock Surging 14% Overnight?",
+   "t": [
+    "LAES"
+   ],
+   "names": [
+    "SEALSQ Corp"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T03:14:56+00:00",
+   "publisher": "Yahoo",
+   "title": "Core Scientific (CORZ) Names A New COO, Is The Stock Still Cheap?",
+   "t": [
+    "CORZ"
+   ],
+   "names": [
+    "Core Scientific, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2026-12-10T03:12:40+00:00",
    "publisher": "Yahoo",
    "title": "Fortinet (FTNT) Unveils New AI Security Tools For Cloud Workloads",
@@ -389,6 +627,34 @@
    ],
    "names": [
     "Coinbase Global, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T02:54:59+00:00",
+   "publisher": "SeekingAlpha",
+   "title": "Photronics, Inc. 2026 Q4 - Results - Earnings Call Presentation",
+   "t": [
+    "PLAB"
+   ],
+   "names": [
+    "Photronics, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T02:42:58+00:00",
+   "publisher": "SeekingAlpha",
+   "title": "Applied Optoelectronics: AI-Optics Technologies Vs. Aggressive Capital Erosion, Hold",
+   "t": [
+    "AAOI"
+   ],
+   "names": [
+    "Applied Optoelectronics, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -437,6 +703,20 @@
    "good": null
   },
   {
+   "time": "2026-12-10T02:12:15+00:00",
+   "publisher": "Yahoo",
+   "title": "Core Scientific (CORZ) Stock Looks Overvalued Following Its 32% Slide",
+   "t": [
+    "CORZ"
+   ],
+   "names": [
+    "Core Scientific, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2026-12-10T02:03:00+00:00",
    "publisher": "Yahoo",
    "title": "Investors are bailing on Marvell, but its CEO isn't",
@@ -445,6 +725,20 @@
    ],
    "names": [
     "Marvell Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T01:55:00+00:00",
+   "publisher": "SeekingAlpha",
+   "title": "Analysts See AST SpaceMobile Revenue Ramp As Satellite Buildout Expands",
+   "t": [
+    "ASTS"
+   ],
+   "names": [
+    "AST SpaceMobile, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -479,6 +773,20 @@
     "Strategy Inc",
     "Strategy Inc - Variable Rate Se",
     "Strategy Inc - 8.00% Series A P"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T01:17:45+00:00",
+   "publisher": "Yahoo",
+   "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+   "t": [
+    "CORZ"
+   ],
+   "names": [
+    "Core Scientific, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -577,6 +885,20 @@
    ],
    "names": [
     "CME Group Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T01:00:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Power Integrations Launches First Compact, Plug-and-Play Gate Driver for High-Voltage Railway Applications",
+   "t": [
+    "POWI"
+   ],
+   "names": [
+    "Power Integrations, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -745,6 +1067,20 @@
    ],
    "names": [
     "Broadcom Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-10T00:15:35+00:00",
+   "publisher": "Yahoo",
+   "title": "SK hynix (KOSE:A000660) Pullback Tests The Bull Case As Undervalued View Holds",
+   "t": [
+    "SKHY"
+   ],
+   "names": [
+    "SK hynix Inc."
    ],
    "tone": null,
    "kind": null,
@@ -1001,328 +1337,6 @@
    ],
    "names": [
     "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:26:06+00:00",
-   "publisher": "Yahoo",
-   "title": "Adobe Inc. Q4 2026 Earnings Call: Live Updates of $ADBE Earnings, Stock Forecast",
-   "t": [
-    "ADBE"
-   ],
-   "names": [
-    "Adobe Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:22:47+00:00",
-   "publisher": "Yahoo",
-   "title": "Is Aehr Test Systems (AEHR) Undervalued Following Its Raised Revenue Outlook?",
-   "t": [
-    "AEHR"
-   ],
-   "names": [
-    "Aehr Test Systems"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:20:58+00:00",
-   "publisher": "ChartMill",
-   "title": "Daktronics (NASDAQ:DAKT) Slides as Earnings Miss Overshadows Record Orders",
-   "t": [
-    "DAKT"
-   ],
-   "names": [
-    "Daktronics, Inc."
-   ],
-   "tone": "bad",
-   "kind": "miss",
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:20:20+00:00",
-   "publisher": "Yahoo",
-   "title": "Daktronics Inc (DAKT) (Q2 2027) Earnings Call Highlights: Record Orders and International ...",
-   "t": [
-    "DAKT"
-   ],
-   "names": [
-    "Daktronics, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:20:19+00:00",
-   "publisher": "Yahoo",
-   "title": "Frequency Electronics Inc (FEIM) Q2 2027 Earnings Call Highlights: Record Margins and Surging ...",
-   "t": [
-    "FEIM"
-   ],
-   "names": [
-    "Frequency Electronics, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:17:56+00:00",
-   "publisher": "Yahoo",
-   "title": "How Investors Are Reacting To Lyft (LYFT) Analyst Downgrades Over AV Risk",
-   "t": [
-    "LYFT"
-   ],
-   "names": [
-    "Lyft, Inc."
-   ],
-   "tone": "bad",
-   "kind": "downgrade",
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:17:01+00:00",
-   "publisher": "Yahoo",
-   "title": "Here is How KLA Corp. (KLAC) is Adding Value Within the Semiconductor Space",
-   "t": [
-    "KLAC"
-   ],
-   "names": [
-    "KLA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:16:23+00:00",
-   "publisher": "Yahoo",
-   "title": "Photronics (PLAB) Posted Mixed Earnings, Is The 39% Undervalued View Justified?",
-   "t": [
-    "PLAB"
-   ],
-   "names": [
-    "Photronics, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:15:29+00:00",
-   "publisher": "SeekingAlpha",
-   "title": "Intel Corporation (INTC) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-   "t": [
-    "INTC"
-   ],
-   "names": [
-    "Intel Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:12:09+00:00",
-   "publisher": "Yahoo",
-   "title": "Cisco Systems Sees No AI Spending Slowdown as Hyperscale Revenue Guidance Hits $9 Billion",
-   "t": [
-    "CSCO"
-   ],
-   "names": [
-    "Cisco Systems, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:11:27+00:00",
-   "publisher": "Yahoo",
-   "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:05:14+00:00",
-   "publisher": "SeekingAlpha",
-   "title": "Broadcom Inc. (AVGO) Q4 2026 Earnings Call Transcript",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:05:11+00:00",
-   "publisher": "SeekingAlpha",
-   "title": "Impinj, Inc. (PI) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-   "t": [
-    "PI"
-   ],
-   "names": [
-    "Impinj, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:05:08+00:00",
-   "publisher": "SeekingAlpha",
-   "title": "Frequency Electronics, Inc. (FEIM) Q2 2027 Earnings Call Transcript",
-   "t": [
-    "FEIM"
-   ],
-   "names": [
-    "Frequency Electronics, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:01:08+00:00",
-   "publisher": "ChartMill",
-   "title": "Broadcom (NASDAQ:AVGO) Rises After In-Line Q4, Solid Q1 Guidance, and $20B Buyback",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": "good",
-   "kind": "return",
-   "good": "return"
-  },
-  {
-   "time": "2026-12-09T23:00:52+00:00",
-   "publisher": "Yahoo",
-   "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger?",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:00:45+00:00",
-   "publisher": "SeekingAlpha",
-   "title": "Adobe Inc. 2026 Q4 - Results - Earnings Call Presentation",
-   "t": [
-    "ADBE"
-   ],
-   "names": [
-    "Adobe Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T23:00:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": "good",
-   "kind": "beat",
-   "good": "beat"
-  },
-  {
-   "time": "2026-12-09T22:58:44+00:00",
-   "publisher": "Yahoo",
-   "title": "Update: Nvidia Files Delayed 10-Q Quarterly Report",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T22:56:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Broadcom Scores Big on Both AI Chips and Software",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T22:49:58+00:00",
-   "publisher": "Yahoo",
-   "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
-   "t": [
-    "AAPL"
-   ],
-   "names": [
-    "Apple Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T22:48:19+00:00",
-   "publisher": "Yahoo",
-   "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-09T22:43:01+00:00",
-   "publisher": "Yahoo",
-   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen.",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
    ],
    "tone": null,
    "kind": null,
@@ -2530,21 +2544,6 @@
      ],
      "names": [
       "SailPoint, Inc."
-     ],
-     "tone": "good",
-     "kind": "target",
-     "good": "target",
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-07T08:19:03+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Navan, Raises Price Target to $35",
-     "t": [
-      "NAVN"
-     ],
-     "names": [
-      "Navan, Inc."
      ],
      "tone": "good",
      "kind": "target",
@@ -4487,19 +4486,6 @@
  ],
  "sector": {
   "good": [
-   {
-    "key": "demand",
-    "label": "수요가 강하다 · 공급이 모자란다",
-    "items": [
-     {
-      "time": "2026-12-07T06:37:58+00:00",
-      "publisher": "Benzinga",
-      "title": "Reported Earlier, 'Samsung Electronics Raises DRAM Prices by Another 20% in Q4… Driven by Robust Demand for AI Infrastructure Investment' - ET News",
-      "tone": "good",
-      "kind": "demand"
-     }
-    ]
-   },
    {
     "key": "rally",
     "label": "업종 주가가 올랐다",
