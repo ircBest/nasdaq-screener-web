@@ -1,12 +1,12 @@
 {
-  "price_date": "2026-12-10",
-  "generated_at": "2026-12-10T18:24:33+00:00",
+  "price_date": "2026-12-11",
+  "generated_at": "2026-12-11T19:49:32+00:00",
   "note": "업종마다 최근 주가 흐름을 모아 세운 순서입니다. 지나온 흐름이지 앞으로 오를 업종을 맞힌다는 뜻이 아니며, 투자 권유가 아닙니다.",
   "how": "20거래일 수익 · 60거래일 수익 · 50일 평균선 위에 있는 종목 비율(시장 섹터는 50일 평균선과의 거리), 세 가지 순위의 평균으로 세웠습니다. 업종 숫자는 그 업종 종목들의 중간값입니다. 종목이 3개보다 적은 업종은 싣지 않습니다.",
   "summary": {
     "industries": 12,
-    "stocks": 303,
-    "rising": 0,
+    "stocks": 301,
+    "rising": 1,
     "falling": 7,
     "market_sectors": 11
   },
@@ -15,9 +15,9 @@
       "industry": "Financial Data & Stock Exchanges",
       "name": "금융 데이터 · 거래소",
       "count": 4,
-      "r5": 1.7,
-      "r20": -1.4,
-      "r60": 17.6,
+      "r5": -0.2,
+      "r20": -2.6,
+      "r60": 15.7,
       "above50": 75,
       "trend": "섞여 있음",
       "leaders": [
@@ -27,47 +27,47 @@
         },
         {
           "ticker": "CME",
-          "r20": 1.3
+          "r20": -0.2
         },
         {
           "ticker": "MORN",
-          "r20": -4.0
+          "r20": -5.1
         }
       ],
       "members": [
         {
           "ticker": "NDAQ",
           "name": "Nasdaq, Inc.",
-          "r5": 1.2,
+          "r5": 0.6,
           "r20": 3.0,
-          "r60": 27.3,
-          "gap50": 9.0,
+          "r60": 22.5,
+          "gap50": 7.6,
           "rank": 1
         },
         {
           "ticker": "CME",
           "name": "CME Group Inc.",
-          "r5": 0.9,
-          "r20": 1.3,
-          "r60": 17.4,
-          "gap50": 6.1,
+          "r5": -1.4,
+          "r20": -0.2,
+          "r60": 16.1,
+          "gap50": 4.1,
           "rank": 2
         },
         {
           "ticker": "MORN",
           "name": "Morningstar, Inc.",
-          "r5": 2.2,
-          "r20": -4.0,
-          "r60": 17.7,
-          "gap50": 5.6,
+          "r5": -1.0,
+          "r20": -5.1,
+          "r60": 15.2,
+          "gap50": 3.0,
           "rank": 3
         },
         {
           "ticker": "COIN",
           "name": "Coinbase Global, Inc.",
-          "r5": 2.2,
-          "r20": -27.0,
-          "r60": -39.5,
+          "r5": 7.5,
+          "r20": -24.9,
+          "r60": -43.6,
           "gap50": -29.6,
           "rank": 4
         }
@@ -77,611 +77,593 @@
     {
       "industry": "Software - Infrastructure",
       "name": "인프라 소프트웨어",
-      "count": 65,
-      "r5": -2.8,
+      "count": 63,
+      "r5": -4.3,
       "r20": 0.6,
-      "r60": -0.4,
-      "above50": 49,
-      "trend": "섞여 있음",
+      "r60": -1.5,
+      "above50": 51,
+      "trend": "오르는 중",
       "leaders": [
         {
           "ticker": "NUAI",
-          "r20": 89.9
+          "r20": 53.9
         },
         {
           "ticker": "NTSK",
-          "r20": 58.3
+          "r20": 49.9
         },
         {
           "ticker": "PAYS",
-          "r20": 38.3
+          "r20": 40.0
         }
       ],
       "members": [
         {
           "ticker": "NTSK",
           "name": "Netskope, Inc.",
-          "r5": -4.4,
-          "r20": 58.3,
-          "r60": 104.8,
-          "gap50": 46.1,
+          "r5": -9.4,
+          "r20": 49.9,
+          "r60": 94.2,
+          "gap50": 36.3,
           "rank": 1
         },
         {
           "ticker": "TLS",
           "name": "Telos Corporation",
-          "r5": 1.3,
-          "r20": 25.8,
-          "r60": 135.9,
-          "gap50": 51.5,
+          "r5": -5.7,
+          "r20": 22.2,
+          "r60": 125.6,
+          "gap50": 46.1,
           "rank": 2
-        },
-        {
-          "ticker": "ZS",
-          "name": "Zscaler, Inc.",
-          "r5": -12.6,
-          "r20": 36.5,
-          "r60": 38.1,
-          "gap50": 15.8,
-          "rank": 3
         },
         {
           "ticker": "TENB",
           "name": "Tenable Holdings, Inc.",
-          "r5": -4.1,
-          "r20": 25.0,
-          "r60": 47.6,
-          "gap50": 20.2,
-          "rank": 4
+          "r5": -4.3,
+          "r20": 30.9,
+          "r60": 49.0,
+          "gap50": 19.3,
+          "rank": 3
         },
         {
           "ticker": "RDWR",
           "name": "Radware Ltd.",
-          "r5": -1.0,
-          "r20": 24.5,
-          "r60": 36.8,
-          "gap50": 20.9,
-          "rank": 5
+          "r5": -4.7,
+          "r20": 27.8,
+          "r60": 33.1,
+          "gap50": 21.3,
+          "rank": 4
         },
         {
           "ticker": "PANW",
           "name": "Palo Alto Networks, Inc.",
-          "r5": -3.1,
-          "r20": 33.9,
-          "r60": 19.2,
-          "gap50": 19.0,
+          "r5": -4.8,
+          "r20": 37.7,
+          "r60": 18.5,
+          "gap50": 17.8,
+          "rank": 5
+        },
+        {
+          "ticker": "RPD",
+          "name": "Rapid7, Inc.",
+          "r5": -6.1,
+          "r20": 21.4,
+          "r60": 40.9,
+          "gap50": 15.2,
           "rank": 6
         },
         {
           "ticker": "OSPN",
           "name": "OneSpan Inc.",
-          "r5": 2.6,
-          "r20": 14.0,
-          "r60": 41.6,
-          "gap50": 17.6,
+          "r5": -1.4,
+          "r20": 12.4,
+          "r60": 40.5,
+          "gap50": 16.5,
           "rank": 7
         },
         {
           "ticker": "QLYS",
           "name": "Qualys, Inc.",
-          "r5": -5.2,
-          "r20": 26.5,
-          "r60": 26.2,
-          "gap50": 13.4,
+          "r5": -4.9,
+          "r20": 33.9,
+          "r60": 30.1,
+          "gap50": 13.3,
           "rank": 8
         },
         {
-          "ticker": "RPD",
-          "name": "Rapid7, Inc.",
-          "r5": -6.0,
-          "r20": 15.3,
-          "r60": 36.8,
-          "gap50": 13.2,
+          "ticker": "ZS",
+          "name": "Zscaler, Inc.",
+          "r5": -13.2,
+          "r20": 33.3,
+          "r60": 30.5,
+          "gap50": 12.2,
           "rank": 9
-        },
-        {
-          "ticker": "CHKP",
-          "name": "Check Point Software Technologi",
-          "r5": -2.2,
-          "r20": 17.6,
-          "r60": 25.2,
-          "gap50": 14.2,
-          "rank": 10
-        },
-        {
-          "ticker": "AKAM",
-          "name": "Akamai Technologies, Inc.",
-          "r5": 7.8,
-          "r20": 26.2,
-          "r60": 4.7,
-          "gap50": 15.5,
-          "rank": 11
         },
         {
           "ticker": "GCT",
           "name": "GigaCloud Technology Inc",
-          "r5": -0.7,
-          "r20": 7.3,
-          "r60": 34.4,
-          "gap50": 13.0,
-          "rank": 12
+          "r5": 0.3,
+          "r20": 11.0,
+          "r60": 35.3,
+          "gap50": 16.3,
+          "rank": 10
         },
         {
           "ticker": "SAIL",
           "name": "SailPoint, Inc.",
-          "r5": -13.6,
-          "r20": 14.1,
-          "r60": 16.5,
-          "gap50": 11.4,
-          "rank": 13
+          "r5": -7.8,
+          "r20": 17.7,
+          "r60": 20.0,
+          "gap50": 13.5,
+          "rank": 11
         },
         {
-          "ticker": "APPN",
-          "name": "Appian Corporation",
-          "r5": -2.8,
-          "r20": 2.1,
-          "r60": 45.9,
-          "gap50": 10.9,
-          "rank": 14
+          "ticker": "CHKP",
+          "name": "Check Point Software Technologi",
+          "r5": -5.2,
+          "r20": 16.8,
+          "r60": 26.4,
+          "gap50": 13.5,
+          "rank": 12
+        },
+        {
+          "ticker": "AKAM",
+          "name": "Akamai Technologies, Inc.",
+          "r5": 0.7,
+          "r20": 26.6,
+          "r60": 2.4,
+          "gap50": 15.7,
+          "rank": 13
         },
         {
           "ticker": "FTNT",
           "name": "Fortinet, Inc.",
-          "r5": 4.7,
-          "r20": 34.5,
-          "r60": 0.3,
-          "gap50": 10.1,
+          "r5": -1.3,
+          "r20": 35.9,
+          "r60": 2.0,
+          "gap50": 12.5,
+          "rank": 14
+        },
+        {
+          "ticker": "PAYS",
+          "name": "Paysign, Inc.",
+          "r5": 5.1,
+          "r20": 40.0,
+          "r60": 7.0,
+          "gap50": 1.1,
           "rank": 15
         },
         {
           "ticker": "AVPT",
           "name": "AvePoint, Inc.",
-          "r5": -5.2,
-          "r20": 6.9,
-          "r60": 31.7,
-          "gap50": 8.2,
+          "r5": -6.2,
+          "r20": 7.3,
+          "r60": 30.0,
+          "gap50": 7.0,
           "rank": 16
-        },
-        {
-          "ticker": "PAYS",
-          "name": "Paysign, Inc.",
-          "r5": 6.7,
-          "r20": 38.3,
-          "r60": 11.0,
-          "gap50": -0.3,
-          "rank": 17
-        },
-        {
-          "ticker": "NUAI",
-          "name": "New Era Energy & Digital, Inc.",
-          "r5": -17.8,
-          "r20": 89.9,
-          "r60": -18.2,
-          "gap50": 13.5,
-          "rank": 18
-        },
-        {
-          "ticker": "GEN",
-          "name": "Gen Digital Inc.",
-          "r5": 2.3,
-          "r20": 4.5,
-          "r60": 4.5,
-          "gap50": 15.6,
-          "rank": 19
-        },
-        {
-          "ticker": "FLYW",
-          "name": "Flywire Corporation - Voting",
-          "r5": -2.9,
-          "r20": 1.7,
-          "r60": 27.1,
-          "gap50": 9.4,
-          "rank": 20
-        },
-        {
-          "ticker": "IIIV",
-          "name": "i3 Verticals, Inc.",
-          "r5": 0.4,
-          "r20": 0.6,
-          "r60": 34.0,
-          "gap50": 8.7,
-          "rank": 21
         },
         {
           "ticker": "RELY",
           "name": "Remitly Global, Inc.",
-          "r5": 3.8,
-          "r20": 5.7,
-          "r60": 9.2,
-          "gap50": 3.6,
-          "rank": 22
+          "r5": 5.1,
+          "r20": 11.5,
+          "r60": 16.9,
+          "gap50": 8.4,
+          "rank": 17
         },
         {
-          "ticker": "PRTH",
-          "name": "Priority Technology Holdings, I",
-          "r5": 0.2,
-          "r20": 0.6,
-          "r60": 34.9,
-          "gap50": 1.0,
-          "rank": 23
+          "ticker": "GEN",
+          "name": "Gen Digital Inc.",
+          "r5": -1.7,
+          "r20": 6.9,
+          "r60": 5.0,
+          "gap50": 13.7,
+          "rank": 18
+        },
+        {
+          "ticker": "FLYW",
+          "name": "Flywire Corporation - Voting",
+          "r5": -6.1,
+          "r20": 6.0,
+          "r60": 28.4,
+          "gap50": 9.6,
+          "rank": 19
+        },
+        {
+          "ticker": "APPN",
+          "name": "Appian Corporation",
+          "r5": -2.3,
+          "r20": -0.7,
+          "r60": 43.7,
+          "gap50": 10.2,
+          "rank": 20
+        },
+        {
+          "ticker": "KPLT",
+          "name": "Katapult Holdings, Inc.",
+          "r5": 8.1,
+          "r20": 11.5,
+          "r60": -1.0,
+          "gap50": 11.0,
+          "rank": 21
         },
         {
           "ticker": "VRSN",
           "name": "VeriSign, Inc.",
-          "r5": -0.7,
-          "r20": 3.3,
-          "r60": 8.7,
-          "gap50": 4.6,
-          "rank": 24
+          "r5": -3.5,
+          "r20": 4.2,
+          "r60": 7.8,
+          "gap50": 4.8,
+          "rank": 22
         },
         {
           "ticker": "FFIV",
           "name": "F5, Inc.",
-          "r5": 0.6,
-          "r20": 23.2,
-          "r60": -6.9,
-          "gap50": 2.6,
+          "r5": 0.9,
+          "r20": 25.7,
+          "r60": -8.1,
+          "gap50": 4.2,
+          "rank": 23
+        },
+        {
+          "ticker": "NUAI",
+          "name": "New Era Energy & Digital, Inc.",
+          "r5": -23.2,
+          "r20": 53.9,
+          "r60": -28.0,
+          "gap50": 8.8,
+          "rank": 24
+        },
+        {
+          "ticker": "PRTH",
+          "name": "Priority Technology Holdings, I",
+          "r5": 0.3,
+          "r20": 0.4,
+          "r60": 33.5,
+          "gap50": 0.9,
           "rank": 25
         },
         {
           "ticker": "DBX",
           "name": "Dropbox, Inc.",
-          "r5": 0.8,
-          "r20": 11.9,
-          "r60": -1.7,
-          "gap50": 4.2,
+          "r5": -2.7,
+          "r20": 9.9,
+          "r60": -2.0,
+          "gap50": 3.3,
           "rank": 26
         },
         {
-          "ticker": "PLTR",
-          "name": "Palantir Technologies Inc.",
-          "r5": 1.3,
-          "r20": 6.8,
-          "r60": 5.6,
-          "gap50": 1.5,
+          "ticker": "NYAX",
+          "name": "Nayax Ltd.",
+          "r5": -0.9,
+          "r20": -2.9,
+          "r60": 15.9,
+          "gap50": 3.4,
           "rank": 27
-        },
-        {
-          "ticker": "OKTA",
-          "name": "Okta, Inc.",
-          "r5": -14.3,
-          "r20": 9.2,
-          "r60": 5.8,
-          "gap50": -2.5,
-          "rank": 28
-        },
-        {
-          "ticker": "GTLB",
-          "name": "GitLab Inc.",
-          "r5": -6.1,
-          "r20": 7.4,
-          "r60": 4.2,
-          "gap50": -0.5,
-          "rank": 29
         },
         {
           "ticker": "VRNS",
           "name": "Varonis Systems, Inc.",
-          "r5": -0.7,
-          "r20": 1.3,
-          "r60": 6.2,
-          "gap50": 1.5,
+          "r5": -0.4,
+          "r20": 1.0,
+          "r60": 3.7,
+          "gap50": 1.2,
+          "rank": 28
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir Technologies Inc.",
+          "r5": 1.0,
+          "r20": 4.7,
+          "r60": 2.0,
+          "gap50": -0.8,
+          "rank": 29
+        },
+        {
+          "ticker": "OKTA",
+          "name": "Okta, Inc.",
+          "r5": -14.8,
+          "r20": 6.6,
+          "r60": 2.4,
+          "gap50": -4.4,
           "rank": 30
         },
         {
           "ticker": "CCSI",
           "name": "Consensus Cloud Solutions, Inc.",
-          "r5": -2.7,
-          "r20": -8.4,
-          "r60": 11.8,
-          "gap50": 4.7,
+          "r5": -4.7,
+          "r20": -6.1,
+          "r60": 13.2,
+          "gap50": 3.8,
           "rank": 31
-        },
-        {
-          "ticker": "SNPS",
-          "name": "Synopsys, Inc.",
-          "r5": 4.6,
-          "r20": -3.6,
-          "r60": 17.7,
-          "gap50": -1.9,
-          "rank": 32
-        },
-        {
-          "ticker": "NYAX",
-          "name": "Nayax Ltd.",
-          "r5": -9.0,
-          "r20": -7.5,
-          "r60": 14.3,
-          "gap50": 0.2,
-          "rank": 33
-        },
-        {
-          "ticker": "EEFT",
-          "name": "Euronet Worldwide, Inc.",
-          "r5": 0.6,
-          "r20": -2.5,
-          "r60": -0.4,
-          "gap50": 3.0,
-          "rank": 34
         },
         {
           "ticker": "PAYO",
           "name": "Payoneer Global Inc.",
-          "r5": -0.3,
-          "r20": 0.5,
-          "r60": 0.6,
-          "gap50": 0.4,
-          "rank": 35
+          "r5": 0.0,
+          "r20": 0.4,
+          "r60": 1.4,
+          "gap50": 0.6,
+          "rank": 32
         },
         {
-          "ticker": "KPLT",
-          "name": "Katapult Holdings, Inc.",
-          "r5": 4.3,
-          "r20": -17.5,
-          "r60": -0.9,
-          "gap50": 13.7,
-          "rank": 36
+          "ticker": "SNPS",
+          "name": "Synopsys, Inc.",
+          "r5": 8.0,
+          "r20": -5.1,
+          "r60": 15.2,
+          "gap50": -3.0,
+          "rank": 33
         },
         {
-          "ticker": "CRWD",
-          "name": "CrowdStrike Holdings, Inc.",
-          "r5": -12.9,
-          "r20": 3.3,
-          "r60": -2.0,
-          "gap50": -2.8,
-          "rank": 37
-        },
-        {
-          "ticker": "NTCT",
-          "name": "NetScout Systems, Inc.",
-          "r5": -4.6,
-          "r20": 6.9,
-          "r60": -9.1,
-          "gap50": -3.9,
-          "rank": 38
-        },
-        {
-          "ticker": "NN",
-          "name": "NextNav Inc.",
-          "r5": -12.3,
-          "r20": 15.0,
-          "r60": -33.5,
-          "gap50": -5.1,
-          "rank": 39
-        },
-        {
-          "ticker": "MQ",
-          "name": "Marqeta, Inc.",
-          "r5": -1.6,
-          "r20": -10.9,
-          "r60": 3.8,
-          "gap50": -6.7,
-          "rank": 40
-        },
-        {
-          "ticker": "BLZE",
-          "name": "Backblaze, Inc.",
-          "r5": -9.5,
-          "r20": 1.9,
-          "r60": -31.4,
-          "gap50": -2.5,
-          "rank": 41
-        },
-        {
-          "ticker": "NTAP",
-          "name": "NetApp, Inc.",
-          "r5": 1.3,
-          "r20": -3.1,
-          "r60": -7.3,
-          "gap50": -9.2,
-          "rank": 42
+          "ticker": "GTLB",
+          "name": "GitLab Inc.",
+          "r5": -8.1,
+          "r20": 4.0,
+          "r60": -2.2,
+          "gap50": -3.6,
+          "rank": 34
         },
         {
           "ticker": "CLBT",
           "name": "Cellebrite DI Ltd.",
-          "r5": -3.9,
-          "r20": -10.9,
-          "r60": -1.0,
-          "gap50": -3.0,
+          "r5": -4.6,
+          "r20": 3.7,
+          "r60": -4.4,
+          "gap50": -3.2,
+          "rank": 35
+        },
+        {
+          "ticker": "NTCT",
+          "name": "NetScout Systems, Inc.",
+          "r5": -5.5,
+          "r20": 6.8,
+          "r60": -11.5,
+          "gap50": -4.1,
+          "rank": 36
+        },
+        {
+          "ticker": "EEFT",
+          "name": "Euronet Worldwide, Inc.",
+          "r5": -4.7,
+          "r20": -4.7,
+          "r60": -1.5,
+          "gap50": 0.1,
+          "rank": 37
+        },
+        {
+          "ticker": "CRWD",
+          "name": "CrowdStrike Holdings, Inc.",
+          "r5": -13.5,
+          "r20": 0.6,
+          "r60": -5.9,
+          "gap50": -4.7,
+          "rank": 38
+        },
+        {
+          "ticker": "MQ",
+          "name": "Marqeta, Inc.",
+          "r5": 0.4,
+          "r20": -8.9,
+          "r60": 3.8,
+          "gap50": -7.0,
+          "rank": 39
+        },
+        {
+          "ticker": "SABR",
+          "name": "Sabre Corporation",
+          "r5": -2.2,
+          "r20": -4.8,
+          "r60": -22.0,
+          "gap50": 3.1,
+          "rank": 40
+        },
+        {
+          "ticker": "KSPI",
+          "name": "Joint Stock Company Kaspi.kz - ",
+          "r5": -4.4,
+          "r20": -3.3,
+          "r60": -12.0,
+          "gap50": -5.8,
+          "rank": 41
+        },
+        {
+          "ticker": "WIX",
+          "name": "Wix.com Ltd.",
+          "r5": 1.5,
+          "r20": -2.0,
+          "r60": -19.2,
+          "gap50": -9.1,
+          "rank": 42
+        },
+        {
+          "ticker": "BLZE",
+          "name": "Backblaze, Inc.",
+          "r5": -8.0,
+          "r20": -0.2,
+          "r60": -36.4,
+          "gap50": -3.8,
           "rank": 43
         },
         {
           "ticker": "CGNT",
           "name": "Cognyte Software Ltd.",
-          "r5": -3.4,
-          "r20": -7.2,
-          "r60": -7.1,
-          "gap50": -8.3,
+          "r5": -5.1,
+          "r20": -8.4,
+          "r60": -10.9,
+          "gap50": -10.3,
           "rank": 44
         },
         {
-          "ticker": "KSPI",
-          "name": "Joint Stock Company Kaspi.kz - ",
-          "r5": -6.0,
-          "r20": -4.6,
-          "r60": -12.7,
-          "gap50": -6.3,
+          "ticker": "NN",
+          "name": "NextNav Inc.",
+          "r5": -15.3,
+          "r20": 2.8,
+          "r60": -40.0,
+          "gap50": -11.7,
           "rank": 45
-        },
-        {
-          "ticker": "SABR",
-          "name": "Sabre Corporation",
-          "r5": -11.7,
-          "r20": -8.0,
-          "r60": -25.4,
-          "gap50": -1.6,
-          "rank": 46
-        },
-        {
-          "ticker": "PAYP",
-          "name": "PayPay Corporation - American D",
-          "r5": -0.1,
-          "r20": -10.6,
-          "r60": -24.4,
-          "gap50": -6.7,
-          "rank": 47
-        },
-        {
-          "ticker": "WIX",
-          "name": "Wix.com Ltd.",
-          "r5": -2.9,
-          "r20": -8.8,
-          "r60": -22.5,
-          "gap50": -12.5,
-          "rank": 48
         },
         {
           "ticker": "DLO",
           "name": "DLocal Limited",
-          "r5": -0.7,
-          "r20": -13.1,
-          "r60": -15.2,
-          "gap50": -11.1,
-          "rank": 49
+          "r5": 0.6,
+          "r20": -10.1,
+          "r60": -14.3,
+          "gap50": -9.6,
+          "rank": 46
         },
         {
           "ticker": "PRGS",
           "name": "Progress Software Corporation",
-          "r5": -0.6,
-          "r20": -16.8,
-          "r60": -11.9,
-          "gap50": -11.0,
-          "rank": 50
+          "r5": -2.7,
+          "r20": -14.9,
+          "r60": -9.5,
+          "gap50": -10.8,
+          "rank": 47
+        },
+        {
+          "ticker": "PAYP",
+          "name": "PayPay Corporation - American D",
+          "r5": 0.8,
+          "r20": -7.3,
+          "r60": -26.6,
+          "gap50": -7.7,
+          "rank": 48
         },
         {
           "ticker": "DOX",
           "name": "Amdocs Limited",
-          "r5": -1.9,
-          "r20": 0.3,
-          "r60": -29.6,
-          "gap50": -16.1,
-          "rank": 51
+          "r5": -3.1,
+          "r20": -1.8,
+          "r60": -28.4,
+          "gap50": -15.5,
+          "rank": 49
         },
         {
           "ticker": "MSFT",
           "name": "Microsoft Corporation",
-          "r5": -4.9,
-          "r20": -14.8,
-          "r60": -9.4,
-          "gap50": -13.3,
-          "rank": 52
-        },
-        {
-          "ticker": "FIVN",
-          "name": "Five9, Inc.",
-          "r5": -1.4,
-          "r20": -10.3,
-          "r60": -26.1,
-          "gap50": -18.1,
-          "rank": 53
-        },
-        {
-          "ticker": "ACIW",
-          "name": "ACI Worldwide, Inc.",
-          "r5": -0.8,
-          "r20": -25.2,
-          "r60": -10.3,
-          "gap50": -13.5,
-          "rank": 54
+          "r5": -2.1,
+          "r20": -15.8,
+          "r60": -11.5,
+          "gap50": -13.8,
+          "rank": 50
         },
         {
           "ticker": "STNE",
           "name": "StoneCo Ltd.",
-          "r5": -4.2,
-          "r20": -10.4,
-          "r60": -27.7,
-          "gap50": -21.2,
-          "rank": 55
+          "r5": 0.4,
+          "r20": -5.7,
+          "r60": -25.3,
+          "gap50": -18.0,
+          "rank": 51
         },
         {
-          "ticker": "BAND",
-          "name": "Bandwidth Inc.",
-          "r5": -3.9,
-          "r20": -21.0,
-          "r60": -22.4,
-          "gap50": -15.8,
-          "rank": 56
+          "ticker": "NTAP",
+          "name": "NetApp, Inc.",
+          "r5": -4.4,
+          "r20": -11.4,
+          "r60": -16.3,
+          "gap50": -15.1,
+          "rank": 52
+        },
+        {
+          "ticker": "ACIW",
+          "name": "ACI Worldwide, Inc.",
+          "r5": -4.8,
+          "r20": -25.6,
+          "r60": -10.9,
+          "gap50": -14.6,
+          "rank": 53
         },
         {
           "ticker": "XNDU",
           "name": "Xanadu Quantum Technologies Lim",
-          "r5": -17.2,
-          "r20": -11.3,
-          "r60": -66.9,
-          "gap50": -12.9,
-          "rank": 57
+          "r5": -8.5,
+          "r20": -3.0,
+          "r60": -68.1,
+          "gap50": -13.1,
+          "rank": 54
         },
         {
           "ticker": "PGY",
           "name": "Pagaya Technologies Ltd.",
-          "r5": -4.5,
-          "r20": -16.1,
-          "r60": -33.2,
-          "gap50": -15.0,
-          "rank": 58
+          "r5": -1.9,
+          "r20": -13.1,
+          "r60": -28.7,
+          "gap50": -13.6,
+          "rank": 55
         },
         {
-          "ticker": "CORZ",
-          "name": "Core Scientific, Inc.",
-          "r5": -10.4,
-          "r20": -22.3,
-          "r60": -32.9,
-          "gap50": -16.0,
-          "rank": 59
+          "ticker": "FIVN",
+          "name": "Five9, Inc.",
+          "r5": -4.9,
+          "r20": -11.7,
+          "r60": -27.9,
+          "gap50": -18.4,
+          "rank": 56
         },
         {
-          "ticker": "MDB",
-          "name": "MongoDB, Inc.",
-          "r5": 0.4,
-          "r20": -22.8,
-          "r60": -30.6,
-          "gap50": -21.7,
-          "rank": 60
+          "ticker": "BAND",
+          "name": "Bandwidth Inc.",
+          "r5": -2.0,
+          "r20": -19.1,
+          "r60": -25.9,
+          "gap50": -16.1,
+          "rank": 57
         },
         {
           "ticker": "AEVA",
           "name": "Aeva Technologies, Inc.",
-          "r5": -23.2,
-          "r20": -26.6,
-          "r60": -34.6,
-          "gap50": -12.8,
-          "rank": 61
+          "r5": -13.0,
+          "r20": -20.3,
+          "r60": -38.3,
+          "gap50": -12.1,
+          "rank": 58
+        },
+        {
+          "ticker": "MDB",
+          "name": "MongoDB, Inc.",
+          "r5": -2.6,
+          "r20": -25.5,
+          "r60": -35.6,
+          "gap50": -23.6,
+          "rank": 59
+        },
+        {
+          "ticker": "CORZ",
+          "name": "Core Scientific, Inc.",
+          "r5": -7.8,
+          "r20": -24.9,
+          "r60": -37.0,
+          "gap50": -19.3,
+          "rank": 60
         },
         {
           "ticker": "NTNX",
           "name": "Nutanix, Inc.",
-          "r5": -2.1,
-          "r20": -22.5,
-          "r60": -32.2,
-          "gap50": -24.6,
-          "rank": 62
-        },
-        {
-          "ticker": "HQ",
-          "name": "Horizon Quantum Holdings Ltd.",
-          "r5": -23.4,
-          "r20": -28.4,
-          "r60": -32.4,
-          "gap50": -27.2,
-          "rank": 63
+          "r5": -6.8,
+          "r20": -26.4,
+          "r60": -36.0,
+          "gap50": -26.9,
+          "rank": 61
         },
         {
           "ticker": "CRWV",
           "name": "CoreWeave, Inc.",
-          "r5": -18.1,
-          "r20": -26.3,
-          "r60": -46.3,
-          "gap50": -23.1,
-          "rank": 64
+          "r5": -13.2,
+          "r20": -26.5,
+          "r60": -47.9,
+          "gap50": -27.3,
+          "rank": 62
         },
         {
           "ticker": "PICS",
           "name": "PicS N.V.",
-          "r5": -8.9,
-          "r20": -32.7,
-          "r60": -50.5,
-          "gap50": -42.5,
-          "rank": 65
+          "r5": -3.9,
+          "r20": -28.3,
+          "r60": -47.6,
+          "gap50": -40.1,
+          "rank": 63
         }
       ],
       "rank": 2
@@ -690,231 +672,231 @@
       "industry": "Information Technology Services",
       "name": "IT 서비스",
       "count": 23,
-      "r5": -5.5,
-      "r20": -2.7,
-      "r60": 0.4,
-      "above50": 48,
+      "r5": -3.4,
+      "r20": -3.1,
+      "r60": -0.1,
+      "above50": 43,
       "trend": "섞여 있음",
       "leaders": [
         {
           "ticker": "MAAS",
-          "r20": 48.0
+          "r20": 65.1
         },
         {
           "ticker": "MGRT",
-          "r20": 18.6
+          "r20": 19.6
         },
         {
           "ticker": "IBEX",
-          "r20": 9.1
+          "r20": 13.1
         }
       ],
       "members": [
         {
-          "ticker": "GDYN",
-          "name": "Grid Dynamics Holdings, Inc.",
-          "r5": 1.4,
-          "r20": 7.9,
-          "r60": 86.0,
-          "gap50": 30.0,
+          "ticker": "IBEX",
+          "name": "IBEX Limited",
+          "r5": 0.9,
+          "r20": 13.1,
+          "r60": 51.6,
+          "gap50": 21.3,
           "rank": 1
         },
         {
-          "ticker": "IBEX",
-          "name": "IBEX Limited",
-          "r5": -0.1,
-          "r20": 9.1,
-          "r60": 49.8,
-          "gap50": 18.8,
+          "ticker": "GDYN",
+          "name": "Grid Dynamics Holdings, Inc.",
+          "r5": -3.3,
+          "r20": 6.9,
+          "r60": 77.0,
+          "gap50": 23.4,
           "rank": 2
-        },
-        {
-          "ticker": "MGRT",
-          "name": "Mega Fortune Company Limited",
-          "r5": -7.3,
-          "r20": 18.6,
-          "r60": 16.7,
-          "gap50": 15.7,
-          "rank": 3
-        },
-        {
-          "ticker": "SAIC",
-          "name": "Science Applications Internatio",
-          "r5": -3.5,
-          "r20": 7.0,
-          "r60": 23.1,
-          "gap50": 12.4,
-          "rank": 4
         },
         {
           "ticker": "MAAS",
           "name": "Maase Inc.",
-          "r5": 5.8,
-          "r20": 48.0,
-          "r60": -9.1,
-          "gap50": 29.6,
-          "rank": 5
+          "r5": 19.9,
+          "r20": 65.1,
+          "r60": 4.4,
+          "gap50": 42.8,
+          "rank": 3
+        },
+        {
+          "ticker": "MGRT",
+          "name": "Mega Fortune Company Limited",
+          "r5": 3.1,
+          "r20": 19.6,
+          "r60": 18.6,
+          "gap50": 14.9,
+          "rank": 4
         },
         {
           "ticker": "TASK",
           "name": "TaskUs, Inc.",
-          "r5": -2.3,
-          "r20": 5.1,
-          "r60": 18.1,
-          "gap50": 9.4,
+          "r5": -2.8,
+          "r20": 7.9,
+          "r60": 19.3,
+          "gap50": 9.9,
+          "rank": 5
+        },
+        {
+          "ticker": "SAIC",
+          "name": "Science Applications Internatio",
+          "r5": -5.0,
+          "r20": 6.5,
+          "r60": 20.6,
+          "gap50": 10.4,
           "rank": 6
+        },
+        {
+          "ticker": "FORTY",
+          "name": "Formula Systems (1985) Ltd.",
+          "r5": 0.6,
+          "r20": 7.4,
+          "r60": 9.0,
+          "gap50": 8.5,
+          "rank": 7
         },
         {
           "ticker": "EXLS",
           "name": "ExlService Holdings, Inc.",
-          "r5": -1.0,
-          "r20": 1.7,
-          "r60": 24.6,
-          "gap50": 7.2,
-          "rank": 7
-        },
-        {
-          "ticker": "CDW",
-          "name": "CDW Corporation",
-          "r5": -4.5,
-          "r20": -0.1,
-          "r60": 15.3,
-          "gap50": 7.2,
+          "r5": -3.3,
+          "r20": 3.1,
+          "r60": 25.3,
+          "gap50": 6.3,
           "rank": 8
         },
         {
           "ticker": "WSE",
           "name": "Wise Group plc",
-          "r5": 0.8,
-          "r20": 5.4,
-          "r60": 0.4,
-          "gap50": 3.2,
+          "r5": -0.1,
+          "r20": 8.0,
+          "r60": 0.7,
+          "gap50": 3.6,
           "rank": 9
         },
         {
-          "ticker": "FORTY",
-          "name": "Formula Systems (1985) Ltd.",
-          "r5": -2.3,
-          "r20": -0.8,
-          "r60": 3.9,
-          "gap50": 5.9,
+          "ticker": "CDW",
+          "name": "CDW Corporation",
+          "r5": -8.7,
+          "r20": -2.7,
+          "r60": 12.6,
+          "gap50": 3.7,
           "rank": 10
         },
         {
           "ticker": "CNXC",
           "name": "Concentrix Corporation",
-          "r5": -5.8,
-          "r20": -5.2,
-          "r60": 6.5,
-          "gap50": 2.6,
+          "r5": -7.9,
+          "r20": -6.4,
+          "r60": 5.5,
+          "gap50": -1.4,
           "rank": 11
         },
         {
           "ticker": "CTSH",
           "name": "Cognizant Technology Solutions ",
-          "r5": -3.1,
-          "r20": -2.7,
-          "r60": 1.4,
-          "gap50": -1.0,
+          "r5": -6.4,
+          "r20": -3.1,
+          "r60": -0.1,
+          "gap50": -2.5,
           "rank": 12
-        },
-        {
-          "ticker": "JKHY",
-          "name": "Jack Henry & Associates, Inc.",
-          "r5": -6.0,
-          "r20": -7.7,
-          "r60": 2.1,
-          "gap50": -1.4,
-          "rank": 13
-        },
-        {
-          "ticker": "CIFR",
-          "name": "Cipher Digital Inc.",
-          "r5": 0.3,
-          "r20": 4.2,
-          "r60": -55.7,
-          "gap50": -13.0,
-          "rank": 14
         },
         {
           "ticker": "SHAZ",
           "name": "SharonAI Holdings, Inc.",
-          "r5": -5.5,
-          "r20": -4.5,
-          "r60": -51.7,
-          "gap50": -6.7,
-          "rank": 15
+          "r5": 12.4,
+          "r20": 6.8,
+          "r60": -54.3,
+          "gap50": -2.5,
+          "rank": 13
+        },
+        {
+          "ticker": "JKHY",
+          "name": "Jack Henry & Associates, Inc.",
+          "r5": -11.8,
+          "r20": -12.5,
+          "r60": -1.4,
+          "gap50": -6.6,
+          "rank": 14
         },
         {
           "ticker": "PENG",
           "name": "Penguin Solutions, Inc.",
-          "r5": -13.5,
-          "r20": -18.6,
-          "r60": -16.9,
-          "gap50": -22.4,
-          "rank": 16
+          "r5": -17.2,
+          "r20": -27.6,
+          "r60": -31.0,
+          "gap50": -29.2,
+          "rank": 15
         },
         {
-          "ticker": "CHRN",
-          "name": "ChronoScale Holdings Corporatio",
-          "r5": -23.2,
-          "r20": -18.5,
-          "r60": -49.7,
-          "gap50": -29.5,
-          "rank": 17
+          "ticker": "CIFR",
+          "name": "Cipher Digital Inc.",
+          "r5": -3.4,
+          "r20": -5.5,
+          "r60": -60.1,
+          "gap50": -19.0,
+          "rank": 16
         },
         {
           "ticker": "INOD",
           "name": "Innodata Inc.",
-          "r5": -14.3,
-          "r20": -23.0,
-          "r60": -47.0,
-          "gap50": -34.0,
-          "rank": 18
+          "r5": -6.8,
+          "r20": -19.4,
+          "r60": -48.7,
+          "gap50": -33.1,
+          "rank": 17
         },
         {
-          "ticker": "APLD",
-          "name": "Applied Digital Corporation",
-          "r5": -25.3,
-          "r20": -32.6,
-          "r60": -50.5,
-          "gap50": -31.3,
-          "rank": 19
+          "ticker": "CHRN",
+          "name": "ChronoScale Holdings Corporatio",
+          "r5": -29.0,
+          "r20": -19.0,
+          "r60": -56.3,
+          "gap50": -32.9,
+          "rank": 18
         },
         {
           "ticker": "PONY",
           "name": "Pony AI Inc.",
-          "r5": -7.8,
-          "r20": -37.5,
-          "r60": -55.0,
-          "gap50": -34.7,
-          "rank": 20
+          "r5": -0.6,
+          "r20": -30.0,
+          "r60": -54.9,
+          "gap50": -30.4,
+          "rank": 19
         },
         {
-          "ticker": "KEEL",
-          "name": "Keel Infrastructure Corp.",
-          "r5": -15.4,
-          "r20": -35.0,
-          "r60": -60.4,
-          "gap50": -36.9,
-          "rank": 21
+          "ticker": "APLD",
+          "name": "Applied Digital Corporation",
+          "r5": -25.6,
+          "r20": -36.4,
+          "r60": -59.2,
+          "gap50": -37.7,
+          "rank": 20
         },
         {
           "ticker": "GDS",
           "name": "GDS Holdings Limited",
-          "r5": -7.8,
-          "r20": -45.0,
-          "r60": -59.0,
-          "gap50": -40.3,
-          "rank": 22
+          "r5": 0.3,
+          "r20": -36.8,
+          "r60": -59.5,
+          "gap50": -38.2,
+          "rank": 21
         },
         {
           "ticker": "VNET",
           "name": "VNET Group, Inc.",
-          "r5": -15.7,
-          "r20": -44.4,
-          "r60": -67.9,
-          "gap50": -42.8,
+          "r5": -5.8,
+          "r20": -34.8,
+          "r60": -66.9,
+          "gap50": -39.3,
+          "rank": 22
+        },
+        {
+          "ticker": "KEEL",
+          "name": "Keel Infrastructure Corp.",
+          "r5": -11.0,
+          "r20": -35.6,
+          "r60": -65.2,
+          "gap50": -39.9,
           "rank": 23
         }
       ],
@@ -924,937 +906,109 @@
       "industry": "Scientific & Technical Instruments",
       "name": "과학 · 기술 계측기",
       "count": 7,
-      "r5": -5.1,
-      "r20": -3.0,
-      "r60": -6.8,
-      "above50": 29,
-      "trend": "내리는 중",
+      "r5": -2.4,
+      "r20": 1.9,
+      "r60": -7.4,
+      "above50": 43,
+      "trend": "섞여 있음",
       "leaders": [
         {
           "ticker": "MLAB",
-          "r20": 2.6
+          "r20": 9.6
         },
         {
           "ticker": "ITRI",
-          "r20": 2.1
+          "r20": 5.3
         },
         {
-          "ticker": "ITRN",
-          "r20": -1.1
+          "ticker": "NOVT",
+          "r20": 3.5
         }
       ],
       "members": [
         {
           "ticker": "MLAB",
           "name": "Mesa Laboratories, Inc.",
-          "r5": 0.0,
-          "r20": 2.6,
-          "r60": 14.0,
-          "gap50": 7.7,
+          "r5": 4.5,
+          "r20": 9.6,
+          "r60": 16.5,
+          "gap50": 11.4,
           "rank": 1
         },
         {
           "ticker": "ITRI",
           "name": "Itron, Inc.",
-          "r5": -5.1,
-          "r20": 2.1,
-          "r60": 9.2,
-          "gap50": 6.5,
+          "r5": -2.7,
+          "r20": 5.3,
+          "r60": 11.1,
+          "gap50": 7.2,
           "rank": 2
         },
         {
           "ticker": "ITRN",
           "name": "Ituran Location and Control Ltd",
-          "r5": -1.8,
-          "r20": -1.1,
-          "r60": -4.0,
-          "gap50": -0.9,
+          "r5": -0.1,
+          "r20": 1.9,
+          "r60": -5.1,
+          "gap50": 0.3,
           "rank": 3
-        },
-        {
-          "ticker": "TRMB",
-          "name": "Trimble Inc.",
-          "r5": -1.9,
-          "r20": -5.4,
-          "r60": -6.8,
-          "gap50": -7.7,
-          "rank": 4
         },
         {
           "ticker": "NOVT",
           "name": "Novanta Inc.",
-          "r5": -6.5,
-          "r20": -3.0,
-          "r60": -9.9,
-          "gap50": -9.1,
+          "r5": -2.4,
+          "r20": 3.5,
+          "r60": -9.0,
+          "gap50": -7.3,
+          "rank": 4
+        },
+        {
+          "ticker": "TRMB",
+          "name": "Trimble Inc.",
+          "r5": -2.4,
+          "r20": -4.9,
+          "r60": -7.4,
+          "gap50": -8.1,
           "rank": 5
         },
         {
           "ticker": "MKSI",
           "name": "MKS Inc.",
-          "r5": -13.1,
-          "r20": -14.1,
-          "r60": -17.5,
-          "gap50": -10.6,
+          "r5": -4.3,
+          "r20": -9.8,
+          "r60": -16.8,
+          "gap50": -7.3,
           "rank": 6
         },
         {
           "ticker": "CGNX",
           "name": "Cognex Corporation",
-          "r5": -10.0,
-          "r20": -10.2,
+          "r5": -5.9,
+          "r20": -7.3,
           "r60": -22.7,
-          "gap50": -13.7,
+          "gap50": -12.1,
           "rank": 7
         }
       ],
       "rank": 4
     },
     {
-      "industry": "Electronics & Computer Distribution",
-      "name": "전자 · 컴퓨터 유통",
-      "count": 6,
-      "r5": -2.3,
-      "r20": -4.0,
-      "r60": -2.7,
-      "above50": 17,
-      "trend": "내리는 중",
-      "leaders": [
-        {
-          "ticker": "CLMB",
-          "r20": 1.0
-        },
-        {
-          "ticker": "CNXN",
-          "r20": -0.3
-        },
-        {
-          "ticker": "NSIT",
-          "r20": -3.4
-        }
-      ],
-      "members": [
-        {
-          "ticker": "CLMB",
-          "name": "Climb Global Solutions, Inc.",
-          "r5": -3.5,
-          "r20": 1.0,
-          "r60": 53.7,
-          "gap50": 12.5,
-          "rank": 1
-        },
-        {
-          "ticker": "NSIT",
-          "name": "Insight Enterprises, Inc.",
-          "r5": -0.9,
-          "r20": -3.4,
-          "r60": -0.9,
-          "gap50": -0.6,
-          "rank": 2
-        },
-        {
-          "ticker": "CNXN",
-          "name": "PC Connection, Inc.",
-          "r5": -0.2,
-          "r20": -0.3,
-          "r60": -4.5,
-          "gap50": -3.2,
-          "rank": 3
-        },
-        {
-          "ticker": "NLST",
-          "name": "Netlist, Inc.",
-          "r5": -3.1,
-          "r20": -13.3,
-          "r60": 8.2,
-          "gap50": -7.9,
-          "rank": 4
-        },
-        {
-          "ticker": "SCSC",
-          "name": "ScanSource, Inc.",
-          "r5": -1.5,
-          "r20": -4.6,
-          "r60": -24.8,
-          "gap50": -18.1,
-          "rank": 5
-        },
-        {
-          "ticker": "AVT",
-          "name": "Avnet, Inc.",
-          "r5": -4.9,
-          "r20": -14.1,
-          "r60": -19.5,
-          "gap50": -14.1,
-          "rank": 6
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "industry": "Software - Application",
-      "name": "응용 소프트웨어",
-      "count": 80,
-      "r5": -2.5,
-      "r20": -7.1,
-      "r60": -3.8,
-      "above50": 32,
-      "trend": "섞여 있음",
-      "leaders": [
-        {
-          "ticker": "QNT",
-          "r20": 34.7
-        },
-        {
-          "ticker": "PUBM",
-          "r20": 25.0
-        },
-        {
-          "ticker": "UPBD",
-          "r20": 21.7
-        }
-      ],
-      "members": [
-        {
-          "ticker": "UPBD",
-          "name": "Upbound Group, Inc.",
-          "r5": 3.8,
-          "r20": 21.7,
-          "r60": 72.9,
-          "gap50": 38.7,
-          "rank": 1
-        },
-        {
-          "ticker": "NAVN",
-          "name": "Navan, Inc.",
-          "r5": 5.5,
-          "r20": 20.6,
-          "r60": 41.3,
-          "gap50": 22.1,
-          "rank": 2
-        },
-        {
-          "ticker": "PUBM",
-          "name": "PubMatic, Inc.",
-          "r5": 14.0,
-          "r20": 25.0,
-          "r60": 35.8,
-          "gap50": 21.7,
-          "rank": 3
-        },
-        {
-          "ticker": "DCBO",
-          "name": "Docebo Inc.",
-          "r5": -0.8,
-          "r20": 5.0,
-          "r60": 43.4,
-          "gap50": 15.7,
-          "rank": 4
-        },
-        {
-          "ticker": "AMPL",
-          "name": "Amplitude, Inc.",
-          "r5": -4.5,
-          "r20": 7.7,
-          "r60": 37.6,
-          "gap50": 9.7,
-          "rank": 5
-        },
-        {
-          "ticker": "BRZE",
-          "name": "Braze, Inc.",
-          "r5": -0.3,
-          "r20": -0.1,
-          "r60": 86.8,
-          "gap50": 11.9,
-          "rank": 6
-        },
-        {
-          "ticker": "QNT",
-          "name": "Quantinuum Inc.",
-          "r5": -2.7,
-          "r20": 34.7,
-          "r60": 5.1,
-          "gap50": 40.7,
-          "rank": 7
-        },
-        {
-          "ticker": "PCTY",
-          "name": "Paylocity Holding Corporation",
-          "r5": 0.6,
-          "r20": 2.4,
-          "r60": 25.1,
-          "gap50": 7.6,
-          "rank": 8
-        },
-        {
-          "ticker": "VERX",
-          "name": "Vertex, Inc.",
-          "r5": -6.0,
-          "r20": -1.8,
-          "r60": 39.2,
-          "gap50": 9.7,
-          "rank": 9
-        },
-        {
-          "ticker": "CVLT",
-          "name": "Commvault Systems, Inc.",
-          "r5": -2.0,
-          "r20": 2.5,
-          "r60": 17.7,
-          "gap50": 6.5,
-          "rank": 10
-        },
-        {
-          "ticker": "ROP",
-          "name": "Roper Technologies, Inc.",
-          "r5": -2.1,
-          "r20": -0.5,
-          "r60": 26.4,
-          "gap50": 7.5,
-          "rank": 11
-        },
-        {
-          "ticker": "ADP",
-          "name": "Automatic Data Processing, Inc.",
-          "r5": 0.5,
-          "r20": 3.4,
-          "r60": 15.9,
-          "gap50": 6.4,
-          "rank": 12
-        },
-        {
-          "ticker": "ALRM",
-          "name": "Alarm.com Holdings, Inc.",
-          "r5": -0.5,
-          "r20": 0.8,
-          "r60": 20.4,
-          "gap50": 5.6,
-          "rank": 13
-        },
-        {
-          "ticker": "PTC",
-          "name": "PTC Inc.",
-          "r5": -0.1,
-          "r20": 0.2,
-          "r60": 49.8,
-          "gap50": 1.7,
-          "rank": 14
-        },
-        {
-          "ticker": "DOCU",
-          "name": "DocuSign, Inc.",
-          "r5": 7.8,
-          "r20": 3.2,
-          "r60": 17.5,
-          "gap50": 5.4,
-          "rank": 15
-        },
-        {
-          "ticker": "CHYM",
-          "name": "Chime Financial, Inc.",
-          "r5": -4.3,
-          "r20": 2.7,
-          "r60": 8.7,
-          "gap50": 8.9,
-          "rank": 16
-        },
-        {
-          "ticker": "CCC",
-          "name": "CCC Intelligent Solutions Holdi",
-          "r5": 0.2,
-          "r20": 0.1,
-          "r60": 21.9,
-          "gap50": 2.3,
-          "rank": 17
-        },
-        {
-          "ticker": "FROG",
-          "name": "JFrog Ltd.",
-          "r5": -9.2,
-          "r20": -1.2,
-          "r60": 16.8,
-          "gap50": 5.9,
-          "rank": 18
-        },
-        {
-          "ticker": "YB",
-          "name": "Yuanbao Inc.",
-          "r5": 5.7,
-          "r20": 11.2,
-          "r60": -3.3,
-          "gap50": 5.5,
-          "rank": 19
-        },
-        {
-          "ticker": "PLUS",
-          "name": "ePlus inc.",
-          "r5": -5.9,
-          "r20": 0.2,
-          "r60": 5.5,
-          "gap50": 2.2,
-          "rank": 20
-        },
-        {
-          "ticker": "MANH",
-          "name": "Manhattan Associates, Inc.",
-          "r5": -3.2,
-          "r20": -4.0,
-          "r60": 17.2,
-          "gap50": 3.4,
-          "rank": 21
-        },
-        {
-          "ticker": "INTA",
-          "name": "Intapp, Inc.",
-          "r5": -4.7,
-          "r20": -6.0,
-          "r60": 18.0,
-          "gap50": 0.1,
-          "rank": 22
-        },
-        {
-          "ticker": "DUOL",
-          "name": "Duolingo, Inc.",
-          "r5": 0.9,
-          "r20": -4.1,
-          "r60": 6.2,
-          "gap50": 4.9,
-          "rank": 23
-        },
-        {
-          "ticker": "OCTV",
-          "name": "Octave Intelligence plc",
-          "r5": -8.2,
-          "r20": -2.6,
-          "r60": 13.2,
-          "gap50": -2.1,
-          "rank": 24
-        },
-        {
-          "ticker": "BSY",
-          "name": "Bentley Systems, Incorporated",
-          "r5": -4.5,
-          "r20": -8.9,
-          "r60": 30.2,
-          "gap50": 0.4,
-          "rank": 25
-        },
-        {
-          "ticker": "PAYX",
-          "name": "Paychex, Inc.",
-          "r5": -2.1,
-          "r20": -2.2,
-          "r60": -3.3,
-          "gap50": 0.5,
-          "rank": 26
-        },
-        {
-          "ticker": "BLKB",
-          "name": "Blackbaud, Inc.",
-          "r5": -0.8,
-          "r20": -6.6,
-          "r60": 13.4,
-          "gap50": -1.2,
-          "rank": 27
-        },
-        {
-          "ticker": "SHOP",
-          "name": "Shopify Inc.",
-          "r5": 3.4,
-          "r20": -2.4,
-          "r60": 12.1,
-          "gap50": -5.3,
-          "rank": 28
-        },
-        {
-          "ticker": "SRAD",
-          "name": "Sportradar Group AG",
-          "r5": 1.3,
-          "r20": -3.9,
-          "r60": -4.0,
-          "gap50": 2.0,
-          "rank": 29
-        },
-        {
-          "ticker": "AGYS",
-          "name": "Agilysys, Inc.",
-          "r5": -2.9,
-          "r20": -7.4,
-          "r60": 8.4,
-          "gap50": -0.6,
-          "rank": 30
-        },
-        {
-          "ticker": "MITK",
-          "name": "Mitek Systems, Inc.",
-          "r5": -6.6,
-          "r20": -6.0,
-          "r60": -0.5,
-          "gap50": -0.8,
-          "rank": 31
-        },
-        {
-          "ticker": "DSGX",
-          "name": "The Descartes Systems Group Inc",
-          "r5": 0.2,
-          "r20": -8.0,
-          "r60": 11.7,
-          "gap50": -1.8,
-          "rank": 32
-        },
-        {
-          "ticker": "BSP",
-          "name": "Bending Spoons S.p.A.",
-          "r5": -6.8,
-          "r20": -2.4,
-          "r60": 0.9,
-          "gap50": -7.4,
-          "rank": 33
-        },
-        {
-          "ticker": "RDVT",
-          "name": "Red Violet, Inc.",
-          "r5": 0.7,
-          "r20": -2.8,
-          "r60": -5.8,
-          "gap50": -3.0,
-          "rank": 34
-        },
-        {
-          "ticker": "SPSC",
-          "name": "SPS Commerce, Inc.",
-          "r5": -1.2,
-          "r20": -5.1,
-          "r60": -2.5,
-          "gap50": -5.1,
-          "rank": 35
-        },
-        {
-          "ticker": "FRSH",
-          "name": "Freshworks Inc.",
-          "r5": -1.2,
-          "r20": 0.6,
-          "r60": -4.5,
-          "gap50": -9.1,
-          "rank": 36
-        },
-        {
-          "ticker": "TTAN",
-          "name": "ServiceTitan, Inc.",
-          "r5": 2.1,
-          "r20": -11.0,
-          "r60": 24.1,
-          "gap50": -6.7,
-          "rank": 37
-        },
-        {
-          "ticker": "SSNC",
-          "name": "SS&C Technologies Holdings, Inc",
-          "r5": -0.3,
-          "r20": -4.1,
-          "r60": -5.4,
-          "gap50": -4.5,
-          "rank": 38
-        },
-        {
-          "ticker": "WLTH",
-          "name": "Wealthfront Corporation",
-          "r5": 4.6,
-          "r20": -8.3,
-          "r60": -1.7,
-          "gap50": -4.7,
-          "rank": 39
-        },
-        {
-          "ticker": "CDNS",
-          "name": "Cadence Design Systems, Inc.",
-          "r5": -1.9,
-          "r20": -8.7,
-          "r60": 7.4,
-          "gap50": -6.8,
-          "rank": 40
-        },
-        {
-          "ticker": "ZM",
-          "name": "Zoom Communications, Inc.",
-          "r5": -1.8,
-          "r20": -9.0,
-          "r60": -2.9,
-          "gap50": -4.3,
-          "rank": 41
-        },
-        {
-          "ticker": "STRC",
-          "name": "Strategy Inc - Variable Rate Se",
-          "r5": -1.1,
-          "r20": -7.1,
-          "r60": -4.3,
-          "gap50": -5.3,
-          "rank": 42
-        },
-        {
-          "ticker": "APPF",
-          "name": "AppFolio, Inc.",
-          "r5": -2.5,
-          "r20": -8.7,
-          "r60": -7.2,
-          "gap50": -3.6,
-          "rank": 43
-        },
-        {
-          "ticker": "FSLY",
-          "name": "Fastly, Inc.",
-          "r5": -4.6,
-          "r20": 6.2,
-          "r60": -22.2,
-          "gap50": -12.4,
-          "rank": 44
-        },
-        {
-          "ticker": "KARO",
-          "name": "Karooooo Ltd.",
-          "r5": -4.1,
-          "r20": -7.1,
-          "r60": -11.7,
-          "gap50": -4.3,
-          "rank": 45
-        },
-        {
-          "ticker": "ADSK",
-          "name": "Autodesk, Inc.",
-          "r5": -2.5,
-          "r20": -11.1,
-          "r60": 4.9,
-          "gap50": -5.8,
-          "rank": 46
-        },
-        {
-          "ticker": "DSP",
-          "name": "Viant Technology Inc.",
-          "r5": -1.9,
-          "r20": -5.2,
-          "r60": -8.2,
-          "gap50": -8.3,
-          "rank": 47
-        },
-        {
-          "ticker": "LIF",
-          "name": "Life360, Inc.",
-          "r5": -5.5,
-          "r20": -11.9,
-          "r60": -3.3,
-          "gap50": -7.7,
-          "rank": 48
-        },
-        {
-          "ticker": "LYFT",
-          "name": "Lyft, Inc.",
-          "r5": -11.2,
-          "r20": -12.6,
-          "r60": -3.6,
-          "gap50": -9.3,
-          "rank": 49
-        },
-        {
-          "ticker": "SPT",
-          "name": "Sprout Social, Inc",
-          "r5": -2.9,
-          "r20": -10.1,
-          "r60": -9.0,
-          "gap50": -8.7,
-          "rank": 50
-        },
-        {
-          "ticker": "BL",
-          "name": "BlackLine, Inc.",
-          "r5": -4.7,
-          "r20": -8.3,
-          "r60": -10.7,
-          "gap50": -13.6,
-          "rank": 51
-        },
-        {
-          "ticker": "NICE",
-          "name": "NICE Ltd",
-          "r5": 1.7,
-          "r20": -6.5,
-          "r60": -16.4,
-          "gap50": -14.3,
-          "rank": 52
-        },
-        {
-          "ticker": "DDOG",
-          "name": "Datadog, Inc.",
-          "r5": -5.5,
-          "r20": -2.4,
-          "r60": -22.0,
-          "gap50": -18.1,
-          "rank": 53
-        },
-        {
-          "ticker": "GRAB",
-          "name": "Grab Holdings Limited",
-          "r5": -3.4,
-          "r20": -17.9,
-          "r60": -4.7,
-          "gap50": -8.4,
-          "rank": 54
-        },
-        {
-          "ticker": "STRF",
-          "name": "Strategy Inc - 10.00% Series A ",
-          "r5": -4.6,
-          "r20": -11.9,
-          "r60": -12.3,
-          "gap50": -9.9,
-          "rank": 55
-        },
-        {
-          "ticker": "OTEX",
-          "name": "Open Text Corporation",
-          "r5": -5.7,
-          "r20": -13.5,
-          "r60": -7.8,
-          "gap50": -11.9,
-          "rank": 56
-        },
-        {
-          "ticker": "WDAY",
-          "name": "Workday, Inc.",
-          "r5": -2.4,
-          "r20": -12.9,
-          "r60": -11.4,
-          "gap50": -11.6,
-          "rank": 57
-        },
-        {
-          "ticker": "PEGA",
-          "name": "Pegasystems Inc.",
-          "r5": -4.1,
-          "r20": -11.0,
-          "r60": -24.1,
-          "gap50": -14.1,
-          "rank": 58
-        },
-        {
-          "ticker": "APPS",
-          "name": "Digital Turbine, Inc.",
-          "r5": 0.0,
-          "r20": -6.6,
-          "r60": -33.1,
-          "gap50": -16.9,
-          "rank": 59
-        },
-        {
-          "ticker": "GTM",
-          "name": "ZoomInfo Technologies Inc.",
-          "r5": -5.9,
-          "r20": -9.0,
-          "r60": -25.4,
-          "gap50": -15.6,
-          "rank": 60
-        },
-        {
-          "ticker": "IDCC",
-          "name": "InterDigital, Inc.",
-          "r5": -0.7,
-          "r20": -13.8,
-          "r60": -21.1,
-          "gap50": -13.2,
-          "rank": 61
-        },
-        {
-          "ticker": "STRD",
-          "name": "Strategy Inc - 10.00% Series A ",
-          "r5": -2.4,
-          "r20": -15.0,
-          "r60": -17.2,
-          "gap50": -13.3,
-          "rank": 62
-        },
-        {
-          "ticker": "STRK",
-          "name": "Strategy Inc - 8.00% Series A P",
-          "r5": -1.2,
-          "r20": -15.6,
-          "r60": -16.1,
-          "gap50": -14.3,
-          "rank": 63
-        },
-        {
-          "ticker": "INTU",
-          "name": "Intuit Inc.",
-          "r5": 0.5,
-          "r20": -20.1,
-          "r60": -13.9,
-          "gap50": -12.1,
-          "rank": 64
-        },
-        {
-          "ticker": "ADBE",
-          "name": "Adobe Inc.",
-          "r5": -8.0,
-          "r20": -15.7,
-          "r60": -20.0,
-          "gap50": -15.7,
-          "rank": 65
-        },
-        {
-          "ticker": "KC",
-          "name": "Kingsoft Cloud Holdings Limited",
-          "r5": -1.8,
-          "r20": -18.5,
-          "r60": -26.3,
-          "gap50": -11.6,
-          "rank": 66
-        },
-        {
-          "ticker": "ADEA",
-          "name": "Adeia Inc.",
-          "r5": -2.9,
-          "r20": -9.3,
-          "r60": -37.8,
-          "gap50": -17.4,
-          "rank": 67
-        },
-        {
-          "ticker": "NCNO",
-          "name": "nCino, Inc.",
-          "r5": -5.8,
-          "r20": -19.4,
-          "r60": -16.9,
-          "gap50": -14.7,
-          "rank": 68
-        },
-        {
-          "ticker": "PDFS",
-          "name": "PDF Solutions, Inc.",
-          "r5": -10.4,
-          "r20": -17.9,
-          "r60": -18.3,
-          "gap50": -16.2,
-          "rank": 69
-        },
-        {
-          "ticker": "ALKT",
-          "name": "Alkami Technology, Inc.",
-          "r5": -5.9,
-          "r20": -16.4,
-          "r60": -38.0,
-          "gap50": -14.7,
-          "rank": 70
-        },
-        {
-          "ticker": "EVCM",
-          "name": "EverCommerce Inc.",
-          "r5": -2.9,
-          "r20": -14.9,
-          "r60": -26.4,
-          "gap50": -25.3,
-          "rank": 71
-        },
-        {
-          "ticker": "MNDY",
-          "name": "monday.com Ltd.",
-          "r5": -7.3,
-          "r20": -16.3,
-          "r60": -30.9,
-          "gap50": -22.5,
-          "rank": 72
-        },
-        {
-          "ticker": "DJCO",
-          "name": "Daily Journal Corp. (S.C.)",
-          "r5": -1.3,
-          "r20": -24.8,
-          "r60": -26.0,
-          "gap50": -16.1,
-          "rank": 73
-        },
-        {
-          "ticker": "TEAM",
-          "name": "Atlassian Corporation",
-          "r5": -10.5,
-          "r20": -16.5,
-          "r60": -33.1,
-          "gap50": -27.4,
-          "rank": 74
-        },
-        {
-          "ticker": "DAVE",
-          "name": "Dave Inc.",
-          "r5": -4.5,
-          "r20": -18.1,
-          "r60": -36.9,
-          "gap50": -23.2,
-          "rank": 75
-        },
-        {
-          "ticker": "WRD",
-          "name": "WERIDE INC.",
-          "r5": -8.0,
-          "r20": -30.1,
-          "r60": -43.6,
-          "gap50": -22.7,
-          "rank": 76
-        },
-        {
-          "ticker": "BULL",
-          "name": "Webull Corporation",
-          "r5": -7.6,
-          "r20": -24.8,
-          "r60": -50.5,
-          "gap50": -27.2,
-          "rank": 77
-        },
-        {
-          "ticker": "SOUN",
-          "name": "SoundHound AI, Inc.",
-          "r5": -17.3,
-          "r20": -31.0,
-          "r60": -54.5,
-          "gap50": -32.8,
-          "rank": 78
-        },
-        {
-          "ticker": "MSTR",
-          "name": "Strategy Inc",
-          "r5": -9.6,
-          "r20": -47.6,
-          "r60": -49.1,
-          "gap50": -46.1,
-          "rank": 79
-        },
-        {
-          "ticker": "BTDR",
-          "name": "Bitdeer Technologies Group",
-          "r5": -7.8,
-          "r20": -49.5,
-          "r60": -67.8,
-          "gap50": -43.9,
-          "rank": 80
-        }
-      ],
-      "rank": 6
-    },
-    {
       "industry": "Communication Equipment",
       "name": "통신 장비",
       "count": 16,
-      "r5": -5.4,
-      "r20": -4.9,
-      "r60": -9.6,
-      "above50": 31,
-      "trend": "섞여 있음",
+      "r5": -2.7,
+      "r20": -2.4,
+      "r60": -10.9,
+      "above50": 25,
+      "trend": "내리는 중",
       "leaders": [
         {
-          "ticker": "CSCO",
-          "r20": 16.8
+          "ticker": "FEIM",
+          "r20": 16.4
         },
         {
-          "ticker": "FEIM",
-          "r20": 14.0
+          "ticker": "CSCO",
+          "r20": 16.1
         },
         {
           "ticker": "EXTR",
@@ -1863,148 +1017,976 @@
       ],
       "members": [
         {
-          "ticker": "CSCO",
-          "name": "Cisco Systems, Inc.",
-          "r5": 7.9,
-          "r20": 16.8,
-          "r60": 9.2,
-          "gap50": 11.6,
-          "rank": 1
-        },
-        {
           "ticker": "EXTR",
           "name": "Extreme Networks, Inc.",
-          "r5": 0.0,
+          "r5": 0.4,
           "r20": 6.0,
-          "r60": 29.1,
-          "gap50": 14.2,
-          "rank": 2
+          "r60": 29.2,
+          "gap50": 15.8,
+          "rank": 1
         },
         {
           "ticker": "FEIM",
           "name": "Frequency Electronics, Inc.",
-          "r5": 22.4,
-          "r20": 14.0,
-          "r60": -8.0,
-          "gap50": 17.2,
+          "r5": 27.4,
+          "r20": 16.4,
+          "r60": -6.6,
+          "gap50": 18.1,
+          "rank": 2
+        },
+        {
+          "ticker": "CSCO",
+          "name": "Cisco Systems, Inc.",
+          "r5": 8.2,
+          "r20": 16.1,
+          "r60": 7.4,
+          "gap50": 12.1,
           "rank": 3
         },
         {
           "ticker": "HLIT",
           "name": "Harmonic Inc.",
-          "r5": -5.0,
-          "r20": 2.0,
-          "r60": -5.5,
-          "gap50": 0.9,
+          "r5": -1.0,
+          "r20": -0.3,
+          "r60": -5.0,
+          "gap50": -0.0,
           "rank": 4
         },
         {
-          "ticker": "TSAT",
-          "name": "Telesat Corporation",
-          "r5": 3.4,
-          "r20": -2.8,
-          "r60": -3.6,
-          "gap50": 6.9,
+          "ticker": "NTGR",
+          "name": "NETGEAR, Inc.",
+          "r5": -1.6,
+          "r20": 2.3,
+          "r60": -10.2,
+          "gap50": -2.8,
           "rank": 5
         },
         {
           "ticker": "ERIC",
           "name": "Ericsson",
-          "r5": -3.1,
-          "r20": -4.9,
-          "r60": 0.7,
-          "gap50": -2.0,
+          "r5": -2.9,
+          "r20": -5.3,
+          "r60": -2.4,
+          "gap50": -2.7,
           "rank": 6
         },
         {
-          "ticker": "VSAT",
-          "name": "ViaSat, Inc.",
-          "r5": -10.0,
-          "r20": -10.1,
-          "r60": -4.8,
-          "gap50": -0.7,
+          "ticker": "TSAT",
+          "name": "Telesat Corporation",
+          "r5": 2.1,
+          "r20": -0.5,
+          "r60": -12.6,
+          "gap50": 2.6,
           "rank": 7
-        },
-        {
-          "ticker": "NTGR",
-          "name": "NETGEAR, Inc.",
-          "r5": -5.8,
-          "r20": 0.0,
-          "r60": -11.6,
-          "gap50": -5.2,
-          "rank": 8
         },
         {
           "ticker": "VIAV",
           "name": "Viavi Solutions Inc.",
-          "r5": -4.9,
-          "r20": -4.8,
-          "r60": -8.9,
-          "gap50": -6.8,
-          "rank": 9
+          "r5": 0.8,
+          "r20": -4.1,
+          "r60": -10.2,
+          "gap50": -6.7,
+          "rank": 8
         },
         {
           "ticker": "ZBRA",
           "name": "Zebra Technologies Corporation",
-          "r5": -7.0,
-          "r20": -6.5,
-          "r60": -10.3,
-          "gap50": -12.3,
+          "r5": -7.4,
+          "r20": -3.2,
+          "r60": -11.5,
+          "gap50": -11.5,
+          "rank": 9
+        },
+        {
+          "ticker": "VSAT",
+          "name": "ViaSat, Inc.",
+          "r5": -8.3,
+          "r20": -8.1,
+          "r60": -10.4,
+          "gap50": -3.6,
           "rank": 10
         },
         {
           "ticker": "VISN",
           "name": "Vistance Networks, Inc.",
-          "r5": -7.7,
-          "r20": -1.1,
-          "r60": -38.3,
-          "gap50": -22.7,
+          "r5": -3.6,
+          "r20": 1.5,
+          "r60": -37.1,
+          "gap50": -21.1,
           "rank": 11
         },
         {
           "ticker": "DGII",
           "name": "Digi International Inc.",
-          "r5": -3.0,
-          "r20": -15.3,
-          "r60": -19.2,
-          "gap50": -14.1,
+          "r5": -2.9,
+          "r20": -1.6,
+          "r60": -20.8,
+          "gap50": -12.4,
           "rank": 12
         },
         {
           "ticker": "LITE",
           "name": "Lumentum Holdings Inc.",
-          "r5": -7.5,
-          "r20": -12.6,
-          "r60": -38.4,
-          "gap50": -22.4,
+          "r5": -2.5,
+          "r20": -9.8,
+          "r60": -37.0,
+          "gap50": -21.8,
           "rank": 13
         },
         {
           "ticker": "ONDS",
           "name": "Ondas Inc",
-          "r5": -8.0,
-          "r20": -28.5,
-          "r60": -43.1,
-          "gap50": -25.5,
+          "r5": -7.5,
+          "r20": -24.5,
+          "r60": -45.7,
+          "gap50": -26.2,
           "rank": 14
         },
         {
           "ticker": "ASTS",
           "name": "AST SpaceMobile, Inc.",
-          "r5": -17.0,
-          "r20": -31.1,
-          "r60": -57.5,
-          "gap50": -32.7,
+          "r5": -14.4,
+          "r20": -30.7,
+          "r60": -61.9,
+          "gap50": -35.0,
           "rank": 15
         },
         {
           "ticker": "AAOI",
           "name": "Applied Optoelectronics, Inc.",
-          "r5": -19.7,
-          "r20": -37.1,
-          "r60": -63.7,
-          "gap50": -46.1,
+          "r5": -11.1,
+          "r20": -34.0,
+          "r60": -64.4,
+          "gap50": -45.2,
           "rank": 16
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "industry": "Software - Application",
+      "name": "응용 소프트웨어",
+      "count": 80,
+      "r5": -4.1,
+      "r20": -7.9,
+      "r60": -4.3,
+      "above50": 30,
+      "trend": "섞여 있음",
+      "leaders": [
+        {
+          "ticker": "QNT",
+          "r20": 34.9
+        },
+        {
+          "ticker": "UPBD",
+          "r20": 31.8
+        },
+        {
+          "ticker": "NAVN",
+          "r20": 23.8
+        }
+      ],
+      "members": [
+        {
+          "ticker": "UPBD",
+          "name": "Upbound Group, Inc.",
+          "r5": 3.8,
+          "r20": 31.8,
+          "r60": 78.2,
+          "gap50": 40.0,
+          "rank": 1
+        },
+        {
+          "ticker": "NAVN",
+          "name": "Navan, Inc.",
+          "r5": 9.1,
+          "r20": 23.8,
+          "r60": 46.6,
+          "gap50": 23.4,
+          "rank": 2
+        },
+        {
+          "ticker": "PUBM",
+          "name": "PubMatic, Inc.",
+          "r5": 6.0,
+          "r20": 19.8,
+          "r60": 31.5,
+          "gap50": 20.7,
+          "rank": 3
+        },
+        {
+          "ticker": "DCBO",
+          "name": "Docebo Inc.",
+          "r5": 0.1,
+          "r20": 4.6,
+          "r60": 43.2,
+          "gap50": 13.0,
+          "rank": 4
+        },
+        {
+          "ticker": "AMPL",
+          "name": "Amplitude, Inc.",
+          "r5": -6.1,
+          "r20": 5.8,
+          "r60": 32.7,
+          "gap50": 8.0,
+          "rank": 5
+        },
+        {
+          "ticker": "BRZE",
+          "name": "Braze, Inc.",
+          "r5": -0.3,
+          "r20": -0.3,
+          "r60": 86.4,
+          "gap50": 10.8,
+          "rank": 6
+        },
+        {
+          "ticker": "DUOL",
+          "name": "Duolingo, Inc.",
+          "r5": 4.0,
+          "r20": 6.6,
+          "r60": 14.1,
+          "gap50": 11.5,
+          "rank": 7
+        },
+        {
+          "ticker": "ALRM",
+          "name": "Alarm.com Holdings, Inc.",
+          "r5": -1.4,
+          "r20": 1.6,
+          "r60": 24.4,
+          "gap50": 6.2,
+          "rank": 8
+        },
+        {
+          "ticker": "CHYM",
+          "name": "Chime Financial, Inc.",
+          "r5": -2.8,
+          "r20": 3.7,
+          "r60": 11.5,
+          "gap50": 9.3,
+          "rank": 9
+        },
+        {
+          "ticker": "VERX",
+          "name": "Vertex, Inc.",
+          "r5": -7.8,
+          "r20": -3.3,
+          "r60": 39.5,
+          "gap50": 6.8,
+          "rank": 10
+        },
+        {
+          "ticker": "SHOP",
+          "name": "Shopify Inc.",
+          "r5": 9.1,
+          "r20": 5.3,
+          "r60": 20.2,
+          "gap50": 0.3,
+          "rank": 11
+        },
+        {
+          "ticker": "DOCU",
+          "name": "DocuSign, Inc.",
+          "r5": -6.8,
+          "r20": 2.7,
+          "r60": 16.5,
+          "gap50": 4.5,
+          "rank": 12
+        },
+        {
+          "ticker": "PTC",
+          "name": "PTC Inc.",
+          "r5": 0.0,
+          "r20": 0.1,
+          "r60": 46.2,
+          "gap50": 1.3,
+          "rank": 13
+        },
+        {
+          "ticker": "CVLT",
+          "name": "Commvault Systems, Inc.",
+          "r5": -5.9,
+          "r20": 2.1,
+          "r60": 14.0,
+          "gap50": 5.5,
+          "rank": 14
+        },
+        {
+          "ticker": "PCTY",
+          "name": "Paylocity Holding Corporation",
+          "r5": -3.8,
+          "r20": 0.3,
+          "r60": 22.8,
+          "gap50": 4.5,
+          "rank": 15
+        },
+        {
+          "ticker": "ROP",
+          "name": "Roper Technologies, Inc.",
+          "r5": -5.0,
+          "r20": -2.1,
+          "r60": 24.8,
+          "gap50": 5.3,
+          "rank": 16
+        },
+        {
+          "ticker": "QNT",
+          "name": "Quantinuum Inc.",
+          "r5": -1.9,
+          "r20": 34.9,
+          "r60": -7.3,
+          "gap50": 30.0,
+          "rank": 17
+        },
+        {
+          "ticker": "ADP",
+          "name": "Automatic Data Processing, Inc.",
+          "r5": -2.6,
+          "r20": 1.2,
+          "r60": 14.5,
+          "gap50": 4.4,
+          "rank": 18
+        },
+        {
+          "ticker": "YB",
+          "name": "Yuanbao Inc.",
+          "r5": 5.3,
+          "r20": 8.3,
+          "r60": -2.0,
+          "gap50": 5.2,
+          "rank": 19
+        },
+        {
+          "ticker": "CCC",
+          "name": "CCC Intelligent Solutions Holdi",
+          "r5": 0.1,
+          "r20": 0.2,
+          "r60": 16.7,
+          "gap50": 1.9,
+          "rank": 20
+        },
+        {
+          "ticker": "SRAD",
+          "name": "Sportradar Group AG",
+          "r5": 2.3,
+          "r20": 1.2,
+          "r60": 5.7,
+          "gap50": 4.7,
+          "rank": 21
+        },
+        {
+          "ticker": "MANH",
+          "name": "Manhattan Associates, Inc.",
+          "r5": -5.9,
+          "r20": -5.6,
+          "r60": 14.7,
+          "gap50": 0.3,
+          "rank": 22
+        },
+        {
+          "ticker": "PLUS",
+          "name": "ePlus inc.",
+          "r5": -6.9,
+          "r20": -0.3,
+          "r60": 5.2,
+          "gap50": 1.6,
+          "rank": 23
+        },
+        {
+          "ticker": "FROG",
+          "name": "JFrog Ltd.",
+          "r5": -13.1,
+          "r20": -5.6,
+          "r60": 11.1,
+          "gap50": 2.1,
+          "rank": 24
+        },
+        {
+          "ticker": "INTA",
+          "name": "Intapp, Inc.",
+          "r5": -9.9,
+          "r20": -6.4,
+          "r60": 17.1,
+          "gap50": -1.8,
+          "rank": 25
+        },
+        {
+          "ticker": "BSY",
+          "name": "Bentley Systems, Incorporated",
+          "r5": -6.4,
+          "r20": -9.3,
+          "r60": 27.6,
+          "gap50": -1.0,
+          "rank": 26
+        },
+        {
+          "ticker": "BSP",
+          "name": "Bending Spoons S.p.A.",
+          "r5": -2.0,
+          "r20": 0.0,
+          "r60": 5.6,
+          "gap50": -5.1,
+          "rank": 27
+        },
+        {
+          "ticker": "BLKB",
+          "name": "Blackbaud, Inc.",
+          "r5": -3.6,
+          "r20": -7.7,
+          "r60": 14.0,
+          "gap50": -4.1,
+          "rank": 28
+        },
+        {
+          "ticker": "OCTV",
+          "name": "Octave Intelligence plc",
+          "r5": -10.9,
+          "r20": -5.4,
+          "r60": 8.6,
+          "gap50": -4.8,
+          "rank": 29
+        },
+        {
+          "ticker": "WLTH",
+          "name": "Wealthfront Corporation",
+          "r5": -3.2,
+          "r20": -2.2,
+          "r60": -1.2,
+          "gap50": -4.8,
+          "rank": 30
+        },
+        {
+          "ticker": "PAYX",
+          "name": "Paychex, Inc.",
+          "r5": -4.5,
+          "r20": -3.6,
+          "r60": -4.7,
+          "gap50": -1.3,
+          "rank": 31
+        },
+        {
+          "ticker": "AGYS",
+          "name": "Agilysys, Inc.",
+          "r5": -5.2,
+          "r20": -8.0,
+          "r60": 9.4,
+          "gap50": -2.9,
+          "rank": 32
+        },
+        {
+          "ticker": "DSGX",
+          "name": "The Descartes Systems Group Inc",
+          "r5": -1.0,
+          "r20": -8.6,
+          "r60": 9.5,
+          "gap50": -3.1,
+          "rank": 33
+        },
+        {
+          "ticker": "SSNC",
+          "name": "SS&C Technologies Holdings, Inc",
+          "r5": -0.4,
+          "r20": -3.5,
+          "r60": -4.3,
+          "gap50": -3.9,
+          "rank": 34
+        },
+        {
+          "ticker": "DSP",
+          "name": "Viant Technology Inc.",
+          "r5": -4.9,
+          "r20": -5.3,
+          "r60": 9.6,
+          "gap50": -11.0,
+          "rank": 35
+        },
+        {
+          "ticker": "TTAN",
+          "name": "ServiceTitan, Inc.",
+          "r5": -6.6,
+          "r20": -11.5,
+          "r60": 32.7,
+          "gap50": -7.9,
+          "rank": 36
+        },
+        {
+          "ticker": "APPF",
+          "name": "AppFolio, Inc.",
+          "r5": -6.2,
+          "r20": -7.8,
+          "r60": -6.5,
+          "gap50": -3.6,
+          "rank": 37
+        },
+        {
+          "ticker": "KARO",
+          "name": "Karooooo Ltd.",
+          "r5": -5.2,
+          "r20": -6.3,
+          "r60": -13.3,
+          "gap50": -4.2,
+          "rank": 38
+        },
+        {
+          "ticker": "SPSC",
+          "name": "SPS Commerce, Inc.",
+          "r5": -4.1,
+          "r20": -6.6,
+          "r60": -4.4,
+          "gap50": -7.1,
+          "rank": 39
+        },
+        {
+          "ticker": "STRC",
+          "name": "Strategy Inc - Variable Rate Se",
+          "r5": 5.9,
+          "r20": -7.8,
+          "r60": -6.0,
+          "gap50": -5.8,
+          "rank": 40
+        },
+        {
+          "ticker": "MITK",
+          "name": "Mitek Systems, Inc.",
+          "r5": -12.9,
+          "r20": -8.9,
+          "r60": -3.9,
+          "gap50": -6.0,
+          "rank": 41
+        },
+        {
+          "ticker": "CDNS",
+          "name": "Cadence Design Systems, Inc.",
+          "r5": 2.5,
+          "r20": -10.0,
+          "r60": 6.9,
+          "gap50": -6.6,
+          "rank": 42
+        },
+        {
+          "ticker": "ADSK",
+          "name": "Autodesk, Inc.",
+          "r5": -4.4,
+          "r20": -10.9,
+          "r60": 5.7,
+          "gap50": -6.0,
+          "rank": 43
+        },
+        {
+          "ticker": "ZM",
+          "name": "Zoom Communications, Inc.",
+          "r5": -2.1,
+          "r20": -9.7,
+          "r60": -4.2,
+          "gap50": -5.2,
+          "rank": 44
+        },
+        {
+          "ticker": "FRSH",
+          "name": "Freshworks Inc.",
+          "r5": -7.5,
+          "r20": -7.0,
+          "r60": -7.4,
+          "gap50": -11.8,
+          "rank": 45
+        },
+        {
+          "ticker": "LYFT",
+          "name": "Lyft, Inc.",
+          "r5": -11.7,
+          "r20": -10.6,
+          "r60": -4.2,
+          "gap50": -10.9,
+          "rank": 46
+        },
+        {
+          "ticker": "FSLY",
+          "name": "Fastly, Inc.",
+          "r5": -10.5,
+          "r20": 3.3,
+          "r60": -27.7,
+          "gap50": -14.4,
+          "rank": 47
+        },
+        {
+          "ticker": "GRAB",
+          "name": "Grab Holdings Limited",
+          "r5": 0.0,
+          "r20": -13.9,
+          "r60": -0.7,
+          "gap50": -6.3,
+          "rank": 48
+        },
+        {
+          "ticker": "APPS",
+          "name": "Digital Turbine, Inc.",
+          "r5": 3.5,
+          "r20": 1.8,
+          "r60": -32.2,
+          "gap50": -14.0,
+          "rank": 49
+        },
+        {
+          "ticker": "SPT",
+          "name": "Sprout Social, Inc",
+          "r5": -6.5,
+          "r20": -12.2,
+          "r60": -6.5,
+          "gap50": -9.9,
+          "rank": 50
+        },
+        {
+          "ticker": "KC",
+          "name": "Kingsoft Cloud Holdings Limited",
+          "r5": 7.3,
+          "r20": -9.0,
+          "r60": -23.7,
+          "gap50": -8.4,
+          "rank": 51
+        },
+        {
+          "ticker": "STRF",
+          "name": "Strategy Inc - 10.00% Series A ",
+          "r5": -1.7,
+          "r20": -12.0,
+          "r60": -13.8,
+          "gap50": -10.1,
+          "rank": 52
+        },
+        {
+          "ticker": "LIF",
+          "name": "Life360, Inc.",
+          "r5": -5.7,
+          "r20": -13.8,
+          "r60": -6.6,
+          "gap50": -11.6,
+          "rank": 53
+        },
+        {
+          "ticker": "ADEA",
+          "name": "Adeia Inc.",
+          "r5": 1.7,
+          "r20": -4.4,
+          "r60": -36.2,
+          "gap50": -14.7,
+          "rank": 54
+        },
+        {
+          "ticker": "RDVT",
+          "name": "Red Violet, Inc.",
+          "r5": -10.5,
+          "r20": -13.2,
+          "r60": -14.5,
+          "gap50": -11.9,
+          "rank": 55
+        },
+        {
+          "ticker": "IDCC",
+          "name": "InterDigital, Inc.",
+          "r5": -2.3,
+          "r20": -11.4,
+          "r60": -18.7,
+          "gap50": -12.0,
+          "rank": 56
+        },
+        {
+          "ticker": "INTU",
+          "name": "Intuit Inc.",
+          "r5": 0.7,
+          "r20": -18.1,
+          "r60": -11.0,
+          "gap50": -10.6,
+          "rank": 57
+        },
+        {
+          "ticker": "STRD",
+          "name": "Strategy Inc - 10.00% Series A ",
+          "r5": 3.6,
+          "r20": -12.9,
+          "r60": -17.9,
+          "gap50": -12.5,
+          "rank": 58
+        },
+        {
+          "ticker": "WDAY",
+          "name": "Workday, Inc.",
+          "r5": -5.2,
+          "r20": -13.7,
+          "r60": -17.5,
+          "gap50": -12.5,
+          "rank": 59
+        },
+        {
+          "ticker": "NICE",
+          "name": "NICE Ltd",
+          "r5": 0.3,
+          "r20": -9.4,
+          "r60": -19.0,
+          "gap50": -16.5,
+          "rank": 60
+        },
+        {
+          "ticker": "ADBE",
+          "name": "Adobe Inc.",
+          "r5": -5.5,
+          "r20": -13.4,
+          "r60": -18.3,
+          "gap50": -12.9,
+          "rank": 61
+        },
+        {
+          "ticker": "OTEX",
+          "name": "Open Text Corporation",
+          "r5": -7.0,
+          "r20": -15.5,
+          "r60": -10.9,
+          "gap50": -14.3,
+          "rank": 62
+        },
+        {
+          "ticker": "STRK",
+          "name": "Strategy Inc - 8.00% Series A P",
+          "r5": 8.3,
+          "r20": -14.0,
+          "r60": -17.3,
+          "gap50": -13.7,
+          "rank": 63
+        },
+        {
+          "ticker": "BL",
+          "name": "BlackLine, Inc.",
+          "r5": -5.8,
+          "r20": -13.8,
+          "r60": -13.9,
+          "gap50": -15.5,
+          "rank": 64
+        },
+        {
+          "ticker": "PEGA",
+          "name": "Pegasystems Inc.",
+          "r5": -5.6,
+          "r20": -13.8,
+          "r60": -23.4,
+          "gap50": -14.8,
+          "rank": 65
+        },
+        {
+          "ticker": "DDOG",
+          "name": "Datadog, Inc.",
+          "r5": -10.4,
+          "r20": -9.4,
+          "r60": -29.2,
+          "gap50": -23.1,
+          "rank": 66
+        },
+        {
+          "ticker": "DAVE",
+          "name": "Dave Inc.",
+          "r5": 5.1,
+          "r20": -10.7,
+          "r60": -33.0,
+          "gap50": -20.1,
+          "rank": 67
+        },
+        {
+          "ticker": "EVCM",
+          "name": "EverCommerce Inc.",
+          "r5": 1.1,
+          "r20": -14.0,
+          "r60": -21.8,
+          "gap50": -22.7,
+          "rank": 68
+        },
+        {
+          "ticker": "PDFS",
+          "name": "PDF Solutions, Inc.",
+          "r5": -4.1,
+          "r20": -17.5,
+          "r60": -23.4,
+          "gap50": -17.2,
+          "rank": 69
+        },
+        {
+          "ticker": "NCNO",
+          "name": "nCino, Inc.",
+          "r5": -11.4,
+          "r20": -22.1,
+          "r60": -18.6,
+          "gap50": -17.5,
+          "rank": 70
+        },
+        {
+          "ticker": "DJCO",
+          "name": "Daily Journal Corp. (S.C.)",
+          "r5": -2.2,
+          "r20": -24.3,
+          "r60": -24.7,
+          "gap50": -15.3,
+          "rank": 71
+        },
+        {
+          "ticker": "MNDY",
+          "name": "monday.com Ltd.",
+          "r5": -7.7,
+          "r20": -17.2,
+          "r60": -29.3,
+          "gap50": -23.6,
+          "rank": 72
+        },
+        {
+          "ticker": "ALKT",
+          "name": "Alkami Technology, Inc.",
+          "r5": -8.1,
+          "r20": -17.8,
+          "r60": -38.9,
+          "gap50": -16.5,
+          "rank": 73
+        },
+        {
+          "ticker": "GTM",
+          "name": "ZoomInfo Technologies Inc.",
+          "r5": -17.7,
+          "r20": -19.2,
+          "r60": -33.7,
+          "gap50": -25.7,
+          "rank": 74
+        },
+        {
+          "ticker": "WRD",
+          "name": "WERIDE INC.",
+          "r5": 2.2,
+          "r20": -22.6,
+          "r60": -42.0,
+          "gap50": -18.4,
+          "rank": 75
+        },
+        {
+          "ticker": "TEAM",
+          "name": "Atlassian Corporation",
+          "r5": -9.4,
+          "r20": -18.8,
+          "r60": -35.8,
+          "gap50": -29.0,
+          "rank": 76
+        },
+        {
+          "ticker": "BULL",
+          "name": "Webull Corporation",
+          "r5": -3.4,
+          "r20": -24.4,
+          "r60": -51.4,
+          "gap50": -27.3,
+          "rank": 77
+        },
+        {
+          "ticker": "SOUN",
+          "name": "SoundHound AI, Inc.",
+          "r5": -14.3,
+          "r20": -29.0,
+          "r60": -57.4,
+          "gap50": -35.2,
+          "rank": 78
+        },
+        {
+          "ticker": "MSTR",
+          "name": "Strategy Inc",
+          "r5": -5.6,
+          "r20": -46.9,
+          "r60": -54.0,
+          "gap50": -48.1,
+          "rank": 79
+        },
+        {
+          "ticker": "BTDR",
+          "name": "Bitdeer Technologies Group",
+          "r5": -5.9,
+          "r20": -50.6,
+          "r60": -73.0,
+          "gap50": -50.9,
+          "rank": 80
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "industry": "Electronics & Computer Distribution",
+      "name": "전자 · 컴퓨터 유통",
+      "count": 6,
+      "r5": -5.2,
+      "r20": -6.5,
+      "r60": -2.6,
+      "above50": 17,
+      "trend": "내리는 중",
+      "leaders": [
+        {
+          "ticker": "CNXN",
+          "r20": -1.2
+        },
+        {
+          "ticker": "CLMB",
+          "r20": -2.7
+        },
+        {
+          "ticker": "SCSC",
+          "r20": -6.1
+        }
+      ],
+      "members": [
+        {
+          "ticker": "CLMB",
+          "name": "Climb Global Solutions, Inc.",
+          "r5": -8.3,
+          "r20": -2.7,
+          "r60": 50.6,
+          "gap50": 8.2,
+          "rank": 1
+        },
+        {
+          "ticker": "CNXN",
+          "name": "PC Connection, Inc.",
+          "r5": -2.3,
+          "r20": -1.2,
+          "r60": -5.0,
+          "gap50": -4.2,
+          "rank": 2
+        },
+        {
+          "ticker": "NSIT",
+          "name": "Insight Enterprises, Inc.",
+          "r5": -5.7,
+          "r20": -7.0,
+          "r60": 4.0,
+          "gap50": -2.4,
+          "rank": 3
+        },
+        {
+          "ticker": "AVT",
+          "name": "Avnet, Inc.",
+          "r5": -2.8,
+          "r20": -12.6,
+          "r60": -19.7,
+          "gap50": -13.3,
+          "rank": 4
+        },
+        {
+          "ticker": "NLST",
+          "name": "Netlist, Inc.",
+          "r5": -15.6,
+          "r20": -16.9,
+          "r60": -0.2,
+          "gap50": -15.1,
+          "rank": 5
+        },
+        {
+          "ticker": "SCSC",
+          "name": "ScanSource, Inc.",
+          "r5": -4.6,
+          "r20": -6.1,
+          "r60": -27.9,
+          "gap50": -19.6,
+          "rank": 6
         }
       ],
       "rank": 7
@@ -2013,159 +1995,159 @@
       "industry": "Computer Hardware",
       "name": "컴퓨터 하드웨어",
       "count": 15,
-      "r5": -7.8,
-      "r20": -4.7,
-      "r60": -27.7,
+      "r5": -3.2,
+      "r20": -6.4,
+      "r60": -35.0,
       "above50": 27,
       "trend": "내리는 중",
       "leaders": [
         {
           "ticker": "BGIN",
-          "r20": 244.9
+          "r20": 113.9
+        },
+        {
+          "ticker": "AGLT",
+          "r20": 38.1
         },
         {
           "ticker": "IQMX",
-          "r20": 16.3
-        },
-        {
-          "ticker": "CRCT",
-          "r20": 10.4
+          "r20": 31.3
         }
       ],
       "members": [
         {
           "ticker": "BGIN",
           "name": "Bgin Blockchain Limited",
-          "r5": 18.1,
-          "r20": 244.9,
-          "r60": 256.2,
-          "gap50": 93.1,
+          "r5": 7.8,
+          "r20": 113.9,
+          "r60": 220.9,
+          "gap50": 75.3,
           "rank": 1
         },
         {
           "ticker": "CRCT",
           "name": "Cricut, Inc.",
-          "r5": 6.6,
-          "r20": 10.4,
-          "r60": 75.4,
-          "gap50": 27.1,
+          "r5": 1.9,
+          "r20": 11.8,
+          "r60": 66.4,
+          "gap50": 22.2,
           "rank": 2
-        },
-        {
-          "ticker": "IQMX",
-          "name": "IQM Quantum Computers Oyj",
-          "r5": -5.5,
-          "r20": 16.3,
-          "r60": -6.6,
-          "gap50": 1.0,
-          "rank": 3
         },
         {
           "ticker": "AGLT",
           "name": "Agility Robotics, Inc.",
-          "r5": 10.1,
-          "r20": 5.8,
-          "r60": -20.1,
-          "gap50": 3.0,
+          "r5": 22.5,
+          "r20": 38.1,
+          "r60": -13.4,
+          "gap50": 12.1,
+          "rank": 3
+        },
+        {
+          "ticker": "IQMX",
+          "name": "IQM Quantum Computers Oyj",
+          "r5": 3.4,
+          "r20": 31.3,
+          "r60": 5.8,
+          "gap50": 8.7,
           "rank": 4
-        },
-        {
-          "ticker": "RGTI",
-          "name": "Rigetti Computing, Inc.",
-          "r5": -8.6,
-          "r20": -1.0,
-          "r60": -25.7,
-          "gap50": -2.5,
-          "rank": 5
-        },
-        {
-          "ticker": "LOGI",
-          "name": "Logitech International S.A. - R",
-          "r5": -3.5,
-          "r20": -4.7,
-          "r60": -4.0,
-          "gap50": -5.6,
-          "rank": 6
         },
         {
           "ticker": "PSQL",
           "name": "Pasqal Holding SA",
-          "r5": -7.6,
-          "r20": 4.2,
-          "r60": -36.8,
-          "gap50": -5.5,
+          "r5": 5.6,
+          "r20": 16.3,
+          "r60": -40.6,
+          "gap50": -5.0,
+          "rank": 5
+        },
+        {
+          "ticker": "RGTI",
+          "name": "Rigetti Computing, Inc.",
+          "r5": -2.6,
+          "r20": 0.6,
+          "r60": -35.0,
+          "gap50": -6.9,
+          "rank": 6
+        },
+        {
+          "ticker": "LOGI",
+          "name": "Logitech International S.A. - R",
+          "r5": -5.2,
+          "r20": -7.1,
+          "r60": -8.8,
+          "gap50": -7.5,
           "rank": 7
         },
         {
           "ticker": "WDC",
           "name": "Western Digital Corporation",
-          "r5": -8.6,
-          "r20": -3.8,
-          "r60": -27.7,
-          "gap50": -10.6,
+          "r5": -5.1,
+          "r20": -3.7,
+          "r60": -29.3,
+          "gap50": -10.3,
           "rank": 8
         },
         {
           "ticker": "QUBT",
           "name": "Quantum Computing Inc.",
-          "r5": -7.8,
-          "r20": -7.2,
-          "r60": -28.4,
-          "gap50": -7.7,
+          "r5": -3.2,
+          "r20": -6.4,
+          "r60": -35.4,
+          "gap50": -11.2,
           "rank": 9
         },
         {
           "ticker": "CRSR",
           "name": "Corsair Gaming, Inc.",
-          "r5": -9.9,
-          "r20": -13.4,
-          "r60": -16.2,
-          "gap50": -13.0,
+          "r5": -7.5,
+          "r20": -8.7,
+          "r60": -17.0,
+          "gap50": -11.3,
           "rank": 10
-        },
-        {
-          "ticker": "QMCO",
-          "name": "Quantum Corporation",
-          "r5": 12.6,
-          "r20": -6.8,
-          "r60": -34.0,
-          "gap50": -16.4,
-          "rank": 11
         },
         {
           "ticker": "STX",
           "name": "Seagate Technology Holdings PLC",
-          "r5": -11.8,
-          "r20": -7.0,
-          "r60": -34.5,
+          "r5": -7.0,
+          "r20": -7.3,
+          "r60": -37.1,
           "gap50": -16.7,
-          "rank": 12
+          "rank": 11
         },
         {
           "ticker": "QBTS",
           "name": "D-Wave Quantum Inc.",
-          "r5": -10.6,
-          "r20": -10.7,
-          "r60": -41.5,
-          "gap50": -12.5,
+          "r5": -7.7,
+          "r20": -10.8,
+          "r60": -50.4,
+          "gap50": -18.1,
+          "rank": 12
+        },
+        {
+          "ticker": "QMCO",
+          "name": "Quantum Corporation",
+          "r5": 6.7,
+          "r20": -11.4,
+          "r60": -40.9,
+          "gap50": -20.2,
           "rank": 13
         },
         {
           "ticker": "SMCI",
           "name": "Super Micro Computer, Inc.",
-          "r5": -12.7,
-          "r20": -25.6,
-          "r60": -38.6,
-          "gap50": -26.5,
+          "r5": -11.3,
+          "r20": -19.4,
+          "r60": -46.1,
+          "gap50": -28.4,
           "rank": 14
         },
         {
           "ticker": "SNDK",
           "name": "Sandisk Corporation",
-          "r5": -13.5,
-          "r20": -28.4,
-          "r60": -54.0,
-          "gap50": -35.7,
+          "r5": -16.5,
+          "r20": -27.0,
+          "r60": -57.6,
+          "gap50": -35.8,
           "rank": 15
         }
       ],
@@ -2175,420 +2157,420 @@
       "industry": "Semiconductors",
       "name": "반도체",
       "count": 44,
-      "r5": -10.8,
-      "r20": -13.1,
-      "r60": -15.2,
-      "above50": 16,
+      "r5": -3.5,
+      "r20": -11.5,
+      "r60": -18.0,
+      "above50": 18,
       "trend": "내리는 중",
       "leaders": [
         {
           "ticker": "LAES",
-          "r20": 151.3
+          "r20": 148.9
         },
         {
           "ticker": "LSCC",
-          "r20": 15.8
+          "r20": 23.9
         },
         {
           "ticker": "PI",
-          "r20": 6.1
+          "r20": 9.0
         }
       ],
       "members": [
         {
           "ticker": "LAES",
           "name": "SEALSQ Corp",
-          "r5": 1.1,
-          "r20": 151.3,
-          "r60": 62.9,
-          "gap50": 93.3,
+          "r5": -2.5,
+          "r20": 148.9,
+          "r60": 42.8,
+          "gap50": 76.5,
           "rank": 1
         },
         {
           "ticker": "LSCC",
           "name": "Lattice Semiconductor Corporati",
-          "r5": -1.3,
-          "r20": 15.8,
-          "r60": 33.7,
-          "gap50": 23.6,
+          "r5": 2.3,
+          "r20": 23.9,
+          "r60": 35.7,
+          "gap50": 27.7,
           "rank": 2
         },
         {
           "ticker": "PI",
           "name": "Impinj, Inc.",
-          "r5": -5.4,
-          "r20": 6.1,
-          "r60": 4.3,
-          "gap50": 5.1,
+          "r5": 3.7,
+          "r20": 9.0,
+          "r60": 6.3,
+          "gap50": 8.4,
           "rank": 3
-        },
-        {
-          "ticker": "NXPI",
-          "name": "NXP Semiconductors N.V.",
-          "r5": -10.9,
-          "r20": -5.2,
-          "r60": 16.7,
-          "gap50": 2.5,
-          "rank": 4
         },
         {
           "ticker": "SYNA",
           "name": "Synaptics Incorporated",
-          "r5": -0.4,
-          "r20": -1.9,
-          "r60": 29.5,
-          "gap50": -1.4,
+          "r5": 1.1,
+          "r20": -1.2,
+          "r60": 27.9,
+          "gap50": -0.8,
+          "rank": 4
+        },
+        {
+          "ticker": "NXPI",
+          "name": "NXP Semiconductors N.V.",
+          "r5": -4.3,
+          "r20": -3.9,
+          "r60": 12.7,
+          "gap50": 2.9,
           "rank": 5
         },
         {
           "ticker": "SLAB",
           "name": "Silicon Laboratories, Inc.",
-          "r5": 1.1,
-          "r20": 1.5,
-          "r60": 2.4,
-          "gap50": 1.4,
+          "r5": 1.2,
+          "r20": 1.2,
+          "r60": 2.3,
+          "gap50": 1.3,
           "rank": 6
         },
         {
           "ticker": "MPWR",
           "name": "Monolithic Power Systems, Inc.",
-          "r5": -10.3,
-          "r20": -11.5,
-          "r60": 14.0,
-          "gap50": 0.4,
+          "r5": 1.5,
+          "r20": -6.0,
+          "r60": 16.3,
+          "gap50": 4.5,
           "rank": 7
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom Inc.",
-          "r5": -5.6,
-          "r20": -5.9,
-          "r60": -4.3,
-          "gap50": -2.9,
+          "r5": 10.4,
+          "r20": -3.9,
+          "r60": 0.8,
+          "gap50": 4.6,
           "rank": 8
-        },
-        {
-          "ticker": "CEVA",
-          "name": "CEVA, Inc.",
-          "r5": -2.9,
-          "r20": -3.6,
-          "r60": -6.6,
-          "gap50": -7.8,
-          "rank": 9
-        },
-        {
-          "ticker": "TXN",
-          "name": "Texas Instruments Incorporated",
-          "r5": -7.9,
-          "r20": -12.4,
-          "r60": 4.1,
-          "gap50": -6.1,
-          "rank": 10
-        },
-        {
-          "ticker": "LASR",
-          "name": "nLIGHT, Inc.",
-          "r5": -10.2,
-          "r20": -13.3,
-          "r60": -0.0,
-          "gap50": 1.5,
-          "rank": 11
         },
         {
           "ticker": "RMBS",
           "name": "Rambus, Inc.",
-          "r5": -6.0,
-          "r20": -7.5,
-          "r60": -3.0,
-          "gap50": -8.8,
-          "rank": 12
+          "r5": 6.1,
+          "r20": -3.1,
+          "r60": -4.1,
+          "gap50": -4.3,
+          "rank": 9
+        },
+        {
+          "ticker": "LASR",
+          "name": "nLIGHT, Inc.",
+          "r5": -1.5,
+          "r20": -8.7,
+          "r60": 2.3,
+          "gap50": 3.6,
+          "rank": 10
+        },
+        {
+          "ticker": "TXN",
+          "name": "Texas Instruments Incorporated",
+          "r5": -1.5,
+          "r20": -11.0,
+          "r60": 7.7,
+          "gap50": -3.8,
+          "rank": 11
         },
         {
           "ticker": "ALGM",
           "name": "Allegro MicroSystems, Inc.",
-          "r5": -13.5,
-          "r20": -9.6,
-          "r60": -12.1,
-          "gap50": -8.6,
-          "rank": 13
+          "r5": -2.9,
+          "r20": -6.1,
+          "r60": -10.1,
+          "gap50": -5.9,
+          "rank": 12
         },
         {
-          "ticker": "AIP",
-          "name": "Arteris, Inc.",
-          "r5": -9.8,
-          "r20": -10.3,
-          "r60": -12.6,
-          "gap50": -7.2,
-          "rank": 14
-        },
-        {
-          "ticker": "SWKS",
-          "name": "Skyworks Solutions, Inc.",
-          "r5": -6.2,
-          "r20": -12.3,
-          "r60": -10.2,
-          "gap50": -6.5,
-          "rank": 15
-        },
-        {
-          "ticker": "AOSL",
-          "name": "Alpha and Omega Semiconductor L",
-          "r5": -12.1,
-          "r20": -20.2,
-          "r60": -0.2,
-          "gap50": -2.2,
-          "rank": 16
-        },
-        {
-          "ticker": "CRUS",
-          "name": "Cirrus Logic, Inc.",
-          "r5": -10.4,
-          "r20": -14.7,
-          "r60": -12.0,
+          "ticker": "CEVA",
+          "name": "CEVA, Inc.",
+          "r5": 1.5,
+          "r20": -2.8,
+          "r60": -14.2,
           "gap50": -8.5,
-          "rank": 17
-        },
-        {
-          "ticker": "MCHP",
-          "name": "Microchip Technology Incorporat",
-          "r5": -12.6,
-          "r20": -6.0,
-          "r60": -16.1,
-          "gap50": -14.9,
-          "rank": 18
-        },
-        {
-          "ticker": "MU",
-          "name": "Micron Technology, Inc.",
-          "r5": -3.7,
-          "r20": -9.7,
-          "r60": -20.9,
-          "gap50": -11.3,
-          "rank": 19
-        },
-        {
-          "ticker": "QCOM",
-          "name": "QUALCOMM Incorporated",
-          "r5": -8.6,
-          "r20": -12.5,
-          "r60": -16.4,
-          "gap50": -9.7,
-          "rank": 20
-        },
-        {
-          "ticker": "ON",
-          "name": "ON Semiconductor Corporation",
-          "r5": -12.6,
-          "r20": -15.0,
-          "r60": -6.1,
-          "gap50": -12.6,
-          "rank": 21
-        },
-        {
-          "ticker": "SKHY",
-          "name": "SK hynix Inc.",
-          "r5": -9.2,
-          "r20": -10.4,
-          "r60": -27.1,
-          "gap50": -10.2,
-          "rank": 22
+          "rank": 13
         },
         {
           "ticker": "MTSI",
           "name": "MACOM Technology Solutions Hold",
-          "r5": -11.9,
-          "r20": -12.7,
-          "r60": -13.3,
-          "gap50": -12.7,
+          "r5": 1.5,
+          "r20": -6.5,
+          "r60": -12.7,
+          "gap50": -7.6,
+          "rank": 14
+        },
+        {
+          "ticker": "CRUS",
+          "name": "Cirrus Logic, Inc.",
+          "r5": -4.9,
+          "r20": -12.5,
+          "r60": -11.5,
+          "gap50": -5.9,
+          "rank": 15
+        },
+        {
+          "ticker": "MU",
+          "name": "Micron Technology, Inc.",
+          "r5": 3.8,
+          "r20": -5.5,
+          "r60": -22.8,
+          "gap50": -7.8,
+          "rank": 16
+        },
+        {
+          "ticker": "MCHP",
+          "name": "Microchip Technology Incorporat",
+          "r5": -5.0,
+          "r20": -4.3,
+          "r60": -16.2,
+          "gap50": -13.0,
+          "rank": 17
+        },
+        {
+          "ticker": "AIP",
+          "name": "Arteris, Inc.",
+          "r5": 0.4,
+          "r20": -10.4,
+          "r60": -19.1,
+          "gap50": -7.4,
+          "rank": 18
+        },
+        {
+          "ticker": "SWKS",
+          "name": "Skyworks Solutions, Inc.",
+          "r5": -5.1,
+          "r20": -13.9,
+          "r60": -15.1,
+          "gap50": -5.5,
+          "rank": 19
+        },
+        {
+          "ticker": "AOSL",
+          "name": "Alpha and Omega Semiconductor L",
+          "r5": -5.3,
+          "r20": -21.5,
+          "r60": -4.9,
+          "gap50": -4.4,
+          "rank": 20
+        },
+        {
+          "ticker": "QCOM",
+          "name": "QUALCOMM Incorporated",
+          "r5": -3.6,
+          "r20": -11.9,
+          "r60": -17.3,
+          "gap50": -8.4,
+          "rank": 21
+        },
+        {
+          "ticker": "ON",
+          "name": "ON Semiconductor Corporation",
+          "r5": -4.2,
+          "r20": -13.8,
+          "r60": -6.9,
+          "gap50": -10.8,
+          "rank": 22
+        },
+        {
+          "ticker": "SITM",
+          "name": "SiTime Corporation",
+          "r5": 2.7,
+          "r20": -7.4,
+          "r60": -27.2,
+          "gap50": -8.5,
           "rank": 23
         },
         {
           "ticker": "CBRS",
           "name": "Cerebras Systems Inc.",
-          "r5": -18.5,
-          "r20": 3.3,
-          "r60": -45.2,
-          "gap50": -10.3,
+          "r5": -0.7,
+          "r20": 7.1,
+          "r60": -46.1,
+          "gap50": -9.0,
           "rank": 24
         },
         {
-          "ticker": "GFS",
-          "name": "GlobalFoundries Inc.",
-          "r5": -10.0,
-          "r20": -13.6,
-          "r60": -14.0,
-          "gap50": -13.3,
+          "ticker": "SKHY",
+          "name": "SK hynix Inc.",
+          "r5": -3.4,
+          "r20": -7.1,
+          "r60": -30.1,
+          "gap50": -9.0,
           "rank": 25
         },
         {
           "ticker": "DIOD",
           "name": "Diodes Incorporated",
-          "r5": -13.5,
+          "r5": -8.7,
           "r20": -16.1,
-          "r60": -14.4,
-          "gap50": -10.7,
+          "r60": -15.3,
+          "gap50": -9.9,
           "rank": 26
         },
         {
           "ticker": "ADI",
           "name": "Analog Devices, Inc.",
-          "r5": -9.1,
-          "r20": -18.7,
-          "r60": -8.1,
-          "gap50": -14.0,
+          "r5": -3.6,
+          "r20": -17.6,
+          "r60": -7.0,
+          "gap50": -12.5,
           "rank": 27
         },
         {
           "ticker": "POWI",
           "name": "Power Integrations, Inc.",
-          "r5": -12.1,
-          "r20": -15.3,
-          "r60": -17.4,
-          "gap50": -13.2,
+          "r5": -7.0,
+          "r20": -13.2,
+          "r60": -18.7,
+          "gap50": -11.4,
           "rank": 28
         },
         {
-          "ticker": "SITM",
-          "name": "SiTime Corporation",
-          "r5": -12.9,
+          "ticker": "GFS",
+          "name": "GlobalFoundries Inc.",
+          "r5": -3.8,
           "r20": -12.9,
-          "r60": -25.0,
-          "gap50": -14.4,
+          "r60": -19.0,
+          "gap50": -12.5,
           "rank": 29
         },
         {
           "ticker": "MRVL",
           "name": "Marvell Technology, Inc.",
-          "r5": -7.9,
-          "r20": -11.9,
-          "r60": -35.2,
-          "gap50": -23.2,
+          "r5": -2.9,
+          "r20": -10.3,
+          "r60": -38.7,
+          "gap50": -22.8,
           "rank": 30
         },
         {
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices, Inc.",
-          "r5": -15.2,
-          "r20": -24.8,
-          "r60": -18.8,
-          "gap50": -19.4,
+          "ticker": "SMTC",
+          "name": "Semtech Corporation",
+          "r5": -1.7,
+          "r20": -13.3,
+          "r60": -41.9,
+          "gap50": -18.9,
           "rank": 31
         },
         {
           "ticker": "SIMO",
           "name": "Silicon Motion Technology Corpo",
-          "r5": -10.2,
-          "r20": -17.9,
-          "r60": -37.5,
-          "gap50": -22.1,
+          "r5": -5.6,
+          "r20": -16.8,
+          "r60": -41.1,
+          "gap50": -21.8,
           "rank": 32
+        },
+        {
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices, Inc.",
+          "r5": -7.5,
+          "r20": -28.7,
+          "r60": -23.4,
+          "gap50": -18.4,
+          "rank": 33
         },
         {
           "ticker": "IMOS",
           "name": "ChipMOS TECHNOLOGIES INC.",
-          "r5": -11.8,
-          "r20": -21.9,
-          "r60": -24.6,
-          "gap50": -24.7,
-          "rank": 33
-        },
-        {
-          "ticker": "SMTC",
-          "name": "Semtech Corporation",
-          "r5": -10.7,
-          "r20": -19.2,
-          "r60": -39.6,
-          "gap50": -21.8,
+          "r5": -8.3,
+          "r20": -20.1,
+          "r60": -26.4,
+          "gap50": -25.1,
           "rank": 34
-        },
-        {
-          "ticker": "ALAB",
-          "name": "Astera Labs, Inc.",
-          "r5": -15.6,
-          "r20": -20.5,
-          "r60": -31.8,
-          "gap50": -27.5,
-          "rank": 35
-        },
-        {
-          "ticker": "NVTS",
-          "name": "Navitas Semiconductor Corporati",
-          "r5": -19.7,
-          "r20": -30.3,
-          "r60": -33.1,
-          "gap50": -20.4,
-          "rank": 36
-        },
-        {
-          "ticker": "INTC",
-          "name": "Intel Corporation",
-          "r5": -14.0,
-          "r20": -13.2,
-          "r60": -46.3,
-          "gap50": -28.3,
-          "rank": 37
-        },
-        {
-          "ticker": "ARM",
-          "name": "Arm Holdings plc",
-          "r5": -13.6,
-          "r20": -23.6,
-          "r60": -36.4,
-          "gap50": -25.4,
-          "rank": 38
-        },
-        {
-          "ticker": "HIMX",
-          "name": "Himax Technologies, Inc.",
-          "r5": -10.9,
-          "r20": -19.1,
-          "r60": -43.7,
-          "gap50": -27.7,
-          "rank": 39
         },
         {
           "ticker": "TSEM",
           "name": "Tower Semiconductor Ltd.",
-          "r5": -14.7,
-          "r20": -22.1,
-          "r60": -38.8,
-          "gap50": -26.6,
-          "rank": 40
+          "r5": -3.4,
+          "r20": -18.5,
+          "r60": -41.3,
+          "gap50": -22.7,
+          "rank": 35
         },
         {
-          "ticker": "MXL",
-          "name": "MaxLinear, Inc",
-          "r5": -16.0,
-          "r20": -28.2,
-          "r60": -38.0,
-          "gap50": -33.2,
-          "rank": 41
+          "ticker": "INTC",
+          "name": "Intel Corporation",
+          "r5": -6.4,
+          "r20": -10.5,
+          "r60": -49.7,
+          "gap50": -26.3,
+          "rank": 36
+        },
+        {
+          "ticker": "NVTS",
+          "name": "Navitas Semiconductor Corporati",
+          "r5": -13.6,
+          "r20": -26.9,
+          "r60": -37.3,
+          "gap50": -19.8,
+          "rank": 37
+        },
+        {
+          "ticker": "ALAB",
+          "name": "Astera Labs, Inc.",
+          "r5": -8.7,
+          "r20": -19.2,
+          "r60": -37.3,
+          "gap50": -26.3,
+          "rank": 38
+        },
+        {
+          "ticker": "ARM",
+          "name": "Arm Holdings plc",
+          "r5": -2.7,
+          "r20": -21.4,
+          "r60": -40.7,
+          "gap50": -23.5,
+          "rank": 39
+        },
+        {
+          "ticker": "HIMX",
+          "name": "Himax Technologies, Inc.",
+          "r5": -5.7,
+          "r20": -17.3,
+          "r60": -45.8,
+          "gap50": -26.1,
+          "rank": 40
         },
         {
           "ticker": "NVDA",
           "name": "NVIDIA Corporation",
-          "r5": -16.2,
-          "r20": -27.3,
-          "r60": -41.0,
-          "gap50": -32.5,
-          "rank": 42
+          "r5": -8.0,
+          "r20": -23.2,
+          "r60": -41.8,
+          "gap50": -30.9,
+          "rank": 41
         },
         {
           "ticker": "POET",
           "name": "POET Technologies Inc.",
-          "r5": -17.6,
-          "r20": -30.0,
-          "r60": -47.1,
-          "gap50": -25.2,
+          "r5": -10.3,
+          "r20": -26.0,
+          "r60": -48.7,
+          "gap50": -25.3,
+          "rank": 42
+        },
+        {
+          "ticker": "MXL",
+          "name": "MaxLinear, Inc",
+          "r5": -6.1,
+          "r20": -26.1,
+          "r60": -41.9,
+          "gap50": -31.4,
           "rank": 43
         },
         {
           "ticker": "CRDO",
           "name": "Credo Technology Group Holding ",
-          "r5": -21.9,
-          "r20": -37.3,
-          "r60": -45.1,
-          "gap50": -40.0,
+          "r5": -13.5,
+          "r20": -36.7,
+          "r60": -47.4,
+          "gap50": -39.1,
           "rank": 44
         }
       ],
@@ -2598,22 +2580,22 @@
       "industry": "Electronic Components",
       "name": "전자 부품",
       "count": 13,
-      "r5": -12.5,
-      "r20": -11.9,
-      "r60": -16.2,
+      "r5": -6.4,
+      "r20": -11.2,
+      "r60": -19.5,
       "above50": 8,
       "trend": "내리는 중",
       "leaders": [
         {
           "ticker": "OSIS",
-          "r20": 3.7
+          "r20": 4.8
         },
         {
           "ticker": "SANM",
-          "r20": -2.0
+          "r20": -4.1
         },
         {
-          "ticker": "LFUS",
+          "ticker": "ALNT",
           "r20": -6.7
         }
       ],
@@ -2621,443 +2603,443 @@
         {
           "ticker": "OSIS",
           "name": "OSI Systems, Inc.",
-          "r5": -2.7,
-          "r20": 3.7,
-          "r60": 1.0,
-          "gap50": 3.2,
+          "r5": 0.5,
+          "r20": 4.8,
+          "r60": 2.5,
+          "gap50": 3.9,
           "rank": 1
         },
         {
           "ticker": "LFUS",
           "name": "Littelfuse, Inc.",
-          "r5": -8.2,
-          "r20": -6.7,
-          "r60": -6.3,
-          "gap50": -5.3,
+          "r5": -6.0,
+          "r20": -7.3,
+          "r60": -8.5,
+          "gap50": -5.9,
           "rank": 2
-        },
-        {
-          "ticker": "BELFA",
-          "name": "Bel Fuse Inc.",
-          "r5": -11.7,
-          "r20": -8.2,
-          "r60": -13.5,
-          "gap50": -6.8,
-          "rank": 3
         },
         {
           "ticker": "SANM",
           "name": "Sanmina Corporation",
-          "r5": -5.8,
-          "r20": -2.0,
-          "r60": -20.3,
-          "gap50": -8.1,
-          "rank": 4
+          "r5": 2.5,
+          "r20": -4.1,
+          "r60": -19.5,
+          "gap50": -6.3,
+          "rank": 3
         },
         {
-          "ticker": "ALNT",
-          "name": "Allient Inc.",
-          "r5": -4.3,
-          "r20": -7.7,
-          "r60": -15.9,
-          "gap50": -10.6,
-          "rank": 5
-        },
-        {
-          "ticker": "BELFB",
+          "ticker": "BELFA",
           "name": "Bel Fuse Inc.",
-          "r5": -13.1,
-          "r20": -11.9,
-          "r60": -13.3,
-          "gap50": -9.0,
-          "rank": 6
+          "r5": -8.6,
+          "r20": -11.2,
+          "r60": -16.1,
+          "gap50": -7.9,
+          "rank": 4
         },
         {
           "ticker": "OLED",
           "name": "Universal Display Corporation",
-          "r5": -12.5,
-          "r20": -19.5,
-          "r60": -4.5,
-          "gap50": -12.0,
+          "r5": -6.1,
+          "r20": -16.1,
+          "r60": -2.5,
+          "gap50": -8.9,
+          "rank": 5
+        },
+        {
+          "ticker": "ALNT",
+          "name": "Allient Inc.",
+          "r5": -3.4,
+          "r20": -6.7,
+          "r60": -20.6,
+          "gap50": -10.9,
+          "rank": 6
+        },
+        {
+          "ticker": "BELFB",
+          "name": "Bel Fuse Inc.",
+          "r5": -10.5,
+          "r20": -15.2,
+          "r60": -16.9,
+          "gap50": -11.0,
           "rank": 7
         },
         {
           "ticker": "PLXS",
           "name": "Plexus Corp.",
-          "r5": -9.6,
-          "r20": -10.5,
-          "r60": -21.8,
+          "r5": -6.4,
+          "r20": -10.7,
+          "r60": -23.4,
           "gap50": -14.1,
           "rank": 8
         },
         {
-          "ticker": "OUST",
-          "name": "Ouster, Inc.",
-          "r5": -16.5,
-          "r20": -25.5,
-          "r60": -16.2,
-          "gap50": -12.8,
+          "ticker": "FLEX",
+          "name": "Flex Ltd.",
+          "r5": -4.1,
+          "r20": -9.2,
+          "r60": -34.9,
+          "gap50": -16.0,
           "rank": 9
         },
         {
-          "ticker": "FLEX",
-          "name": "Flex Ltd.",
-          "r5": -15.0,
-          "r20": -13.8,
-          "r60": -36.9,
-          "gap50": -20.2,
+          "ticker": "OUST",
+          "name": "Ouster, Inc.",
+          "r5": -12.7,
+          "r20": -24.9,
+          "r60": -21.3,
+          "gap50": -15.1,
           "rank": 10
         },
         {
           "ticker": "DAKT",
           "name": "Daktronics, Inc.",
-          "r5": -26.0,
-          "r20": -29.3,
-          "r60": -19.8,
-          "gap50": -24.7,
+          "r5": -24.3,
+          "r20": -26.0,
+          "r60": -17.3,
+          "gap50": -22.7,
           "rank": 11
         },
         {
           "ticker": "TTMI",
           "name": "TTM Technologies, Inc.",
-          "r5": -17.4,
-          "r20": -22.9,
-          "r60": -46.8,
-          "gap50": -28.0,
+          "r5": -7.4,
+          "r20": -20.6,
+          "r60": -47.2,
+          "gap50": -27.0,
           "rank": 12
         },
         {
           "ticker": "VICR",
           "name": "Vicor Corporation",
-          "r5": -20.6,
-          "r20": -25.8,
-          "r60": -32.2,
-          "gap50": -33.0,
+          "r5": -11.5,
+          "r20": -24.4,
+          "r60": -42.5,
+          "gap50": -31.7,
           "rank": 13
         }
       ],
       "rank": 10
     },
     {
+      "industry": "Semiconductor Equipment & Materials",
+      "name": "반도체 장비 · 소재",
+      "count": 23,
+      "r5": -5.6,
+      "r20": -17.9,
+      "r60": -32.0,
+      "above50": 0,
+      "trend": "내리는 중",
+      "leaders": [
+        {
+          "ticker": "IPGP",
+          "r20": -5.0
+        },
+        {
+          "ticker": "VECO",
+          "r20": -5.4
+        },
+        {
+          "ticker": "NANO",
+          "r20": -5.7
+        }
+      ],
+      "members": [
+        {
+          "ticker": "IPGP",
+          "name": "IPG Photonics Corporation",
+          "r5": -0.7,
+          "r20": -5.0,
+          "r60": -11.5,
+          "gap50": -4.5,
+          "rank": 1
+        },
+        {
+          "ticker": "ENTG",
+          "name": "Entegris, Inc.",
+          "r5": -11.9,
+          "r20": -8.4,
+          "r60": 4.3,
+          "gap50": -4.9,
+          "rank": 2
+        },
+        {
+          "ticker": "VECO",
+          "name": "Veeco Instruments Inc.",
+          "r5": -3.6,
+          "r20": -5.4,
+          "r60": -7.8,
+          "gap50": -8.8,
+          "rank": 3
+        },
+        {
+          "ticker": "ACLS",
+          "name": "Axcelis Technologies, Inc.",
+          "r5": -5.1,
+          "r20": -7.2,
+          "r60": -4.2,
+          "gap50": -8.5,
+          "rank": 4
+        },
+        {
+          "ticker": "NVMI",
+          "name": "Nova Ltd.",
+          "r5": -7.5,
+          "r20": -7.9,
+          "r60": -13.3,
+          "gap50": -7.0,
+          "rank": 5
+        },
+        {
+          "ticker": "KLAC",
+          "name": "KLA Corporation",
+          "r5": -2.7,
+          "r20": -9.9,
+          "r60": -16.2,
+          "gap50": -10.0,
+          "rank": 6
+        },
+        {
+          "ticker": "ASML",
+          "name": "ASML Holding N.V. - New York Re",
+          "r5": -1.4,
+          "r20": -12.8,
+          "r60": -19.9,
+          "gap50": -13.9,
+          "rank": 7
+        },
+        {
+          "ticker": "COHU",
+          "name": "Cohu, Inc.",
+          "r5": -11.1,
+          "r20": -12.5,
+          "r60": -28.4,
+          "gap50": -19.7,
+          "rank": 8
+        },
+        {
+          "ticker": "AMAT",
+          "name": "Applied Materials, Inc.",
+          "r5": -3.9,
+          "r20": -18.9,
+          "r60": -26.0,
+          "gap50": -19.9,
+          "rank": 9
+        },
+        {
+          "ticker": "KLIC",
+          "name": "Kulicke and Soffa Industries, I",
+          "r5": -5.2,
+          "r20": -21.0,
+          "r60": -30.1,
+          "gap50": -21.0,
+          "rank": 10
+        },
+        {
+          "ticker": "AMKR",
+          "name": "Amkor Technology, Inc.",
+          "r5": -8.5,
+          "r20": -17.9,
+          "r60": -36.4,
+          "gap50": -21.3,
+          "rank": 11
+        },
+        {
+          "ticker": "FORM",
+          "name": "FormFactor, Inc.",
+          "r5": -5.0,
+          "r20": -17.9,
+          "r60": -32.0,
+          "gap50": -21.7,
+          "rank": 12
+        },
+        {
+          "ticker": "TER",
+          "name": "Teradyne, Inc.",
+          "r5": -5.3,
+          "r20": -15.4,
+          "r60": -36.8,
+          "gap50": -22.0,
+          "rank": 13
+        },
+        {
+          "ticker": "NANO",
+          "name": "Forge Nano Holdings Inc.",
+          "r5": 13.3,
+          "r20": -5.7,
+          "r60": -59.3,
+          "gap50": -24.8,
+          "rank": 14
+        },
+        {
+          "ticker": "LRCX",
+          "name": "Lam Research Corporation",
+          "r5": -7.5,
+          "r20": -22.2,
+          "r60": -32.5,
+          "gap50": -23.4,
+          "rank": 15
+        },
+        {
+          "ticker": "CAMT",
+          "name": "Camtek Ltd.",
+          "r5": -15.2,
+          "r20": -20.2,
+          "r60": -41.6,
+          "gap50": -26.7,
+          "rank": 16
+        },
+        {
+          "ticker": "ACMR",
+          "name": "ACM Research, Inc.",
+          "r5": -8.3,
+          "r20": -23.5,
+          "r60": -43.7,
+          "gap50": -25.0,
+          "rank": 17
+        },
+        {
+          "ticker": "PLAB",
+          "name": "Photronics, Inc.",
+          "r5": -25.8,
+          "r20": -29.9,
+          "r60": -31.5,
+          "gap50": -28.5,
+          "rank": 18
+        },
+        {
+          "ticker": "AEHR",
+          "name": "Aehr Test Systems",
+          "r5": -13.6,
+          "r20": -27.2,
+          "r60": -51.0,
+          "gap50": -26.2,
+          "rank": 19
+        },
+        {
+          "ticker": "UCTT",
+          "name": "Ultra Clean Holdings, Inc.",
+          "r5": -5.6,
+          "r20": -27.5,
+          "r60": -48.4,
+          "gap50": -27.4,
+          "rank": 20
+        },
+        {
+          "ticker": "AXTI",
+          "name": "AXT Inc",
+          "r5": -9.5,
+          "r20": -23.7,
+          "r60": -51.0,
+          "gap50": -32.5,
+          "rank": 21
+        },
+        {
+          "ticker": "ICHR",
+          "name": "Ichor Holdings",
+          "r5": -5.5,
+          "r20": -30.8,
+          "r60": -51.6,
+          "gap50": -32.7,
+          "rank": 22
+        },
+        {
+          "ticker": "AMBA",
+          "name": "Ambarella, Inc.",
+          "r5": -12.0,
+          "r20": -48.9,
+          "r60": -53.3,
+          "gap50": -43.4,
+          "rank": 23
+        }
+      ],
+      "rank": 11
+    },
+    {
       "industry": "Solar",
       "name": "태양광",
       "count": 7,
-      "r5": -7.8,
-      "r20": -22.9,
-      "r60": -15.4,
-      "above50": 14,
+      "r5": -6.5,
+      "r20": -19.4,
+      "r60": -18.7,
+      "above50": 0,
       "trend": "내리는 중",
       "leaders": [
         {
           "ticker": "SHLS",
-          "r20": -20.2
+          "r20": -16.4
+        },
+        {
+          "ticker": "RUN",
+          "r20": -16.7
         },
         {
           "ticker": "FSLR",
-          "r20": -20.7
-        },
-        {
-          "ticker": "ARRY",
-          "r20": -21.3
+          "r20": -17.0
         }
       ],
       "members": [
         {
           "ticker": "SHLS",
           "name": "Shoals Technologies Group, Inc.",
-          "r5": -4.9,
-          "r20": -20.2,
-          "r60": 2.9,
-          "gap50": -10.3,
+          "r5": -4.6,
+          "r20": -16.4,
+          "r60": -11.8,
+          "gap50": -13.4,
           "rank": 1
         },
         {
           "ticker": "ARRY",
           "name": "Array Technologies, Inc.",
-          "r5": -5.2,
-          "r20": -21.3,
-          "r60": -2.5,
-          "gap50": 0.1,
+          "r5": -6.7,
+          "r20": -19.4,
+          "r60": -8.7,
+          "gap50": -5.4,
           "rank": 2
         },
         {
           "ticker": "RUN",
           "name": "Sunrun Inc.",
-          "r5": -2.4,
-          "r20": -22.9,
-          "r60": -15.4,
-          "gap50": -9.0,
+          "r5": -0.1,
+          "r20": -16.7,
+          "r60": -18.7,
+          "gap50": -7.6,
           "rank": 3
         },
         {
           "ticker": "FSLR",
           "name": "First Solar, Inc.",
-          "r5": -7.8,
-          "r20": -20.7,
-          "r60": -26.1,
-          "gap50": -16.0,
+          "r5": -4.4,
+          "r20": -17.0,
+          "r60": -28.9,
+          "gap50": -14.7,
           "rank": 4
         },
         {
           "ticker": "NXT",
           "name": "Nextpower Inc.",
-          "r5": -10.2,
-          "r20": -31.5,
-          "r60": -11.8,
-          "gap50": -16.7,
+          "r5": -6.5,
+          "r20": -26.0,
+          "r60": -16.9,
+          "gap50": -15.9,
           "rank": 5
         },
         {
           "ticker": "ENPH",
           "name": "Enphase Energy, Inc.",
-          "r5": -13.0,
-          "r20": -29.9,
-          "r60": -44.2,
-          "gap50": -26.9,
+          "r5": -7.4,
+          "r20": -24.4,
+          "r60": -43.8,
+          "gap50": -24.7,
           "rank": 6
         },
         {
           "ticker": "SEDG",
           "name": "SolarEdge Technologies, Inc.",
-          "r5": -10.9,
-          "r20": -28.9,
-          "r60": -45.3,
-          "gap50": -29.7,
+          "r5": -9.7,
+          "r20": -21.4,
+          "r60": -46.9,
+          "gap50": -28.6,
           "rank": 7
-        }
-      ],
-      "rank": 11
-    },
-    {
-      "industry": "Semiconductor Equipment & Materials",
-      "name": "반도체 장비 · 소재",
-      "count": 23,
-      "r5": -13.7,
-      "r20": -21.3,
-      "r60": -29.1,
-      "above50": 0,
-      "trend": "내리는 중",
-      "leaders": [
-        {
-          "ticker": "IPGP",
-          "r20": -6.8
-        },
-        {
-          "ticker": "VECO",
-          "r20": -8.3
-        },
-        {
-          "ticker": "ACLS",
-          "r20": -9.3
-        }
-      ],
-      "members": [
-        {
-          "ticker": "ENTG",
-          "name": "Entegris, Inc.",
-          "r5": -18.6,
-          "r20": -9.9,
-          "r60": 6.7,
-          "gap50": -6.1,
-          "rank": 1
-        },
-        {
-          "ticker": "IPGP",
-          "name": "IPG Photonics Corporation",
-          "r5": -9.1,
-          "r20": -6.8,
-          "r60": -14.3,
-          "gap50": -6.8,
-          "rank": 2
-        },
-        {
-          "ticker": "ACLS",
-          "name": "Axcelis Technologies, Inc.",
-          "r5": -9.0,
-          "r20": -9.3,
-          "r60": -2.8,
-          "gap50": -8.6,
-          "rank": 3
-        },
-        {
-          "ticker": "VECO",
-          "name": "Veeco Instruments Inc.",
-          "r5": -9.3,
-          "r20": -8.3,
-          "r60": -8.6,
-          "gap50": -11.0,
-          "rank": 4
-        },
-        {
-          "ticker": "NVMI",
-          "name": "Nova Ltd.",
-          "r5": -12.9,
-          "r20": -12.6,
-          "r60": -12.2,
-          "gap50": -8.7,
-          "rank": 5
-        },
-        {
-          "ticker": "KLAC",
-          "name": "KLA Corporation",
-          "r5": -10.5,
-          "r20": -14.2,
-          "r60": -17.5,
-          "gap50": -12.9,
-          "rank": 6
-        },
-        {
-          "ticker": "COHU",
-          "name": "Cohu, Inc.",
-          "r5": -14.2,
-          "r20": -12.5,
-          "r60": -21.2,
-          "gap50": -19.1,
-          "rank": 7
-        },
-        {
-          "ticker": "ASML",
-          "name": "ASML Holding N.V. - New York Re",
-          "r5": -7.4,
-          "r20": -17.4,
-          "r60": -20.9,
-          "gap50": -17.0,
-          "rank": 8
-        },
-        {
-          "ticker": "AMKR",
-          "name": "Amkor Technology, Inc.",
-          "r5": -14.9,
-          "r20": -19.1,
-          "r60": -33.4,
-          "gap50": -21.3,
-          "rank": 9
-        },
-        {
-          "ticker": "FORM",
-          "name": "FormFactor, Inc.",
-          "r5": -13.7,
-          "r20": -21.9,
-          "r60": -28.6,
-          "gap50": -23.9,
-          "rank": 10
-        },
-        {
-          "ticker": "AMAT",
-          "name": "Applied Materials, Inc.",
-          "r5": -11.7,
-          "r20": -23.1,
-          "r60": -26.8,
-          "gap50": -22.1,
-          "rank": 11
-        },
-        {
-          "ticker": "KLIC",
-          "name": "Kulicke and Soffa Industries, I",
-          "r5": -12.9,
-          "r20": -22.9,
-          "r60": -29.0,
-          "gap50": -22.9,
-          "rank": 12
-        },
-        {
-          "ticker": "TER",
-          "name": "Teradyne, Inc.",
-          "r5": -15.0,
-          "r20": -18.4,
-          "r60": -36.5,
-          "gap50": -25.3,
-          "rank": 13
-        },
-        {
-          "ticker": "LRCX",
-          "name": "Lam Research Corporation",
-          "r5": -13.7,
-          "r20": -22.8,
-          "r60": -32.4,
-          "gap50": -24.3,
-          "rank": 14
-        },
-        {
-          "ticker": "CAMT",
-          "name": "Camtek Ltd.",
-          "r5": -19.4,
-          "r20": -21.3,
-          "r60": -39.2,
-          "gap50": -27.5,
-          "rank": 15
-        },
-        {
-          "ticker": "NANO",
-          "name": "Forge Nano Holdings Inc.",
-          "r5": 3.2,
-          "r20": -12.4,
-          "r60": -61.0,
-          "gap50": -29.5,
-          "rank": 16
-        },
-        {
-          "ticker": "ACMR",
-          "name": "ACM Research, Inc.",
-          "r5": -16.2,
-          "r20": -26.5,
-          "r60": -40.6,
-          "gap50": -25.7,
-          "rank": 17
-        },
-        {
-          "ticker": "PLAB",
-          "name": "Photronics, Inc.",
-          "r5": -29.1,
-          "r20": -31.7,
-          "r60": -29.1,
-          "gap50": -28.3,
-          "rank": 18
-        },
-        {
-          "ticker": "AEHR",
-          "name": "Aehr Test Systems",
-          "r5": -20.9,
-          "r20": -31.3,
-          "r60": -46.3,
-          "gap50": -26.3,
-          "rank": 19
-        },
-        {
-          "ticker": "AXTI",
-          "name": "AXT Inc",
-          "r5": -19.8,
-          "r20": -29.4,
-          "r60": -48.4,
-          "gap50": -33.9,
-          "rank": 20
-        },
-        {
-          "ticker": "UCTT",
-          "name": "Ultra Clean Holdings, Inc.",
-          "r5": -15.2,
-          "r20": -30.9,
-          "r60": -48.5,
-          "gap50": -29.9,
-          "rank": 21
-        },
-        {
-          "ticker": "ICHR",
-          "name": "Ichor Holdings",
-          "r5": -13.4,
-          "r20": -32.8,
-          "r60": -51.1,
-          "gap50": -35.2,
-          "rank": 22
-        },
-        {
-          "ticker": "AMBA",
-          "name": "Ambarella, Inc.",
-          "r5": -17.1,
-          "r20": -49.3,
-          "r60": -49.6,
-          "gap50": -43.5,
-          "rank": 23
         }
       ],
       "rank": 12
@@ -3067,110 +3049,110 @@
     {
       "ticker": "XLP",
       "name": "필수소비재",
-      "r5": -2.2,
-      "r20": -1.9,
+      "r5": -2.9,
+      "r20": -1.2,
       "r60": 7.7,
       "gap50": 1.1,
       "trend": "섞여 있음",
       "rank": 1
     },
     {
-      "ticker": "XLU",
-      "name": "유틸리티",
-      "r5": -3.6,
-      "r20": -1.8,
-      "r60": 4.1,
-      "gap50": 0.5,
-      "trend": "섞여 있음",
-      "rank": 2
-    },
-    {
       "ticker": "XLC",
       "name": "통신서비스",
-      "r5": 0.7,
-      "r20": 0.7,
-      "r60": -3.2,
-      "gap50": 1.7,
+      "r5": 2.8,
+      "r20": 3.2,
+      "r60": -1.2,
+      "gap50": 3.3,
       "trend": "오르는 중",
-      "rank": 3
+      "rank": 2
     },
     {
       "ticker": "XLRE",
       "name": "부동산",
-      "r5": -0.7,
-      "r20": -2.2,
-      "r60": 1.8,
-      "gap50": 1.4,
+      "r5": -1.0,
+      "r20": -1.0,
+      "r60": 2.2,
+      "gap50": 1.9,
       "trend": "섞여 있음",
-      "rank": 4
+      "rank": 3
     },
     {
       "ticker": "XLV",
       "name": "헬스케어",
-      "r5": -1.2,
-      "r20": -4.6,
-      "r60": 7.5,
-      "gap50": 0.1,
-      "trend": "섞여 있음",
-      "rank": 5
+      "r5": -2.9,
+      "r20": -4.2,
+      "r60": 6.6,
+      "gap50": -0.3,
+      "trend": "내리는 중",
+      "rank": 4
     },
     {
       "ticker": "XLY",
       "name": "경기소비재",
-      "r5": -5.2,
-      "r20": -5.4,
-      "r60": 3.9,
-      "gap50": -1.5,
+      "r5": -3.5,
+      "r20": -3.9,
+      "r60": 4.0,
+      "gap50": -0.5,
+      "trend": "내리는 중",
+      "rank": 5
+    },
+    {
+      "ticker": "XLU",
+      "name": "유틸리티",
+      "r5": -5.0,
+      "r20": -3.7,
+      "r60": 1.2,
+      "gap50": -1.6,
       "trend": "내리는 중",
       "rank": 6
     },
     {
-      "ticker": "XLB",
-      "name": "소재",
-      "r5": -4.0,
-      "r20": -5.5,
-      "r60": -0.5,
-      "gap50": -2.1,
+      "ticker": "XLI",
+      "name": "산업재",
+      "r5": -3.9,
+      "r20": -3.2,
+      "r60": -3.0,
+      "gap50": -1.9,
       "trend": "내리는 중",
       "rank": 7
     },
     {
-      "ticker": "XLI",
-      "name": "산업재",
-      "r5": -5.1,
+      "ticker": "XLB",
+      "name": "소재",
+      "r5": -4.7,
       "r20": -4.3,
-      "r60": -3.0,
-      "gap50": -2.2,
+      "r60": -1.2,
+      "gap50": -2.1,
       "trend": "내리는 중",
       "rank": 8
     },
     {
-      "ticker": "XLE",
-      "name": "에너지",
-      "r5": -1.5,
-      "r20": -2.4,
-      "r60": -3.4,
-      "gap50": -4.0,
+      "ticker": "XLF",
+      "name": "금융",
+      "r5": -3.5,
+      "r20": -6.4,
+      "r60": -2.5,
+      "gap50": -3.1,
       "trend": "내리는 중",
       "rank": 9
     },
     {
-      "ticker": "XLF",
-      "name": "금융",
-      "r5": -3.0,
-      "r20": -6.3,
-      "r60": -1.8,
-      "gap50": -2.2,
+      "ticker": "XLE",
+      "name": "에너지",
+      "r5": -6.1,
+      "r20": -8.2,
+      "r60": -8.4,
+      "gap50": -8.3,
       "trend": "내리는 중",
       "rank": 10
     },
     {
       "ticker": "XLK",
       "name": "기술",
-      "r5": -6.9,
-      "r20": -10.8,
-      "r60": -15.4,
-      "gap50": -11.8,
+      "r5": -2.6,
+      "r20": -9.9,
+      "r60": -16.7,
+      "gap50": -10.8,
       "trend": "내리는 중",
       "rank": 11
     }
@@ -3178,9 +3160,9 @@
   "reference": {
     "ticker": "SPY",
     "name": "미국 시장 전체 (S&P 500)",
-    "r5": -4.4,
-    "r20": -7.0,
-    "r60": -6.3,
-    "gap50": -5.8
+    "r5": -2.8,
+    "r20": -6.5,
+    "r60": -7.2,
+    "gap50": -5.5
   }
 }
