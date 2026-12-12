@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-12T06:04:04+00:00",
+ "generated_at": "2026-12-12T08:23:19+00:00",
  "latest_hours": 36,
  "good_hours": 72,
  "note": "좋은 소식 · 나쁜 소식은 제목에 정해진 말 (예: 실적이 예상보다 좋았다 · 전망을 내렸다) 이 있는 기사를 기계가 골라 묶은 것입니다. 기사 본문은 읽지 않습니다. 사라 · 팔라는 뜻이 아니고, 검증된 신호도 아닙니다. 우리 모의 매매 기록에서 '큰 좋은 소식이 난 다음 날 사기' 는 판정 전이지만 지금까지 기대와 반대로 가고 있습니다. 회사 기사는 제목에 그 회사가 나오는 것만, 업계 소식은 한 회사가 아니라 AI · 반도체 · 데이터센터 · 클라우드 전체를 말하는 것만 실었습니다.",
@@ -176,29 +176,133 @@
  },
  "counts": {
   "latest": 80,
-  "good": 112,
-  "bad": 86,
+  "good": 104,
+  "bad": 76,
   "mixed": 10,
   "sector_good": 12,
-  "sector_bad": 26,
+  "sector_bad": 27,
   "sector_mixed": 5,
   "dropped": {
    "forbidden": 0,
-   "unrelated": 2207,
-   "old": 1604,
+   "unrelated": 2191,
+   "old": 1672,
    "no_time": 0
   }
  },
  "latest": [
   {
-   "time": "2026-12-12T04:33:00+00:00",
+   "time": "2026-12-12T07:12:09+00:00",
    "publisher": "Yahoo",
-   "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
+   "title": "Universal Display Sees Big OLED Growth in Laptops and Tablets as Costs Rise",
+   "t": [
+    "OLED"
+   ],
+   "names": [
+    "Universal Display Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-12T07:09:37+00:00",
+   "publisher": "Yahoo",
+   "title": "Nvidia Bull Says Huang’s Return Could Cement Company’s AI Lead Despite ‘Lapses In Judgment’ — ‘Jensen 2.0’",
    "t": [
     "NVDA"
    ],
    "names": [
     "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-12T06:20:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone?",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-12T06:20:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027.",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-12T05:57:57+00:00",
+   "publisher": "Yahoo",
+   "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+   "t": [
+    "AAPL",
+    "MSFT",
+    "NVDA"
+   ],
+   "names": [
+    "Apple Inc.",
+    "Microsoft Corporation",
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-12T05:27:40+00:00",
+   "publisher": "Yahoo",
+   "title": "Spot NAND Cracked, but Sandisk’s CFO Still Says Price Floors “Give Us About 80% Gross Margin.” Finally, Visibility",
+   "t": [
+    "SNDK"
+   ],
+   "names": [
+    "Sandisk Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-12T04:33:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
+   "t": [
+    "NVDA",
+    "PLTR"
+   ],
+   "names": [
+    "NVIDIA Corporation",
+    "Palantir Technologies Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-12T04:11:51+00:00",
+   "publisher": "Yahoo",
+   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
+   "t": [
+    "COIN"
+   ],
+   "names": [
+    "Coinbase Global, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -233,6 +337,20 @@
    "good": null
   },
   {
+   "time": "2026-12-12T02:29:31+00:00",
+   "publisher": "SeekingAlpha",
+   "title": "Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade)",
+   "t": [
+    "MSFT"
+   ],
+   "names": [
+    "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2026-12-12T02:19:09+00:00",
    "publisher": "Yahoo",
    "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
@@ -255,6 +373,34 @@
    ],
    "names": [
     "Palo Alto Networks, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-12T02:12:06+00:00",
+   "publisher": "Yahoo",
+   "title": "Appian Forecasts 20% Revenue Growth as AI Demand Accelerates Cloud Business",
+   "t": [
+    "APPN"
+   ],
+   "names": [
+    "Appian Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-12T02:07:59+00:00",
+   "publisher": "SeekingAlpha",
+   "title": "NetApp: Memory Prices Are Doing Much Of The Heavy Lifting",
+   "t": [
+    "NTAP"
+   ],
+   "names": [
+    "NetApp, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -1191,169 +1337,9 @@
    "tone": null,
    "kind": null,
    "good": null
-  },
-  {
-   "time": "2026-12-11T19:55:01+00:00",
-   "publisher": "Yahoo",
-   "title": "Palantir's Stock Is Flat in 2026. Is It a Buy for 2027?",
-   "t": [
-    "PLTR"
-   ],
-   "names": [
-    "Palantir Technologies Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-11T19:51:41+00:00",
-   "publisher": "Yahoo",
-   "title": "Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year”",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-11T19:45:48+00:00",
-   "publisher": "Yahoo",
-   "title": "Fortinet Rises 3% as Palo Alto CEO Says Updating Cryptography Will Be “Like a Y2K Event”",
-   "t": [
-    "FTNT"
-   ],
-   "names": [
-    "Fortinet, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-11T19:40:37+00:00",
-   "publisher": "Yahoo",
-   "title": "Broadcom Soars 9% in Chip Rebound as Analyst Eyes Mystery Customer: “Perhaps the Fifth Is xAI”",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": "good",
-   "kind": "jump",
-   "good": "jump"
-  },
-  {
-   "time": "2026-12-11T19:25:05+00:00",
-   "publisher": "Yahoo",
-   "title": "AVGO Stock Rose After Broadcom’s Blowout Quarter. Here’s What Hock Tan Revealed About Anthropic.",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-11T19:20:32+00:00",
-   "publisher": "Yahoo",
-   "title": "Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside",
-   "t": [
-    "AMD"
-   ],
-   "names": [
-    "Advanced Micro Devices, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-11T19:20:27+00:00",
-   "publisher": "Yahoo",
-   "title": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": "bad",
-   "kind": "downgrade",
-   "good": null
-  },
-  {
-   "time": "2026-12-11T19:18:54+00:00",
-   "publisher": "Yahoo",
-   "title": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-11T19:15:35+00:00",
-   "publisher": "Yahoo",
-   "title": "What Does ASML Holding (ENXTAM:ASML) Risk From New US Chip Curbs?",
-   "t": [
-    "ASML"
-   ],
-   "names": [
-    "ASML Holding N.V. - New York Re"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-11T19:14:33+00:00",
-   "publisher": "Yahoo",
-   "title": "Adobe (ADBE) Stock May Be A Bargain After Slower 2027 Growth Outlook",
-   "t": [
-    "ADBE"
-   ],
-   "names": [
-    "Adobe Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
   }
  ],
  "good": [
-  {
-   "key": "approval",
-   "label": "승인을 받았다",
-   "items": [
-    {
-     "time": "2026-12-09T07:46:17+00:00",
-     "publisher": "Benzinga",
-     "title": "Descartes Systems Group Receives TSX Approval For Normal Course Issuer Bid To Repurchase Up To 8.53M Shares",
-     "t": [
-      "DSGX"
-     ],
-     "names": [
-      "The Descartes Systems Group Inc"
-     ],
-     "tone": "good",
-     "kind": "approval",
-     "good": "approval"
-    }
-   ]
-  },
   {
    "key": "offer",
    "label": "인수 제안을 받았다",
@@ -1669,34 +1655,6 @@
      ],
      "names": [
       "Cognyte Software Ltd."
-     ],
-     "tone": "good",
-     "kind": "beat",
-     "good": "beat"
-    },
-    {
-     "time": "2026-12-09T08:00:52+00:00",
-     "publisher": "Benzinga",
-     "title": "Photronics Q4 Adj. EPS $0.55 Beats $0.48 Estimate, Sales $220.330M Beat $216.940M Estimate",
-     "t": [
-      "PLAB"
-     ],
-     "names": [
-      "Photronics, Inc."
-     ],
-     "tone": "good",
-     "kind": "beat",
-     "good": "beat"
-    },
-    {
-     "time": "2026-12-09T07:35:32+00:00",
-     "publisher": "Benzinga",
-     "title": "Navan Analysts Boost Their Forecasts Following Better-Than-Expected Q3 Results",
-     "t": [
-      "NAVN"
-     ],
-     "names": [
-      "Navan, Inc."
      ],
      "tone": "good",
      "kind": "beat",
@@ -2268,81 +2226,6 @@
      "time": "2026-12-09T08:27:16+00:00",
      "publisher": "Benzinga",
      "title": "Morgan Stanley Maintains Overweight on Navan, Raises Price Target to $42",
-     "t": [
-      "NAVN"
-     ],
-     "names": [
-      "Navan, Inc."
-     ],
-     "tone": "good",
-     "kind": "target",
-     "good": "target",
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T08:21:32+00:00",
-     "publisher": "Benzinga",
-     "title": "Morgan Stanley Maintains Overweight on SailPoint, Raises Price Target to $30",
-     "t": [
-      "SAIL"
-     ],
-     "names": [
-      "SailPoint, Inc."
-     ],
-     "tone": "good",
-     "kind": "target",
-     "good": "target",
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T08:19:14+00:00",
-     "publisher": "Benzinga",
-     "title": "Rosenblatt Maintains Buy on Navan, Raises Price Target to $40",
-     "t": [
-      "NAVN"
-     ],
-     "names": [
-      "Navan, Inc."
-     ],
-     "tone": "good",
-     "kind": "target",
-     "good": "target",
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T08:18:08+00:00",
-     "publisher": "Benzinga",
-     "title": "Rosenblatt Maintains Buy on Synopsys, Raises Price Target to $640",
-     "t": [
-      "SNPS"
-     ],
-     "names": [
-      "Synopsys, Inc."
-     ],
-     "tone": "good",
-     "kind": "target",
-     "good": "target",
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T08:16:24+00:00",
-     "publisher": "Benzinga",
-     "title": "Rosenblatt Maintains Neutral on SailPoint, Raises Price Target to $26",
-     "t": [
-      "SAIL"
-     ],
-     "names": [
-      "SailPoint, Inc."
-     ],
-     "tone": "good",
-     "kind": "target",
-     "good": "target",
-     "rating": "중립"
-    },
-    {
-     "time": "2026-12-09T07:29:33+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Navan, Raises Price Target to $45",
      "t": [
       "NAVN"
      ],
@@ -3673,156 +3556,6 @@
      "kind": "target_cut",
      "good": null,
      "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T08:22:10+00:00",
-     "publisher": "Benzinga",
-     "title": "Rosenblatt Maintains Buy on CoreWeave, Lowers Price Target to $130",
-     "t": [
-      "CRWV"
-     ],
-     "names": [
-      "CoreWeave, Inc."
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T07:40:12+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Ultra Clean Hldgs, Lowers Price Target to $55",
-     "t": [
-      "UCTT"
-     ],
-     "names": [
-      "Ultra Clean Holdings, Inc."
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T07:37:39+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Lam Research, Lowers Price Target to $230",
-     "t": [
-      "LRCX"
-     ],
-     "names": [
-      "Lam Research Corporation"
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T07:37:00+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Kulicke & Soffa Indus, Lowers Price Target to $70",
-     "t": [
-      "KLIC"
-     ],
-     "names": [
-      "Kulicke and Soffa Industries, I"
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T07:36:17+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on KLA, Lowers Price Target to $190",
-     "t": [
-      "KLAC"
-     ],
-     "names": [
-      "KLA Corporation"
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T07:35:05+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Ichor Holdings, Lowers Price Target to $33",
-     "t": [
-      "ICHR"
-     ],
-     "names": [
-      "Ichor Holdings"
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T07:34:03+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Entegris, Lowers Price Target to $175",
-     "t": [
-      "ENTG"
-     ],
-     "names": [
-      "Entegris, Inc."
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T07:33:18+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Cohu, Lowers Price Target to $48",
-     "t": [
-      "COHU"
-     ],
-     "names": [
-      "Cohu, Inc."
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T07:32:19+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Camtek, Lowers Price Target to $120",
-     "t": [
-      "CAMT"
-     ],
-     "names": [
-      "Camtek Ltd."
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
-    },
-    {
-     "time": "2026-12-09T07:31:02+00:00",
-     "publisher": "Benzinga",
-     "title": "Needham Maintains Buy on Applied Materials, Lowers Price Target to $460",
-     "t": [
-      "AMAT"
-     ],
-     "names": [
-      "Applied Materials, Inc."
-     ],
-     "tone": "bad",
-     "kind": "target_cut",
-     "good": null,
-     "rating": "매수"
     }
    ]
   },
@@ -4529,6 +4262,13 @@
     "key": "selloff",
     "label": "업종 주가가 빠졌다",
     "items": [
+     {
+      "time": "2026-12-12T07:36:07+00:00",
+      "publisher": "Yahoo",
+      "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
+      "tone": "bad",
+      "kind": "selloff"
+     },
      {
       "time": "2026-12-11T17:39:39+00:00",
       "publisher": "Yahoo",
