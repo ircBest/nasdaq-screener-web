@@ -931,11 +931,7 @@ async function load() {
             latest_signals.json을 불러오지 못했습니다.
           </strong>
           <br><br>
-          GitHub 저장소 루트에
-          <span class="mono">
-            latest_signals.json
-          </span>
-          파일이 존재하는지 확인하십시오.
+          잠시 뒤 다시 열어 보십시오.
           <br><br>
           브라우저 콘솔에서
           자세한 오류를 확인할 수 있습니다.
@@ -1014,7 +1010,7 @@ async function load() {
       >
         BSI 데이터 대기 중
         <br>
-        bsi.json이 아직 웹 저장소에 없습니다.
+        bsi.json이 아직 없습니다.
       </div>
     `;
 
