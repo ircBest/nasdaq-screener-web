@@ -75,7 +75,7 @@
       '<a class="shell-brand" href="index.html"><span class="shell-mark"></span><span class="shell-label">NASDAQ RESEARCH</span></a>' +
       '<nav class="shell-nav">' + links + "</nav>" +
       '<div class="shell-foot"><div id="shellDateRow" hidden><span class="dot"></span>데이터 <span id="shellDate"></span></div>' +
-        '<a href="https://github.com/ircBest/nasdaq-screener-web" rel="noopener">GitHub</a> · <a href="learning.html">도움말</a></div>' +
+        '<a href="learning.html">도움말</a></div>' +
     "</aside>" +
     '<div class="shell-scrim" hidden></div>' +
     '<span id="shell-content" tabindex="-1"></span>';
