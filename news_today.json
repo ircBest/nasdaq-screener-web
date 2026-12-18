@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-18T20:44:59+00:00",
+ "generated_at": "2026-12-18T23:50:46+00:00",
  "latest_hours": 36,
  "good_hours": 72,
  "note": "좋은 소식 · 나쁜 소식은 제목에 정해진 말 (예: 실적이 예상보다 좋았다 · 전망을 내렸다) 이 있는 기사를 기계가 골라 묶은 것입니다. 기사 본문은 읽지 않습니다. 사라 · 팔라는 뜻이 아니고, 검증된 신호도 아닙니다. 우리 모의 매매 기록에서 '큰 좋은 소식이 난 다음 날 사기' 는 판정 전이지만 지금까지 기대와 반대로 가고 있습니다. 회사 기사는 제목에 그 회사가 나오는 것만, 업계 소식은 한 회사가 아니라 AI · 반도체 · 데이터센터 · 클라우드 전체를 말하는 것만 실었습니다.",
@@ -177,19 +177,517 @@
  "counts": {
   "latest": 80,
   "good": 85,
-  "bad": 83,
+  "bad": 82,
   "mixed": 16,
   "sector_good": 30,
   "sector_bad": 7,
   "sector_mixed": 8,
   "dropped": {
    "forbidden": 0,
-   "unrelated": 2313,
-   "old": 2212,
+   "unrelated": 2315,
+   "old": 2349,
    "no_time": 0
   }
  },
  "latest": [
+  {
+   "time": "2026-12-18T21:50:00+00:00",
+   "publisher": "Yahoo",
+   "title": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
+   "t": [
+    "MSFT"
+   ],
+   "names": [
+    "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:41:58+00:00",
+   "publisher": "Yahoo",
+   "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "t": [
+    "CRWD"
+   ],
+   "names": [
+    "CrowdStrike Holdings, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:37:10+00:00",
+   "publisher": "Yahoo",
+   "title": "Nvidia board talked to administration on Huang return day after removal: NYT",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:36:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
+   "t": [
+    "PLTR"
+   ],
+   "names": [
+    "Palantir Technologies Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:32:02+00:00",
+   "publisher": "Yahoo",
+   "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+   "t": [
+    "AAPL",
+    "NVDA"
+   ],
+   "names": [
+    "Apple Inc.",
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:28:00+00:00",
+   "publisher": "Yahoo",
+   "title": "4K UHD AI-Powered Webcam Market Forecast to Grow from $1.08 Billion (2026) to $2.48 Billion by 2032, Profiling Logitech, Microsoft, Sony & 22 Other Key Players",
+   "t": [
+    "MSFT"
+   ],
+   "names": [
+    "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:22:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Automotive Pyrotechnic Battery Disconnect Market Forecast to Grow from $509.40 Million (2026) to $734.56 Million by 2032, Profiling Autoliv, Daicel, Littelfuse & 13 Other Key Players",
+   "t": [
+    "LFUS"
+   ],
+   "names": [
+    "Littelfuse, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:19:45+00:00",
+   "publisher": "Yahoo",
+   "title": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:14:10+00:00",
+   "publisher": "Yahoo",
+   "title": "Micron earnings analysis: questions answered and next catalysts",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:12:43+00:00",
+   "publisher": "Yahoo",
+   "title": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:12:18+00:00",
+   "publisher": "Yahoo",
+   "title": "SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape",
+   "t": [
+    "TXN"
+   ],
+   "names": [
+    "Texas Instruments Incorporated"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:11:15+00:00",
+   "publisher": "Yahoo",
+   "title": "NAND Prices Are “Cracking Extremely Quickly.” Sandisk’s Contract Floors Are About to Earn Their Keep",
+   "t": [
+    "SNDK"
+   ],
+   "names": [
+    "Sandisk Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:11:09+00:00",
+   "publisher": "Yahoo",
+   "title": "What Is Workday (WDAY) Gaining From Its New Hospitality Finance Partnership?",
+   "t": [
+    "WDAY"
+   ],
+   "names": [
+    "Workday, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:07:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Michael Burry sees new risk for Nvidia and Oracle stock",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:06:35+00:00",
+   "publisher": "Yahoo",
+   "title": "Chips Reached Megaspeed via a Packager “Like Dell or Super Micro,” Says Trump’s Commerce Chief. Super Micro Holders Should Worry",
+   "t": [
+    "SMCI"
+   ],
+   "names": [
+    "Super Micro Computer, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:05:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Okta Names Paddy Srinivasan to Board of Directors",
+   "t": [
+    "OKTA"
+   ],
+   "names": [
+    "Okta, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T21:03:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Mobile Security Software Market Forecast to Grow from $12.70 Billion (2025) to $44.37 Billion by 2034, Profiling Microsoft, Palo Alto Networks, CrowdStrike & 7 Other Key Players",
+   "t": [
+    "CRWD",
+    "MSFT",
+    "PANW"
+   ],
+   "names": [
+    "CrowdStrike Holdings, Inc.",
+    "Microsoft Corporation",
+    "Palo Alto Networks, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:58:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027?",
+   "t": [
+    "COIN",
+    "MORN"
+   ],
+   "names": [
+    "Coinbase Global, Inc.",
+    "Morningstar, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:58:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Nvidia’s Board Talked With Trump Administration Before Reinstating Jensen Huang as CEO",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:57:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
+   "t": [
+    "MSFT"
+   ],
+   "names": [
+    "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:54:00+00:00",
+   "publisher": "Yahoo",
+   "title": "GCC App Analytics Market Forecast to Grow from $238.25 Million (2025) to $1.43 Billion by 2034, Profiling Adobe, Amplitude, IBM & 4 Other Key Players",
+   "t": [
+    "ADBE"
+   ],
+   "names": [
+    "Adobe Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:44:53+00:00",
+   "publisher": "Yahoo",
+   "title": "What Changed For Monolithic Power Stock, And What Didn't?",
+   "t": [
+    "MPWR"
+   ],
+   "names": [
+    "Monolithic Power Systems, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:43:11+00:00",
+   "publisher": "Yahoo",
+   "title": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
+   "t": [
+    "MSFT"
+   ],
+   "names": [
+    "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:40:56+00:00",
+   "publisher": "Yahoo",
+   "title": "Micron’s Biggest Options Trade Needs It “Back Near $1,000 to Pay Off.” Wall Street’s Cut Targets Are the Bull Case",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:33:54+00:00",
+   "publisher": "Yahoo",
+   "title": "Adobe’s Chances of Success? “A 0% Chance. It’s Too Late,” per Jason Lemkin. Adobe Holders Should Hope He’s Wrong",
+   "t": [
+    "ADBE"
+   ],
+   "names": [
+    "Adobe Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:25:17+00:00",
+   "publisher": "Yahoo",
+   "title": "Opinion: Memory Has Gotten “Pretty Cheap,” per BlackRock’s Rick Rieder. Is Micron’s Post-Earnings Drop the Opening?",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:10:57+00:00",
+   "publisher": "Yahoo",
+   "title": "“Customers Own the Model, but Palantir Still Owns the Factory.” That Keeps Its Pricing Power Intact",
+   "t": [
+    "PLTR"
+   ],
+   "names": [
+    "Palantir Technologies Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:10:53+00:00",
+   "publisher": "Yahoo",
+   "title": "FT: Lutnick Told Korea’s President the US Wanted “a 15 Per Cent Stake in Samsung.” Micron Might Not Stay Favorite",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:08:56+00:00",
+   "publisher": "Yahoo",
+   "title": "Adobe’s Zero-Growth Guide Is “Your Last Flashing Red Warning Sign.” The SaaSpocalypse is Here.",
+   "t": [
+    "ADBE"
+   ],
+   "names": [
+    "Adobe Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:07:10+00:00",
+   "publisher": "Yahoo",
+   "title": "“What’s the Catalyst for Adobe to Ever Return to Growth?” Asks Jason Lemkin. Salesforce Holders Should Ask Too",
+   "t": [
+    "ADBE"
+   ],
+   "names": [
+    "Adobe Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T20:06:45+00:00",
+   "publisher": "Yahoo",
+   "title": "Micron's DRAM Confidence Offsets NAND Softness, Buyback Pace Supports Buy Case, UBS Says",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": "good",
+   "kind": "return",
+   "good": "return"
+  },
+  {
+   "time": "2026-12-18T20:05:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Broadcom vs. SK hynix: Two AI Powerhouses, but One Looks Like a Bargain for 2027",
+   "t": [
+    "AVGO"
+   ],
+   "names": [
+    "Broadcom Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T19:50:51+00:00",
+   "publisher": "Yahoo",
+   "title": "What Explains The Move In Broadcom Stock?",
+   "t": [
+    "AVGO"
+   ],
+   "names": [
+    "Broadcom Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T19:39:30+00:00",
+   "publisher": "Yahoo",
+   "title": "Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T19:36:32+00:00",
+   "publisher": "Yahoo",
+   "title": "Opinion: Expectations Are “Too Low Currently,” per Lyn Alden. Micron Could Survive a 70% Estimate Cut and Stay Cheap",
+   "t": [
+    "MU"
+   ],
+   "names": [
+    "Micron Technology, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
   {
    "time": "2026-12-18T19:35:01+00:00",
    "publisher": "Yahoo",
@@ -219,6 +717,34 @@
    "good": null
   },
   {
+   "time": "2026-12-18T19:24:05+00:00",
+   "publisher": "Yahoo",
+   "title": "18% Upside for Palantir? Mizuho Thinks So, and Here’s How",
+   "t": [
+    "PLTR"
+   ],
+   "names": [
+    "Palantir Technologies Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T19:20:53+00:00",
+   "publisher": "Yahoo",
+   "title": "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder",
+   "t": [
+    "MSFT"
+   ],
+   "names": [
+    "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2026-12-18T19:11:35+00:00",
    "publisher": "Yahoo",
    "title": "Apple (AAPL) Is Scaling Back Vision Pro Development",
@@ -227,6 +753,20 @@
    ],
    "names": [
     "Apple Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T19:10:54+00:00",
+   "publisher": "Yahoo",
+   "title": "Opinion: AI Is Making the Internet “Trustless Again.” That’s the Environment Where Coinbase Thrives",
+   "t": [
+    "COIN"
+   ],
+   "names": [
+    "Coinbase Global, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -303,6 +843,20 @@
    "good": null
   },
   {
+   "time": "2026-12-18T18:47:33+00:00",
+   "publisher": "Yahoo",
+   "title": "Opinion: A Watched AI Bubble “Never Pops.” All the Worry May Keep Nvidia and Microsoft Afloat",
+   "t": [
+    "MSFT"
+   ],
+   "names": [
+    "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2026-12-18T18:44:01+00:00",
    "publisher": "Yahoo",
    "title": "Why SanDisk Keeps Falling",
@@ -359,6 +913,22 @@
    "good": null
   },
   {
+   "time": "2026-12-18T18:25:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD",
+   "t": [
+    "AMD",
+    "AVGO"
+   ],
+   "names": [
+    "Advanced Micro Devices, Inc.",
+    "Broadcom Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2026-12-18T18:21:02+00:00",
    "publisher": "Yahoo",
    "title": "Nvidia CEO Jensen Huang Has Had 3 Congressional Hearings in December. Here's What Investors Should Know.",
@@ -381,6 +951,20 @@
    ],
    "names": [
     "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2026-12-18T18:20:29+00:00",
+   "publisher": "Yahoo",
+   "title": "Lam Research Is Down 54% From Its June High. Wells Fargo Still Sees $215",
+   "t": [
+    "LRCX"
+   ],
+   "names": [
+    "Lam Research Corporation"
    ],
    "tone": null,
    "kind": null,
@@ -748,584 +1332,6 @@
    ],
    "tone": "bad",
    "kind": "incident",
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:51:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:48:20+00:00",
-   "publisher": "Yahoo",
-   "title": "Wells Fargo Names CrowdStrike Its Top Software Pick With a $280 Price Target",
-   "t": [
-    "CRWD"
-   ],
-   "names": [
-    "CrowdStrike Holdings, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:48:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Cadence launches railway systems procurement process for Alto, Canada's future high-speed rail network",
-   "t": [
-    "CDNS"
-   ],
-   "names": [
-    "Cadence Design Systems, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:40:13+00:00",
-   "publisher": "Yahoo",
-   "title": "U.S. Commerce Secretary Howard Lutnick Didn't Drop a 'Smoking Gun' on Nvidia CEO Jensen Huang, But One Still Could Be Coming",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:37:38+00:00",
-   "publisher": "Yahoo",
-   "title": "Bank of America Targets $800 for Western Digital—One Clue Explains Why",
-   "t": [
-    "WDC"
-   ],
-   "names": [
-    "Western Digital Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:31:43+00:00",
-   "publisher": "Yahoo",
-   "title": "Nvidia board says it had to bring Jensen Huang back, NYT reports",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:30:12+00:00",
-   "publisher": "Yahoo",
-   "title": "Microsoft Stock Named Top Large-Cap Pick For 2027",
-   "t": [
-    "MSFT"
-   ],
-   "names": [
-    "Microsoft Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:30:03+00:00",
-   "publisher": "Yahoo",
-   "title": "Micron Stocks Slide 7.92% as a Record Quarter Meets a Thinner Guidance Beat",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": "mixed",
-   "kind": "mixed",
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:29:26+00:00",
-   "publisher": "Yahoo",
-   "title": "Micron (MU) Q1 2027 Earnings Call Transcript",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:25:49+00:00",
-   "publisher": "Yahoo",
-   "title": "Opinion: Consumers “Are the Winners of AI,” Not Shareholders, per Scott Galloway. So Where Does That Leave Microsoft and Alphabet?",
-   "t": [
-    "MSFT"
-   ],
-   "names": [
-    "Microsoft Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:22:18+00:00",
-   "publisher": "Yahoo",
-   "title": "NVDA: Jensen Huang's $1 Trillion Nvidia Forecast Is Getting Closer",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:16:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": "bad",
-   "kind": "decline",
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:15:50+00:00",
-   "publisher": "Yahoo",
-   "title": "Top Midday Stories: Micron Q1 Earnings Top Estimates, Shares Fall; DOJ Sought to Question Commerce Official Over Alleged Nvidia Chip Smuggling to China",
-   "t": [
-    "MU",
-    "NVDA"
-   ],
-   "names": [
-    "Micron Technology, Inc.",
-    "NVIDIA Corporation"
-   ],
-   "tone": "good",
-   "kind": "beat",
-   "good": "beat"
-  },
-  {
-   "time": "2026-12-18T17:15:36+00:00",
-   "publisher": "Yahoo",
-   "title": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:09:12+00:00",
-   "publisher": "Yahoo",
-   "title": "Okta (OKTA) Cross App Access News Puts Fair Value Back In Focus",
-   "t": [
-    "OKTA"
-   ],
-   "names": [
-    "Okta, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:09:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly",
-   "t": [
-    "MSTR"
-   ],
-   "names": [
-    "Strategy Inc"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:08:46+00:00",
-   "publisher": "Yahoo",
-   "title": "America's Greatest Opportunities: How Western Digital Stock Flagged Its Top",
-   "t": [
-    "WDC"
-   ],
-   "names": [
-    "Western Digital Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:08:34+00:00",
-   "publisher": "Yahoo",
-   "title": "Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?",
-   "t": [
-    "PAYX"
-   ],
-   "names": [
-    "Paychex, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:08:00+00:00",
-   "publisher": "Yahoo",
-   "title": "“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:05:41+00:00",
-   "publisher": "Yahoo",
-   "title": "Coinbase says third-party vendor breach exposed some customer data",
-   "t": [
-    "COIN"
-   ],
-   "names": [
-    "Coinbase Global, Inc."
-   ],
-   "tone": "bad",
-   "kind": "incident",
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:04:02+00:00",
-   "publisher": "Yahoo",
-   "title": "Could These 4 Letters Destroy Nvidia? Hint: They're Not About Jensen Huang.",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:03:13+00:00",
-   "publisher": "Yahoo",
-   "title": "Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth",
-   "t": [
-    "AMD"
-   ],
-   "names": [
-    "Advanced Micro Devices, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:03:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Jim Cramer has a new verdict on SpaceX, Nvidia and Micron stocks",
-   "t": [
-    "MU",
-    "NVDA"
-   ],
-   "names": [
-    "Micron Technology, Inc.",
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:02:12+00:00",
-   "publisher": "Yahoo",
-   "title": "Samsung Stocks Move Lower as Micron Flags Softer NAND Demand",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:00:05+00:00",
-   "publisher": "Yahoo",
-   "title": "Microsoft's AI Chief Says You'll Live Like a Millionaire in a Decade. But First, Inequality Is 'Gonna Get Worse'",
-   "t": [
-    "MSFT"
-   ],
-   "names": [
-    "Microsoft Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:00:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
-   "t": [
-    "MSFT"
-   ],
-   "names": [
-    "Microsoft Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T17:00:00+00:00",
-   "publisher": "Yahoo",
-   "title": "ADL and JLens Welcome Microsoft Shareholders' Overwhelming Rejection of Two Israel-Related Human Rights Reporting Proposals",
-   "t": [
-    "MSFT"
-   ],
-   "names": [
-    "Microsoft Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:58:36+00:00",
-   "publisher": "Yahoo",
-   "title": "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:56:13+00:00",
-   "publisher": "Yahoo",
-   "title": "Should This Number Worry Datadog Stock Holders?",
-   "t": [
-    "DDOG"
-   ],
-   "names": [
-    "Datadog, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:56:03+00:00",
-   "publisher": "Yahoo",
-   "title": "‘It Needed to Do a Much Bigger Number and Give You a Much Bigger Buyback,’ Says Jim Cramer. Micron Just Tumbled 9% Despite a Record Quarter",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": "mixed",
-   "kind": "mixed",
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:54:38+00:00",
-   "publisher": "Yahoo",
-   "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
-   "t": [
-    "INTC"
-   ],
-   "names": [
-    "Intel Corporation"
-   ],
-   "tone": "bad",
-   "kind": "drop",
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:51:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Why Micron Stock Is Tumbling After Its Big Earnings Beat",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:48:13+00:00",
-   "publisher": "Yahoo",
-   "title": "Micron, Samsung make multibillion-dollar US semiconductor investments",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:47:21+00:00",
-   "publisher": "Yahoo",
-   "title": "Nvidia could make more money renting out its AI chips than selling them - analyst",
-   "t": [
-    "NVDA"
-   ],
-   "names": [
-    "NVIDIA Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:47:05+00:00",
-   "publisher": "Yahoo",
-   "title": "AMD Could Be Headed for a Different Kind of Rally. Here’s What Investors Should Watch",
-   "t": [
-    "AMD"
-   ],
-   "names": [
-    "Advanced Micro Devices, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:43:00+00:00",
-   "publisher": "Yahoo",
-   "title": "Micron’s Big Stock Buyback Plan Comes With a Catch",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": "mixed",
-   "kind": "mixed",
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:37:31+00:00",
-   "publisher": "Yahoo",
-   "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise.",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:35:17+00:00",
-   "publisher": "Yahoo",
-   "title": "Is Intel Stock Still Telling You The Same Thing?",
-   "t": [
-    "INTC"
-   ],
-   "names": [
-    "Intel Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:35:17+00:00",
-   "publisher": "Yahoo",
-   "title": "Why Is Lam Research Stock Going Up?",
-   "t": [
-    "LRCX"
-   ],
-   "names": [
-    "Lam Research Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:31:01+00:00",
-   "publisher": "Yahoo",
-   "title": "What Just Happened To Applied Materials Stock?",
-   "t": [
-    "AMAT"
-   ],
-   "names": [
-    "Applied Materials, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2026-12-18T16:28:29+00:00",
-   "publisher": "Yahoo",
-   "title": "Micron Buybacks? “I Want to See Well Over 50 Billion Buyback.” Its Free Cash Flow Should Cover It",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
    "good": null
   }
  ],
@@ -1764,20 +1770,6 @@
      "tone": "good",
      "kind": "deal",
      "good": "deal"
-    },
-    {
-     "time": "2026-12-15T21:15:01+00:00",
-     "publisher": "Yahoo",
-     "title": "Rocket Lab Lands $591 Million Viasat Deal",
-     "t": [
-      "VSAT"
-     ],
-     "names": [
-      "ViaSat, Inc."
-     ],
-     "tone": "good",
-     "kind": "deal",
-     "good": "deal"
     }
    ]
   },
@@ -1785,6 +1777,20 @@
    "key": "return",
    "label": "자사주 매입 · 배당을 늘렸다",
    "items": [
+    {
+     "time": "2026-12-18T20:06:45+00:00",
+     "publisher": "Yahoo",
+     "title": "Micron's DRAM Confidence Offsets NAND Softness, Buyback Pace Supports Buy Case, UBS Says",
+     "t": [
+      "MU"
+     ],
+     "names": [
+      "Micron Technology, Inc."
+     ],
+     "tone": "good",
+     "kind": "return",
+     "good": "return"
+    },
     {
      "time": "2026-12-18T02:44:04+00:00",
      "publisher": "Yahoo",
@@ -3624,20 +3630,6 @@
      "tone": "bad",
      "kind": "incident",
      "good": null
-    },
-    {
-     "time": "2026-12-15T21:53:50+00:00",
-     "publisher": "Yahoo",
-     "title": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
-     "t": [
-      "MSFT"
-     ],
-     "names": [
-      "Microsoft Corporation"
-     ],
-     "tone": "bad",
-     "kind": "incident",
-     "good": null
     }
    ]
   },
@@ -4164,6 +4156,20 @@
     "label": "업종 주가가 올랐다",
     "items": [
      {
+      "time": "2026-12-18T21:30:31+00:00",
+      "publisher": "Yahoo",
+      "title": "Markets close out a roller-coaster week as chip stocks rebound",
+      "tone": "good",
+      "kind": "rally"
+     },
+     {
+      "time": "2026-12-18T20:48:46+00:00",
+      "publisher": "Yahoo",
+      "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+      "tone": "good",
+      "kind": "rally"
+     },
+     {
       "time": "2026-12-18T18:36:30+00:00",
       "publisher": "Yahoo",
       "title": "Sector Update: Tech Stocks Rise Friday Afternoon",
@@ -4321,20 +4327,6 @@
       "time": "2026-12-16T22:15:36+00:00",
       "publisher": "Yahoo",
       "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-      "tone": "good",
-      "kind": "rally"
-     },
-     {
-      "time": "2026-12-16T21:57:33+00:00",
-      "publisher": "Yahoo",
-      "title": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
-      "tone": "good",
-      "kind": "rally"
-     },
-     {
-      "time": "2026-12-16T21:19:59+00:00",
-      "publisher": "Yahoo",
-      "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump",
       "tone": "good",
       "kind": "rally"
      }
