@@ -183,14 +183,19 @@ function render(d) {
   const sector = sideOf({ good: sec.good, bad: sec.bad }, sec.mixed);
   const latest = d.latest || [];
 
-  $("#asof").textContent = `마지막 갱신 ${kst(d.generated_at)} (한국 시간) · 평일 다섯 번, 주말 한 번 새로 모읍니다`;
+  // 이틀 넘게 새로 모으지 않았으면 (쉬는 중이거나 고장) '오늘' 이라고 하지 않는다. 평소에는 하루 반을 넘기지 않는다.
+  const old = Date.now() - new Date(d.generated_at).getTime() > 48 * 3600 * 1000;
+  const span = old ? "갱신 전" : "지난";
+  if (old) $("h1").textContent = `${kst(d.generated_at).slice(0, 5)}에 모은 뉴스 · 좋은 소식 · 나쁜 소식`;
+  $("#asof").textContent = `마지막 갱신 ${kst(d.generated_at)} (한국 시간) · ` +
+    (old ? "지금은 새로 모으는 것을 쉬고 있습니다. 아래는 그때까지의 소식입니다" : "평일 다섯 번, 주말 한 번 새로 모읍니다");
 
   $("#content").innerHTML = `
     <div class="nw-note" role="note">${esc(d.note || "")}</div>
 
     <div class="nw-grid">
       <section class="card" id="company" aria-label="회사 소식">
-        <div class="card-head"><h2>회사 소식</h2><span class="hint">지난 ${esc(d.good_hours)}시간</span></div>
+        <div class="card-head"><h2>회사 소식</h2><span class="hint">${span} ${esc(d.good_hours)}시간</span></div>
         <div class="card-sub">제목에 그 회사가 나오는 기사 가운데, 정해진 말이 있는 것만 골라 나눴습니다.</div>
         ${segHtml(company)}
         <div class="nw-tabs" role="group" aria-label="소식 종류"></div>
@@ -228,7 +233,7 @@ function render(d) {
       </section>
 
       <section class="card" id="latest" aria-label="최신 뉴스">
-        <div class="card-head"><h2>최신 뉴스</h2><span class="hint">지난 ${esc(d.latest_hours)}시간 · ${latest.length}건</span></div>
+        <div class="card-head"><h2>최신 뉴스</h2><span class="hint">${span} ${esc(d.latest_hours)}시간 · ${latest.length}건</span></div>
         <div class="nw-find">
           <input id="find" type="search" placeholder="종목 · 회사 · 단어로 찾기 (예: NVDA)" aria-label="최신 뉴스 찾기" autocomplete="off">
         </div>
