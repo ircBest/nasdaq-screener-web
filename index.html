@@ -319,7 +319,7 @@
     </div>
 
     <div class="card panel nw-panel" id="newsPanel" hidden>
-      <div class="panel-head"><h2>오늘의 좋은 · 나쁜 소식</h2><span class="hint" id="newsAsof"></span></div>
+      <div class="panel-head"><h2 id="newsTitle">오늘의 좋은 · 나쁜 소식</h2><span class="hint" id="newsAsof"></span></div>
       <ul class="nw-mini" id="newsMini"></ul>
       <p class="panel-note">제목에 정해진 말 (실적이 예상보다 좋았다 · 전망을 내렸다 …) 이 있는 기사를 나눠 모은 것입니다. 사라 · 팔라는 뜻이 아니고 검증된 신호도 아닙니다.</p>
       <a class="panel-link" href="news.html">오늘의 뉴스 전체 보기 →</a>
@@ -448,7 +448,13 @@
     const esc = v => String(v == null ? "" : v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const k = new Date(new Date(d.generated_at).getTime() + 9 * 3600 * 1000);
     const p = n => String(n).padStart(2, "0");
-    document.getElementById("newsAsof").textContent = `${p(k.getUTCMonth() + 1)}/${p(k.getUTCDate())} ${p(k.getUTCHours())}:${p(k.getUTCMinutes())} 갱신`;
+    const day = `${p(k.getUTCMonth() + 1)}/${p(k.getUTCDate())}`;
+    document.getElementById("newsAsof").textContent = `${day} ${p(k.getUTCHours())}:${p(k.getUTCMinutes())} 갱신`;
+    // 이틀 넘게 새로 모으지 않았으면 '오늘의' 라고 하지 않는다 (news.html 과 같은 기준)
+    if (Date.now() - new Date(d.generated_at).getTime() > 48 * 3600 * 1000) {
+      document.getElementById("newsTitle").textContent = `${day}에 모은 좋은 · 나쁜 소식`;
+      document.getElementById("newsAsof").textContent += " · 지금은 쉬는 중";
+    }
     document.getElementById("newsMini").innerHTML = rows.map(it => `<li>
       ${(it.t || []).slice(0, 2).map(t => `<a class="tk" href="stock.html?ticker=${encodeURIComponent(t)}">${esc(t)}</a>`).join("")}
       <span class="lb${it.tone === "bad" ? " bad" : ""}">${esc(labels[it.kind] || labels[it.good] || "")}</span><span class="tt" lang="en">${esc(it.title)}</span></li>`).join("");
