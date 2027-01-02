@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-01T22:27:03+00:00",
+ "generated_at": "2027-01-02T01:25:38+00:00",
  "latest_hours": 36,
  "good_hours": 72,
  "note": "좋은 소식 · 나쁜 소식은 제목에 정해진 말 (예: 실적이 예상보다 좋았다 · 전망을 내렸다) 이 있는 기사를 기계가 골라 묶은 것입니다. 기사 본문은 읽지 않습니다. 사라 · 팔라는 뜻이 아니고, 검증된 신호도 아닙니다. 우리 모의 매매 기록에서 '큰 좋은 소식이 난 다음 날 사기' 는 판정 전이지만 지금까지 기대와 반대로 가고 있습니다. 회사 기사는 제목에 그 회사가 나오는 것만, 업계 소식은 한 회사가 아니라 AI · 반도체 · 데이터센터 · 클라우드 전체를 말하는 것만 실었습니다.",
@@ -176,7 +176,7 @@
  },
  "counts": {
   "latest": 80,
-  "good": 18,
+  "good": 19,
   "bad": 21,
   "mixed": 1,
   "sector_good": 0,
@@ -184,12 +184,96 @@
   "sector_mixed": 1,
   "dropped": {
    "forbidden": 1,
-   "unrelated": 1377,
-   "old": 2057,
+   "unrelated": 1382,
+   "old": 1044,
    "no_time": 0
   }
  },
  "latest": [
+  {
+   "time": "2027-01-01T23:13:29+00:00",
+   "publisher": "Yahoo",
+   "title": "SK hynix (KOSE:A000660) Stock Sees Modest Fair Value Cut As Analyst Views Diverge",
+   "t": [
+    "SKHY"
+   ],
+   "names": [
+    "SK hynix Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2027-01-01T23:07:49+00:00",
+   "publisher": "Yahoo",
+   "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+   "t": [
+    "AMD"
+   ],
+   "names": [
+    "Advanced Micro Devices, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2027-01-01T22:53:02+00:00",
+   "publisher": "Yahoo",
+   "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2027-01-01T22:50:16+00:00",
+   "publisher": "Yahoo",
+   "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+   "t": [
+    "NVDA"
+   ],
+   "names": [
+    "NVIDIA Corporation"
+   ],
+   "tone": "bad",
+   "kind": "guide_cut",
+   "good": null
+  },
+  {
+   "time": "2027-01-01T22:23:00+00:00",
+   "publisher": "Yahoo",
+   "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+   "t": [
+    "MSFT"
+   ],
+   "names": [
+    "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2027-01-01T21:51:06+00:00",
+   "publisher": "Yahoo",
+   "title": "Cipher Digital Is the Real Loser in Anthropic’s 6% Slide. Here’s the $5.2 Billion Reason",
+   "t": [
+    "CIFR"
+   ],
+   "names": [
+    "Cipher Digital Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
   {
    "time": "2027-01-01T21:21:00+00:00",
    "publisher": "Yahoo",
@@ -293,6 +377,20 @@
    "good": null
   },
   {
+   "time": "2027-01-01T18:24:10+00:00",
+   "publisher": "Yahoo",
+   "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+   "t": [
+    "CSCO"
+   ],
+   "names": [
+    "Cisco Systems, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2027-01-01T18:06:24+00:00",
    "publisher": "Yahoo",
    "title": "Memory Makers’ Gains “Exceed the Total Market Cap Creation of Anthropic,” per Chamath Palihapitiya. Micron’s Profits Back Him Up",
@@ -305,6 +403,20 @@
    "tone": null,
    "kind": null,
    "good": null
+  },
+  {
+   "time": "2027-01-01T18:05:01+00:00",
+   "publisher": "Yahoo",
+   "title": "Why Arqit Quantum Stock Surged 21% This Week",
+   "t": [
+    "ARQQ"
+   ],
+   "names": [
+    "Arqit Quantum Inc."
+   ],
+   "tone": "good",
+   "kind": "jump",
+   "good": "jump"
   },
   {
    "time": "2027-01-01T17:57:58+00:00",
@@ -338,6 +450,20 @@
    "time": "2027-01-01T17:45:43+00:00",
    "publisher": "Yahoo",
    "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
+   "t": [
+    "AAPL"
+   ],
+   "names": [
+    "Apple Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2027-01-01T17:29:44+00:00",
+   "publisher": "Yahoo",
+   "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
    "t": [
     "AAPL"
    ],
@@ -547,6 +673,20 @@
    ],
    "names": [
     "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2027-01-01T15:28:25+00:00",
+   "publisher": "Yahoo",
+   "title": "“Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore”",
+   "t": [
+    "CRWV"
+   ],
+   "names": [
+    "CoreWeave, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -795,6 +935,20 @@
    "good": null
   },
   {
+   "time": "2027-01-01T13:59:52+00:00",
+   "publisher": "Yahoo",
+   "title": "One Stock Surged 464% on AI Memory While CoreWeave Bled 28%—Retail Bought the Wrong Side of the Data Center",
+   "t": [
+    "CRWV"
+   ],
+   "names": [
+    "CoreWeave, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
    "time": "2027-01-01T13:55:02+00:00",
    "publisher": "Yahoo",
    "title": "M/A-Com (MTSI) May Find a Bottom Soon, Here's Why You Should Buy the Stock Now",
@@ -817,6 +971,20 @@
    ],
    "names": [
     "Microsoft Corporation"
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2027-01-01T13:37:02+00:00",
+   "publisher": "Yahoo",
+   "title": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+   "t": [
+    "CRWV"
+   ],
+   "names": [
+    "CoreWeave, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -931,6 +1099,20 @@
    ],
    "names": [
     "DocuSign, Inc."
+   ],
+   "tone": null,
+   "kind": null,
+   "good": null
+  },
+  {
+   "time": "2027-01-01T13:00:05+00:00",
+   "publisher": "Yahoo",
+   "title": "Investors Heavily Search ONESPAN INC (OSPN): Here is What You Need to Know",
+   "t": [
+    "OSPN"
+   ],
+   "names": [
+    "OneSpan Inc."
    ],
    "tone": null,
    "kind": null,
@@ -1145,192 +1327,6 @@
    ],
    "names": [
     "ASML Holding N.V. - New York Re"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T11:11:02+00:00",
-   "publisher": "Yahoo",
-   "title": "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027?",
-   "t": [
-    "MU",
-    "SNDK"
-   ],
-   "names": [
-    "Micron Technology, Inc.",
-    "Sandisk Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T11:10:30+00:00",
-   "publisher": "Yahoo",
-   "title": "The Compute Gap Is “Still Hugely Under-Appreciated,” Says Microsoft’s AI CEO. That’s Great News for Nvidia",
-   "t": [
-    "MSFT"
-   ],
-   "names": [
-    "Microsoft Corporation"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T11:06:48+00:00",
-   "publisher": "Yahoo",
-   "title": "How Investors Are Reacting To NetApp (NTAP) Raised Full Year Guidance",
-   "t": [
-    "NTAP"
-   ],
-   "names": [
-    "NetApp, Inc."
-   ],
-   "tone": "good",
-   "kind": "guide",
-   "good": "guide"
-  },
-  {
-   "time": "2027-01-01T11:06:36+00:00",
-   "publisher": "Yahoo",
-   "title": "Why Did SharonAI Holdings (SHAZ) Stock Drop After Its Latest Update?",
-   "t": [
-    "SHAZ"
-   ],
-   "names": [
-    "SharonAI Holdings, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T11:06:30+00:00",
-   "publisher": "Yahoo",
-   "title": "Micron Trades at 3.7x Forward Earnings, Walmart at 40x. “It’s Unexplainable,” Says Ross Gerber. Time to Buy Micron?",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T11:06:22+00:00",
-   "publisher": "Yahoo",
-   "title": "How Investors Are Reacting To MongoDB (MDB) Raised Full Year Guidance",
-   "t": [
-    "MDB"
-   ],
-   "names": [
-    "MongoDB, Inc."
-   ],
-   "tone": "good",
-   "kind": "guide",
-   "good": "guide"
-  },
-  {
-   "time": "2027-01-01T10:51:46+00:00",
-   "publisher": "Yahoo",
-   "title": "Apple Reportedly Agreed to Samsung’s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron’s Phone Memory Pricing Holds",
-   "t": [
-    "AAPL",
-    "MU"
-   ],
-   "names": [
-    "Apple Inc.",
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T10:46:01+00:00",
-   "publisher": "Yahoo",
-   "title": "A Major Research Firm Says Memory Prices Are Cooling: Does That Make Micron a Sell?",
-   "t": [
-    "MU"
-   ],
-   "names": [
-    "Micron Technology, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T10:34:01+00:00",
-   "publisher": "Yahoo",
-   "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
-   "t": [
-    "SOUN"
-   ],
-   "names": [
-    "SoundHound AI, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T10:17:02+00:00",
-   "publisher": "Yahoo",
-   "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%",
-   "t": [
-    "AVGO"
-   ],
-   "names": [
-    "Broadcom Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T10:06:52+00:00",
-   "publisher": "Yahoo",
-   "title": "ASML (NasdaqGS:ASML) Stock Looks To Trade At A Premium As Shares Rose 97%",
-   "t": [
-    "ASML"
-   ],
-   "names": [
-    "ASML Holding N.V. - New York Re"
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T10:06:38+00:00",
-   "publisher": "Yahoo",
-   "title": "CrowdStrike Holdings (CRWD) Steps Into Focus As AI Cyberattacks Trigger Emergency Action",
-   "t": [
-    "CRWD"
-   ],
-   "names": [
-    "CrowdStrike Holdings, Inc."
-   ],
-   "tone": null,
-   "kind": null,
-   "good": null
-  },
-  {
-   "time": "2027-01-01T10:06:28+00:00",
-   "publisher": "Yahoo",
-   "title": "Does MongoDB (MDB) Trade At A Discount To Future Cash Flow?",
-   "t": [
-    "MDB"
-   ],
-   "names": [
-    "MongoDB, Inc."
    ],
    "tone": null,
    "kind": null,
@@ -1571,6 +1567,20 @@
    "label": "주가가 크게 올랐다",
    "items": [
     {
+     "time": "2027-01-01T18:05:01+00:00",
+     "publisher": "Yahoo",
+     "title": "Why Arqit Quantum Stock Surged 21% This Week",
+     "t": [
+      "ARQQ"
+     ],
+     "names": [
+      "Arqit Quantum Inc."
+     ],
+     "tone": "good",
+     "kind": "jump",
+     "good": "jump"
+    },
+    {
      "time": "2026-12-31T19:05:39+00:00",
      "publisher": "ChartMill",
      "title": "Most Active S&P 500 Stocks in Latest Session: NVDA Leads Volume, FCX Jumps 12.45%",
@@ -1646,6 +1656,26 @@
   }
  ],
  "bad": [
+  {
+   "key": "guide_cut",
+   "label": "전망을 내렸다",
+   "items": [
+    {
+     "time": "2027-01-01T22:50:16+00:00",
+     "publisher": "Yahoo",
+     "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+     "t": [
+      "NVDA"
+     ],
+     "names": [
+      "NVIDIA Corporation"
+     ],
+     "tone": "bad",
+     "kind": "guide_cut",
+     "good": null
+    }
+   ]
+  },
   {
    "key": "downgrade",
    "label": "증권사가 의견을 내렸다",
@@ -1891,20 +1921,6 @@
       "Okta, Inc.",
       "Palo Alto Networks, Inc.",
       "Palantir Technologies Inc."
-     ],
-     "tone": "bad",
-     "kind": "incident",
-     "good": null
-    },
-    {
-     "time": "2026-12-29T22:53:25+00:00",
-     "publisher": "Yahoo",
-     "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-     "t": [
-      "NVDA"
-     ],
-     "names": [
-      "NVIDIA Corporation"
      ],
      "tone": "bad",
      "kind": "incident",
